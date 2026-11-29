@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "fix/pp059-stocktake",
     "started_at": "2026-11-29T17:37:49.902148+00:00",
-    "updated_at": "2026-11-29T17:37:49.902213+00:00",
+    "updated_at": "2026-11-29T17:39:53.893248+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "600f822f35ee2a255dba612404879f07a4210365",
+      "pr": 5,
+      "note": "SQLite 56项通过，Ruff通过；已测试同总量过期与重复审批、并发出库。",
+      "next_action": "验收 PostgreSQL、前端和后端 CI 后集成"
     }
   },
   "last": {
