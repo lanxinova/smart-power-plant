@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-059",
+    "owner": "codex-20261129",
+    "code_repository": "lanxinova/coal-yard-management",
+    "branch": "fix/pp059-stocktake",
+    "started_at": "2026-11-29T17:37:49.902148+00:00",
+    "updated_at": "2026-11-29T17:37:49.902213+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-105",
     "owner": "codex-portfolio-links-20261103",
