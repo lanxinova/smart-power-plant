@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-059",
     "owner": "codex-20261129",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 5,
       "note": "煤场PR5合并，本地58项及候选backend/frontend/PostgreSQL均通过。",
       "next_action": "签收master CI，推进PP-060配煤情景比较"
-    }
-  },
-  "last": {
-    "task_id": "PP-105",
-    "owner": "codex-portfolio-links-20261103",
-    "code_repository": "nizuowanzhenbang/nizuowanzhenbang.github.io",
-    "branch": "fix/portfolio-github-links-20261103",
-    "started_at": "2026-11-03T22:16:38.289463+00:00",
-    "updated_at": "2026-11-03T22:18:57.252923+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "19c8ece50f6e82c26fe14f2da343d2a2c682b323",
-      "pr": 4,
-      "note": "网站PR4已合并，浏览器及源码链接检查通过，Pages部署中",
-      "next_action": "确认线上页面、回写中央进度"
     },
-    "release_reason": "PR4合并、Pages部署成功并核验线上链接，回写进度",
-    "released_at": "2026-11-03T22:19:24.449470+00:00"
+    "release_reason": "煤场PR5已合并，回写进度",
+    "released_at": "2026-11-29T17:41:39.881860+00:00"
   }
 }
