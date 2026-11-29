@@ -1,5 +1,9 @@
 # 当前摘要
 
+## 2026-11-29 · PP-059 已交付
+
+煤场 [PR #5](https://github.com/lanxinova/coal-yard-management/pull/5) 已合并至 master（2c130d7）。盘点提交后库存变动会使旧单失效；按千分吨分摊并保护并发出入库。本地 58 项通过，候选及 master 的后端、前端、PostgreSQL 检查均通过。 下一步为 PP-060，在同一库存和煤质输入下比较两个配煤情景。[本轮记录](logs/2026-11-29-PP-059-stocktake.md)
+
 更新：2026-10-29 UTC。详细依据：[首次基线核对](evidence/2026-10-09-baseline.md)。
 
 ## 目标与定位
