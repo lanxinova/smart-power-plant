@@ -98,3 +98,5 @@ PP058煤场PR2/ccc6f7e已合并，候选三项CI通过，master运行中。现�
 ## PP105 技术作品页 GitHub 入口（已交付）
 
 执行者codex-portfolio-links-20261103，2026-11-03 UTC；网站分支fix/portfolio-github-links-20261103。用户反馈找不到对应GitHub链接；网站PR4/19c8ece已合并并上线；每个案例有醒目的仓库和固定版本源码按钮，10仓库及8源码链接核验。PP059保持待续。
+
+燃料专业五仓核查、三仓规划及阶段验收场景见 [PP-120 设计评审稿](plans/PP-120-fuel.md)。需求盘点已完成，新增业务能力待实施。
