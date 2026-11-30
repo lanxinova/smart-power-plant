@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "water-treatment-mvp",
     "started_at": "2026-11-30T13:31:29.451665+00:00",
-    "updated_at": "2026-11-30T13:31:29.451679+00:00",
+    "updated_at": "2026-11-30T13:33:03.009420+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "afeed0b97f656908a373e413318f33572378b10d",
+      "pr": 18,
+      "note": "离线四项单测、双班复算及结构核验通过",
+      "next_action": "核验PR并回写制水模块"
     }
   },
   "last": {
