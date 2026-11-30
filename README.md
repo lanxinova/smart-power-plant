@@ -79,3 +79,7 @@
 ### 燃料培训 · 规程引用与点检
 
 [askdoc](https://github.com/lanxinova/askdoc/pull/1) 提供本地条款导出、版本比较与可选混合检索。[设备点检](https://github.com/lanxinova/equipment-inspection/pull/18) 在模板测点绑定引用，并在任务生成时保存检查项与原版本。两版虚构规程的复跑方法见 [PP-121 验收记录](progress/logs/2026-11-30-PP-121-clauses.md)。
+
+### 化学监督与 LIMS 模拟化验
+
+[工作台与演示步骤](projects/chemistry-supervision/README.md) · [验收记录](progress/logs/2026-11-30-PP-122-chemistry.md)。支持版本化水汽及油样标准、仪表比对和异常分级审批归档。
