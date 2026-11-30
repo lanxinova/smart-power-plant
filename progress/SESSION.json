@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/equipment-inspection",
     "branch": "fuel-clause-snapshot",
     "started_at": "2026-11-30T10:12:42.597745+00:00",
-    "updated_at": "2026-11-30T10:13:52.760474+00:00",
+    "updated_at": "2026-11-30T10:16:02.708898+00:00",
     "checkpoint": {
       "phase": "pr_open",
-      "commit": "c620365892073801cbaf3f83f1b1fb168479258d",
+      "commit": "f2763629882655535e9dcb3dbb2412b4f84ca7ea",
       "pr": 18,
-      "note": "训练引用双版本HTTP联测通过，9项快照及权限审计测试通过，完整回归进行中",
-      "next_action": "核对CI并处理回归"
+      "note": "PG客户端安装失败已修复，真实恢复4项通过，浏览器路线绑定和两份已完成任务版本展示通过",
+      "next_action": "核对候选和合并版检查"
     }
   },
   "last": {
