@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-060",
     "owner": "codex-blend-source",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 7,
       "note": "PR7已合并；本地60项、候选CI及独立来源API只读联测通过",
       "next_action": "引入同币种同口径批次成本"
-    }
-  },
-  "last": {
-    "task_id": "PP-060",
-    "owner": "codex-20261130",
-    "code_repository": "lanxinova/coal-yard-management",
-    "branch": "feature/blend-preview",
-    "started_at": "2026-11-30T06:48:07.933105+00:00",
-    "updated_at": "2026-11-30T06:50:24.287872+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "7a99b851e76cdf95c6494d595522a714d0a0735b",
-      "pr": 6,
-      "note": "双方案比较已合并，候选三项CI通过",
-      "next_action": "绑定可追溯煤质测量与基准后再扩展成本约束"
     },
-    "release_reason": "双方案库存热值硫分子单元已合并",
-    "released_at": "2026-11-30T06:50:29.407488+00:00"
+    "release_reason": "化验来源子单元完成",
+    "released_at": "2026-11-30T09:18:43.285827+00:00"
   }
 }
