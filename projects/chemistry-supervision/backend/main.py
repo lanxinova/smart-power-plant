@@ -128,6 +128,8 @@ class Sample(Scope):
 
     @model_validator(mode="after")
     def paired(self):
+        if self.sample_no in (".", ".."):
+            raise ValueError("样品编号不能使用路径标记")
         if self.basis == "deviation":
             if (
                 self.instrument_id is None

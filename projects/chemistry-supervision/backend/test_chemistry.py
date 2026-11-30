@@ -150,6 +150,8 @@ def test_bands(client, value, expected):
         {"value": True},
         {"sampled_at": "2025-01-01T00:00:00Z"},
         {"condition": "未知"},
+        {"sample_no": "."},
+        {"sample_no": ".."},
         {"instrument_id": "X"},
     ],
 )

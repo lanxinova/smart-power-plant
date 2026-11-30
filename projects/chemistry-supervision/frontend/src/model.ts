@@ -104,6 +104,10 @@ export interface Rule {
   effective_from: string;
 }
 export interface Sample {
+  sampled_at: string;
+  method: string;
+  instrument_id: string | null;
+  instrument_value: number | null;
   sample_no: string;
   rule: Rule;
   value: number;

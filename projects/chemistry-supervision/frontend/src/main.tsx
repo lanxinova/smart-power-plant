@@ -167,6 +167,7 @@ function Workspace({
       E("已保存");
     } catch (e) {
       E(String(e));
+      await refresh().catch(() => undefined);
     }
   };
   const names: Record<string, string> = {
@@ -234,6 +235,15 @@ function Workspace({
                   评价值 {s.evaluated_value}　依据 {s.rule.source} §{" "}
                   {s.rule.clause} v{s.rule.version}
                 </p>
+                <p>
+                  采样时间 {s.sampled_at} · 方法 {s.method}
+                </p>
+                {s.instrument_id && (
+                  <p>
+                    配对仪表 {s.instrument_id} · 仪表值 {s.instrument_value}{" "}
+                    {s.unit}
+                  </p>
+                )}
                 <pre>{JSON.stringify(s.rule, null, 2)}</pre>
               </details>
             ))}
