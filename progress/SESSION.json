@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-121",
+    "owner": "codex-fuel-slice",
+    "code_repository": "lanxinova/equipment-inspection",
+    "branch": "fuel-clause-snapshot",
+    "started_at": "2026-11-30T10:12:42.597745+00:00",
+    "updated_at": "2026-11-30T10:12:42.597756+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-121",
     "owner": "codex-fuel-slice",
