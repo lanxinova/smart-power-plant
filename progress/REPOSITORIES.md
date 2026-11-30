@@ -27,3 +27,7 @@
 代码发布后更新业务基线；只改进度指令时记录文档接入 SHA，保留业务证据的原始固定版本。不要只依靠默认分支名作为长期验收证据。
 
 燃料专业五仓核查、三仓规划及阶段验收场景见 [PP-120 设计评审稿](plans/PP-120-fuel.md)。需求盘点已完成，新增业务能力待实施。
+
+## PP-121 交付版本
+
+askdoc [PR 1](https://github.com/lanxinova/askdoc/pull/1) 提供本地版本库；equipment-inspection [PR 18](https://github.com/lanxinova/equipment-inspection/pull/18) 提供路线绑定、生成时快照和历史查看。[跨仓验收](logs/2026-11-30-PP-121-clauses.md)

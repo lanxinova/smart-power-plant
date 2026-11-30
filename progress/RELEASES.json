@@ -205,6 +205,18 @@
         "frontend",
         "evidence_postgresql"
       ]
+    },
+    {
+      "task_id": "PP-121",
+      "repository": "lanxinova/equipment-inspection",
+      "commit": "29ea4197b3d8bdd5a31c326bb3a89d166aed08e4",
+      "pr": 18,
+      "checks": [
+        "backend",
+        "frontend",
+        "postgresql",
+        "safety_contract"
+      ]
     }
   ]
 }
