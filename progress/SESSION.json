@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-122",
     "owner": "codex-chemistry",
     "code_repository": "lanxinova/smart-power-plant",
@@ -13,23 +14,8 @@
       "pr": 17,
       "note": "主仓PR17已合并；独立Compose启动、鉴权与数据库迁移CI通过。",
       "next_action": "发布环保、设备、安全三个增量"
-    }
-  },
-  "last": {
-    "task_id": "PP-121",
-    "owner": "codex-fuel-slice",
-    "code_repository": "lanxinova/equipment-inspection",
-    "branch": "fuel-clause-snapshot",
-    "started_at": "2026-11-30T10:12:42.597745+00:00",
-    "updated_at": "2026-11-30T10:23:01.215630+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "29ea4197b3d8bdd5a31c326bb3a89d166aed08e4",
-      "pr": 18,
-      "note": "设备候选全部检查通过，已合并至main。双版本跨仓和Chromium联测通过",
-      "next_action": "核验合并提交并回写项目索引"
     },
-    "release_reason": "两仓合并，回写固定发布与证据",
-    "released_at": "2026-11-30T10:23:05.759676+00:00"
+    "release_reason": "化学监督MVP完成，转入业务仓验收",
+    "released_at": "2026-11-30T12:26:31.504122+00:00"
   }
 }
