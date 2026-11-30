@@ -16,6 +16,7 @@
 | PP-124 | 化学专业 | 已合并 | 定期工作触发和仪表缺陷 | 复用点检闭环 · [PR 19](https://github.com/lanxinova/equipment-inspection/pull/19) |
 | PP-125 | 化学专业 | 已合并 | 化学作业与危化品管理 | 复用安全检查整改 · [PR 7](https://github.com/lanxinova/plant-safety/pull/7) |
 | PP-126 | 化学专业 | 已合并 | 制水管理离线分析首版 | [PP-126 验收记录](logs/2026-11-30-PP-126-water.md) |
+| PP-127 | 项目接续 | 进行中 | AI 源码导入说明 | 固定版本、选仓、业务入口与验证 |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |
