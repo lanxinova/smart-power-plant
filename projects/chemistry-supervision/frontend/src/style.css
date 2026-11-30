@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #eef3f2;
+  color: #163533;
+  font:
+    16px/1.5 "Source Sans 3",
+    system-ui,
+    sans-serif;
+}
+header,
+nav,
+main {
+  padding: 16px max(5vw, 20px);
+}
+header {
+  background: #123e40;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+h1,
+h2 {
+  letter-spacing: 0.02em;
+}
+nav,
+fieldset,
+section,
+details,
+.login {
+  background: white;
+}
+button,
+select,
+input {
+  font: inherit;
+  padding: 7px 12px;
+  border: 1px solid #8ba3a0;
+  border-radius: 4px;
+}
+button {
+  cursor: pointer;
+  background: #12645d;
+  color: white;
+  margin: 4px;
+}
+button[aria-pressed="false"] {
+  background: white;
+  color: #28564d;
+}
+button:disabled {
+  opacity: 0.55;
+}
+fieldset,
+section,
+details {
+  padding: 18px;
+  margin: 12px 0;
+  border: 1px solid #bcccca;
+}
+label {
+  display: grid;
+  gap: 4px;
+}
+.fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.login {
+  max-width: 430px;
+  margin: 8vh auto;
+  padding: 32px;
+}
+.login label {
+  margin-bottom: 12px;
+}
+summary {
+  cursor: pointer;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
