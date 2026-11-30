@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/emission-monitoring",
     "branch": "chemistry-records",
     "started_at": "2026-11-30T12:26:39.158016+00:00",
-    "updated_at": "2026-11-30T12:26:58.645802+00:00",
+    "updated_at": "2026-11-30T12:54:32.447579+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "524af007bb065836054ea9c781f15c3ff18fe844",
+      "phase": "merged",
+      "commit": "7c4329e908fed274e8911149e0e4176e7a03022f",
       "pr": 3,
-      "note": "25项后端测试、前端构建与浏览器模拟化验验收通过",
-      "next_action": "检查PR并归档"
+      "note": "脱硫与废水台账已合并；PR前后端检查成功",
+      "next_action": "设备与安全增量验收"
     }
   },
   "last": {
