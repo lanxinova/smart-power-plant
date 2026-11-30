@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feature/blend-preview",
     "started_at": "2026-11-30T06:48:07.933105+00:00",
-    "updated_at": "2026-11-30T06:49:35.698030+00:00",
+    "updated_at": "2026-11-30T06:50:24.287872+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "0b3799268d2bbc085762d6aaf416e9f0bb989d8b",
+      "phase": "merged",
+      "commit": "7a99b851e76cdf95c6494d595522a714d0a0735b",
       "pr": 6,
-      "note": "只读双方案比较，59项本地回归通过，含同库存与质量边界",
-      "next_action": "核对PR及master CI，保存接续"
+      "note": "双方案比较已合并，候选三项CI通过",
+      "next_action": "绑定可追溯煤质测量与基准后再扩展成本约束"
     }
   },
   "last": {
