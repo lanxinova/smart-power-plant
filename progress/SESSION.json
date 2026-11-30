@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-060",
     "owner": "codex-20261130",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 6,
       "note": "双方案比较已合并，候选三项CI通过",
       "next_action": "绑定可追溯煤质测量与基准后再扩展成本约束"
-    }
-  },
-  "last": {
-    "task_id": "PP-059",
-    "owner": "codex-20261129",
-    "code_repository": "lanxinova/coal-yard-management",
-    "branch": "fix/pp059-stocktake",
-    "started_at": "2026-11-29T17:37:49.902148+00:00",
-    "updated_at": "2026-11-29T17:41:35.862673+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "2c130d7d10faa5fcdabd90f6ec60191245142615",
-      "pr": 5,
-      "note": "煤场PR5合并，本地58项及候选backend/frontend/PostgreSQL均通过。",
-      "next_action": "签收master CI，推进PP-060配煤情景比较"
     },
-    "release_reason": "煤场PR5已合并，回写进度",
-    "released_at": "2026-11-29T17:41:39.881860+00:00"
+    "release_reason": "双方案库存热值硫分子单元已合并",
+    "released_at": "2026-11-30T06:50:29.407488+00:00"
   }
 }
