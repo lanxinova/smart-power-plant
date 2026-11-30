@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-124",
+    "owner": "codex-chemistry",
+    "code_repository": "lanxinova/equipment-inspection",
+    "branch": "chemistry-periodic",
+    "started_at": "2026-11-30T12:54:41.271999+00:00",
+    "updated_at": "2026-11-30T12:54:41.272017+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-123",
     "owner": "codex-chemistry",
