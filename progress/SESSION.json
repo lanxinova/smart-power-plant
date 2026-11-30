@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/plant-safety",
     "branch": "chemistry-safety",
     "started_at": "2026-11-30T12:59:37.558635+00:00",
-    "updated_at": "2026-11-30T12:59:37.558648+00:00",
+    "updated_at": "2026-11-30T12:59:42.328467+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "merged",
+      "commit": "c8dd9699542f86004f6b11e1a29bffbe948f1119",
+      "pr": 7,
+      "note": "危化品台账及风险整改已合并。后端、前端及PostgreSQL CI成功",
+      "next_action": "发布全批次固定证据"
     }
   },
   "last": {
