@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-130",
+    "owner": "session-20261201-batch2",
+    "code_repository": "lanxinova/equipment-inspection",
+    "branch": "feat/calibration-reminders-20261201",
+    "started_at": "2026-11-30T19:01:06.194091+00:00",
+    "updated_at": "2026-11-30T19:01:06.194091+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-060",
     "owner": "session-20261201-portfolio",
