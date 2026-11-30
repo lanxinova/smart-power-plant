@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feat/blend-so2-emission-20261201",
     "started_at": "2026-11-30T19:14:45.398538+00:00",
-    "updated_at": "2026-11-30T19:15:07.318589+00:00",
+    "updated_at": "2026-11-30T19:16:49.101929+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "9d986e4a23a9c733943b003930c457ffb927f038",
+      "phase": "merged",
+      "commit": "d441abbd3723c329c0d15741f70ccfb00ec7f0d4",
       "pr": 9,
-      "note": "净烟气SO2约束与前端构建本地通过，候选PR已提交等待PostgreSQL等三项CI",
-      "next_action": "等待候选CI通过后合并并采集真实运行截图"
+      "note": "煤场PR9净烟气SO2排放校核已合并，候选三项CI含PostgreSQL全部通过",
+      "next_action": "转入PP-131采集真实界面截图并更新DEMO与作品页"
     }
   },
   "last": {
