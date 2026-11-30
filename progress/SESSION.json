@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "ai-per-project",
     "started_at": "2026-11-30T17:54:24.202243+00:00",
-    "updated_at": "2026-11-30T17:56:53.745664+00:00",
+    "updated_at": "2026-11-30T17:58:10.333646+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "08fe657fa39edf7d8206b299504c19fb610d81e7",
+      "phase": "merged",
+      "commit": "c7efa3903cb0deefd7463865b23d992edba4b572",
       "pr": 20,
-      "note": "十仓已回读文档；14文档相对链接、25主仓回归通过",
-      "next_action": "合并主仓索引并回写"
+      "note": "逐项目交接与主仓索引合并，候选 CI 成功",
+      "next_action": "保存验证记录"
     }
   },
   "last": {
