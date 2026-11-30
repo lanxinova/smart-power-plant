@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/lanxinova.github.io",
     "branch": "feat/real-ui-screenshots-20261201",
     "started_at": "2026-11-30T19:17:07.353568+00:00",
-    "updated_at": "2026-11-30T19:17:07.353568+00:00",
+    "updated_at": "2026-11-30T19:24:04.339084+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "merged",
+      "commit": "e409cf188574a92c351ba8b31314ce2859d5bce5",
+      "pr": 6,
+      "note": "作品站PR已合并上线真实系统实拍截图与四维配煤沙盒",
+      "next_action": "更新主仓README实拍图、新版DEMO路线与RELEASES归档"
     }
   },
   "last": {
