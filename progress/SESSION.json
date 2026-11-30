@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-127",
+    "owner": "codex-ai-import",
+    "code_repository": "lanxinova/smart-power-plant",
+    "branch": "ai-import-guide",
+    "started_at": "2026-11-30T17:49:09.003716+00:00",
+    "updated_at": "2026-11-30T17:49:09.003730+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-126",
     "owner": "codex-water",
