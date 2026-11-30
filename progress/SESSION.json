@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/askdoc",
     "branch": "fuel-clause-snapshot",
     "started_at": "2026-11-30T10:06:02.996104+00:00",
-    "updated_at": "2026-11-30T10:09:26.115124+00:00",
+    "updated_at": "2026-11-30T10:11:08.220926+00:00",
     "checkpoint": {
-      "phase": "implemented",
+      "phase": "pr_open",
       "commit": "e0be25599b7af2d5469877fe27c9920534d64112",
-      "pr": null,
-      "note": "条款CLI 8项测试通过，涵盖不可变引用、版本差异、弱语义过滤",
-      "next_action": "合并知识库切片与设备联测"
+      "pr": 1,
+      "note": "8项通过，已审查本地不可变存储、导出和检索",
+      "next_action": "合并并联测"
     }
   },
   "last": {
