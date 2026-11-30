@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/equipment-inspection",
     "branch": "chemistry-periodic",
     "started_at": "2026-11-30T12:54:41.271999+00:00",
-    "updated_at": "2026-11-30T12:55:01.918443+00:00",
+    "updated_at": "2026-11-30T12:59:28.845182+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "b8b8ddf2231ac6be72d2bfef6ab7095bbdaa72cf",
+      "phase": "merged",
+      "commit": "bf3084c75fdf45a6447fdf02ca0eb2dbb87dcbd7",
       "pr": 19,
-      "note": "四类触发5项、PostgreSQL迁移并发及前端构建通过",
-      "next_action": "等待设备候选全套回归"
+      "note": "设备默认分支已合并；四类触发、仪表缺陷、数据库回归和Compose浏览器候选均通过",
+      "next_action": "归档安全仓验收并复核发布索引"
     }
   },
   "last": {
