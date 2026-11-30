@@ -12,9 +12,9 @@
 | PP-120 | 燃料专业 | 已合并 | 五仓能力核查及三仓规划 | [需求核查记录](logs/2026-11-30-PP-120-fuel.md)，仅文档阶段 |
 | PP-121 | 燃料专业 | 已合并 | 条款引用与点检任务快照 | 两仓 main 已交付；[固定版本与跨仓验收](logs/2026-11-30-PP-121-clauses.md) |
 | PP-122 | 化学专业 | 已合并 | 化学监督 MVP | [验收证据](logs/2026-11-30-PP-122-chemistry.md)，业务仓增量分别验收 |
-| PP-123 | 化学专业 | 待做 | 脱硫化学与废水检测 | 离线台账 |
-| PP-124 | 化学专业 | 待做 | 定期工作触发和仪表缺陷 | 复用点检闭环 |
-| PP-125 | 化学专业 | 待做 | 化学作业与危化品管理 | 复用安全检查整改 |
+| PP-123 | 化学专业 | 已合并 | 脱硫化学与废水检测 | 离线台账 · [PR 3](https://github.com/lanxinova/emission-monitoring/pull/3) |
+| PP-124 | 化学专业 | 已合并 | 定期工作触发和仪表缺陷 | 复用点检闭环 · [PR 19](https://github.com/lanxinova/equipment-inspection/pull/19) |
+| PP-125 | 化学专业 | 已合并 | 化学作业与危化品管理 | 复用安全检查整改 · [PR 7](https://github.com/lanxinova/plant-safety/pull/7) |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |

@@ -217,6 +217,48 @@
         "postgresql",
         "safety_contract"
       ]
+    },
+    {
+      "task_id": "PP-122",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "bcb758471256669b5d808b11250a06c67ba6c6db",
+      "pr": 17,
+      "checks": [
+        "chemistry"
+      ]
+    },
+    {
+      "task_id": "PP-123",
+      "repository": "lanxinova/emission-monitoring",
+      "commit": "7c4329e908fed274e8911149e0e4176e7a03022f",
+      "pr": 3,
+      "checks": [
+        "frontend",
+        "backend"
+      ]
+    },
+    {
+      "task_id": "PP-124",
+      "repository": "lanxinova/equipment-inspection",
+      "commit": "bf3084c75fdf45a6447fdf02ca0eb2dbb87dcbd7",
+      "pr": 19,
+      "checks": [
+        "backend",
+        "frontend",
+        "postgresql",
+        "safety_contract"
+      ]
+    },
+    {
+      "task_id": "PP-125",
+      "repository": "lanxinova/plant-safety",
+      "commit": "c8dd9699542f86004f6b11e1a29bffbe948f1119",
+      "pr": 7,
+      "checks": [
+        "backend",
+        "frontend",
+        "postgresql"
+      ]
     }
   ]
 }
