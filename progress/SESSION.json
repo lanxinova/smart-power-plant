@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-060",
     "owner": "session-20261201-batch2",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 9,
       "note": "煤场PR9净烟气SO2排放校核已合并，候选三项CI含PostgreSQL全部通过",
       "next_action": "转入PP-131采集真实界面截图并更新DEMO与作品页"
-    }
-  },
-  "last": {
-    "task_id": "PP-130",
-    "owner": "session-20261201-batch2",
-    "code_repository": "lanxinova/equipment-inspection",
-    "branch": "feat/calibration-reminders-20261201",
-    "started_at": "2026-11-30T19:01:06.194091+00:00",
-    "updated_at": "2026-11-30T19:14:27.326666+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "cacc7515e00bf64b2572bee44aa2ce7fb5421866",
-      "pr": 20,
-      "note": "设备PR20已合并，后端、前端、安全契约、Compose浏览器与PostgreSQL五项CI全部通过",
-      "next_action": "释放PP-130并推进PP-060净烟气SO2排放约束"
     },
-    "release_reason": "PP-130设备周期维护与检定提醒及并发去重已合并验收",
-    "released_at": "2026-11-30T19:14:35.293956+00:00"
+    "release_reason": "PP-060四维配煤（库存/热值/标煤单价/净烟气SO2）已合并验收",
+    "released_at": "2026-11-30T19:16:57.433159+00:00"
   }
 }
