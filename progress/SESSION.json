@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feat/blend-fuel-cost-20261201",
     "started_at": "2026-11-30T18:22:41.178638+00:00",
-    "updated_at": "2026-11-30T18:22:41.178638+00:00",
+    "updated_at": "2026-11-30T18:34:19.875114+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "77bb406f7cdb175d6a05d9eb249cb561a5b45f44",
+      "pr": 8,
+      "note": "本地64项后端回归与前端构建通过，候选PR已提交等待三项CI含PostgreSQL",
+      "next_action": "等待候选CI通过后合并并验证master检查"
     }
   },
   "last": {
