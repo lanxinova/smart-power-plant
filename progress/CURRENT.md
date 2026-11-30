@@ -1,5 +1,6 @@
 # 当前工作与接续
 
+PP-121 · codex-fuel-slice · 2026-11-30 UTC · askdoc、equipment-inspection 分支 fuel-clause-snapshot。首项为验证版本引用和旧任务追溯。
 当前批次 PP-120，codex-fuel-review，2026-11-30 UTC，主仓 main。范围为燃料专业需求基线及实施路线。
 ## PP-060 化验来源 · 2026-11-30
 
