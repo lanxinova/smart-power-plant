@@ -1,0 +1,15 @@
+{
+  "nodes": [
+    {"id": "SIM-FEED", "name": "虚构进水"},
+    {"id": "SIM-UF", "name": "虚构超滤"},
+    {"id": "SIM-PRODUCT", "name": "虚构合格产水"},
+    {"id": "SIM-DISCHARGE", "name": "虚构排放"}
+  ],
+  "edges": [["SIM-FEED", "SIM-UF"], ["SIM-UF", "SIM-PRODUCT"], ["SIM-UF", "SIM-DISCHARGE"]],
+  "baseline": {"device": "SIM-UF", "condition": "SIM-A", "flux_lmh": 50, "tmp_bar": 0.5},
+  "tariff": {"currency": "CNY", "power_per_kwh": 0.5, "feed_per_m3": 0.1, "discharge_per_m3": 0.2},
+  "shifts": [
+    {"shift_id": "SIM-01", "device": "SIM-UF", "status": "running", "condition": "SIM-A", "started_at": "2026-01-01T00:00:00Z", "ended_at": "2026-01-01T08:00:00Z", "feed_m3": 200, "product_m3": 160, "discharge_m3": 40, "power_kwh": 48, "consumables_cny": 16, "flux_lmh": 40, "tmp_bar": 0.5},
+    {"shift_id": "SIM-02", "device": "SIM-UF", "status": "running", "condition": "SIM-B", "started_at": "2026-01-01T08:00:00Z", "ended_at": "2026-01-01T16:00:00Z", "feed_m3": 100, "product_m3": 65, "discharge_m3": 35, "power_kwh": 35, "consumables_cny": 10, "flux_lmh": 35, "tmp_bar": 0.5}
+  ]
+}

@@ -142,6 +142,10 @@ class ProgressTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
         shutil.copytree(ROOT / 'progress', self.root / 'progress')
+        for readme in (ROOT / 'projects').glob('*/README.md'):
+            target = self.root / readme.relative_to(ROOT)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(readme, target)
         (self.root / 'progress/SESSION.json').write_text(json.dumps({'schema_version': 1, 'active': None, 'last': None}))
         (self.root / 'progress/RELEASES.json').write_text(json.dumps({'schema_version': 1, 'releases': [
             {'task_id': 'PP-010', 'repository': 'demo/code', 'commit': MERGED, 'pr': 3,
