@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-124",
     "owner": "codex-chemistry",
     "code_repository": "lanxinova/equipment-inspection",
@@ -13,23 +14,8 @@
       "pr": 19,
       "note": "设备默认分支已合并；四类触发、仪表缺陷、数据库回归和Compose浏览器候选均通过",
       "next_action": "归档安全仓验收并复核发布索引"
-    }
-  },
-  "last": {
-    "task_id": "PP-123",
-    "owner": "codex-chemistry",
-    "code_repository": "lanxinova/emission-monitoring",
-    "branch": "chemistry-records",
-    "started_at": "2026-11-30T12:26:39.158016+00:00",
-    "updated_at": "2026-11-30T12:54:32.447579+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "7c4329e908fed274e8911149e0e4176e7a03022f",
-      "pr": 3,
-      "note": "脱硫与废水台账已合并；PR前后端检查成功",
-      "next_action": "设备与安全增量验收"
     },
-    "release_reason": "环保仓合并",
-    "released_at": "2026-11-30T12:54:36.839115+00:00"
+    "release_reason": "设备仓合并，切换安全仓",
+    "released_at": "2026-11-30T12:59:33.020712+00:00"
   }
 }
