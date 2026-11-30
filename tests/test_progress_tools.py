@@ -142,6 +142,8 @@ class ProgressTests(unittest.TestCase):
         self.addCleanup(self.tmp.cleanup)
         self.root = Path(self.tmp.name)
         shutil.copytree(ROOT / 'progress', self.root / 'progress')
+        for document in ROOT.glob('*.md'):
+            shutil.copyfile(document, self.root / document.name)
         for readme in (ROOT / 'projects').glob('*/README.md'):
             target = self.root / readme.relative_to(ROOT)
             target.parent.mkdir(parents=True, exist_ok=True)
