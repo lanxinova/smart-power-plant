@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-060",
     "owner": "session-20261201-portfolio",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 8,
       "note": "煤场PR8已合并，本地64项、前端构建及候选三项CI含PostgreSQL全部通过",
       "next_action": "更新作品集展示页、主仓旗舰README与中央台账"
-    }
-  },
-  "last": {
-    "task_id": "PP-128",
-    "owner": "codex-project-docs",
-    "code_repository": "lanxinova/smart-power-plant",
-    "branch": "ai-per-project",
-    "started_at": "2026-11-30T17:54:24.202243+00:00",
-    "updated_at": "2026-11-30T17:58:10.333646+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "c7efa3903cb0deefd7463865b23d992edba4b572",
-      "pr": 20,
-      "note": "逐项目交接与主仓索引合并，候选 CI 成功",
-      "next_action": "保存验证记录"
     },
-    "release_reason": "逐项目 AI 交接文档发布",
-    "released_at": "2026-11-30T17:58:14.950201+00:00"
+    "release_reason": "PP-060同口径燃料成本与标煤单价比较子单元已合并验收，转入求职门面与作品集升级",
+    "released_at": "2026-11-30T18:35:50.625839+00:00"
   }
 }
