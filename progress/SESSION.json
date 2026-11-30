@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-123",
     "owner": "codex-chemistry",
     "code_repository": "lanxinova/emission-monitoring",
@@ -13,23 +14,8 @@
       "pr": 3,
       "note": "脱硫与废水台账已合并；PR前后端检查成功",
       "next_action": "设备与安全增量验收"
-    }
-  },
-  "last": {
-    "task_id": "PP-122",
-    "owner": "codex-chemistry",
-    "code_repository": "lanxinova/smart-power-plant",
-    "branch": "chemistry-mvp",
-    "started_at": "2026-11-30T12:14:16.638080+00:00",
-    "updated_at": "2026-11-30T12:26:26.669244+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "bcb758471256669b5d808b11250a06c67ba6c6db",
-      "pr": 17,
-      "note": "主仓PR17已合并；独立Compose启动、鉴权与数据库迁移CI通过。",
-      "next_action": "发布环保、设备、安全三个增量"
     },
-    "release_reason": "化学监督MVP完成，转入业务仓验收",
-    "released_at": "2026-11-30T12:26:31.504122+00:00"
+    "release_reason": "环保仓合并",
+    "released_at": "2026-11-30T12:54:36.839115+00:00"
   }
 }
