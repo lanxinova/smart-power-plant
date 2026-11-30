@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feature/blend-lineage",
     "started_at": "2026-11-30T09:15:28.884500+00:00",
-    "updated_at": "2026-11-30T09:15:28.884514+00:00",
+    "updated_at": "2026-11-30T09:17:51.814779+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "5f1210e27b1bbb2fc043852ea6e2ef8611322217",
+      "pr": 7,
+      "note": "本地 60 项通过，核对干基硫与收到基水分换算",
+      "next_action": "签收远端检查与独立来源接口联测"
     }
   },
   "last": {
