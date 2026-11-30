@@ -1,90 +1,127 @@
-## 电厂数智化进度与工作接续
+# 数智化电厂 · 12 模块工业软件工程作品集（Smart Power Plant）
 
-将本项目交给其他 AI 时，从 [AI 源码导入指南](AI-IMPORT.md) 开始。
-统一工作记忆已设在本仓库的 [progress/](progress/README.md)。智能协作每轮先读 [规则](progress/AGENTS.md)、[摘要](progress/SUMMARY.md)、[当前重点](progress/CURRENT.md)、[任务台账](progress/TASKS.md)，收尾回写实际结果、证据和下一步。原有作品介绍及发布证据继续保留；远期能力路线见 [数智化路线](progress/ROADMAP.md)。
+> **将电厂一线运行痛点转化为可验证的后端一致性、数据血缘与辅助决策软件工程实践。**  
+> 在线交互作品集（含浏览器端故障演练台）：**[https://lanxinova.github.io/power-plant.html](https://lanxinova.github.io/power-plant.html)** ｜ 国内镜像总览：**[Gitee 仓库](https://gitee.com/lanxinova/smart-power-plant)**
 
-2026-10-10 已交付：11 个仓库的接续入口及隐患整改期限升级，见 [工作记忆接入](progress/evidence/2026-10-10-memory-integration.md) 和 [整改期限发布证据](progress/evidence/2026-10-10-hazard-deadlines.md)。下一项是煤质单位、基准与缺项核查。
+![Python](https://img.shields.io/badge/Python-3.11%2B%20%7C%20FastAPI-0f766e)
+![Database](https://img.shields.io/badge/Database-PostgreSQL%2016%20%7C%20SQLite-1d4ed8)
+![Frontend](https://img.shields.io/badge/Frontend-React%2018%20%7C%20TypeScript-0369a1)
+![Verification](https://img.shields.io/badge/CI-GitHub%20Actions%20%2B%20Contract%20Tests-15803d)
 
-# 智慧电厂业务软件作品集
+---
 
-以电厂采购、燃料、设备、隐患和能效场景练习业务软件开发与维护。面向电力企业内部招聘，重点展示业务理解、流程控制、数据可靠性及工程验证；按信息化、生产技术或安全管理岗位调整讲解深度。
+## 一、项目定位与核心工程价值
 
-**项目性质：个人软件原型与模拟场景。** 已有 10 个业务代码仓库；本仓库是导览与文档入口。尚未完成全平台联合验收，不宣称电厂生产投运、接入 DCS/SIS、替代现场两票制度或取得经济收益。
+发电厂生产管理横跨 **买煤 → 运煤 → 化验 → 堆存配煤 → 设备点检 → 安全隐患 → 化学制水 → 燃烧能效与环保排放**。传统信息化系统的常见问题并非“缺少录入页面”，而是**弱网重试产生重复工单、并发出入库被旧盘点单覆盖、收到基与干基或原煤吨价与标煤单价混算、规程升版污染历史台账**。
 
-- [求职与面试讲解卡：开场、代码案例与技术追问](progress/docs/INTERVIEW-CARDS-20261014.md)
-- [前沿技术主方案与国产备用设计：架构、配煤算例、切换验收](progress/docs/INTERVIEW-TECH-ROADMAP-20261014.md)（新增能力为设计，尚未实现）
-- [10 分钟演示路线](docs/DEMO.md)
-- [本轮化验输入发布证据](docs/RELEASE-COAL-FINITE-20261005.md)
-- [煤质输入内部招聘案例](https://github.com/nizuowanzhenbang/coal-quality-monitor/blob/d58a634e2dee43256ed27d6915903f70353f9219/docs/LAB-FINITE-VALUES.md)
-- [安全检查发布证据](docs/RELEASE-SAFETY-20261004.md)
-- [安全检查内部招聘讲解卡](https://github.com/nizuowanzhenbang/plant-safety/blob/24e33ec011c0d0cc3dd3d9dcc79dffb1440541df/docs/CHECK-HAZARD-OWNERSHIP.md)
-- [煤质发布证据](docs/RELEASE-COAL-QUALITY-20261004.md)
-- [设备点检固定基线](docs/RELEASE-STOCKTAKE-20261004.md)
-- [首次核对的历史证据快照](docs/EVIDENCE-20261003.md)
-- [长期迭代规划](docs/LONG-TERM-PLAN-20261003.md)
-- [本轮进度与下一步](docs/ITERATION-STATUS.md)
-- [维护记录与验收边界](docs/MAINTENANCE-20260912.md)
-- [后续建设路线](docs/ROADMAP.md)
-- [历史总体方案](docs/ARCHITECTURE-HISTORY.md)（含待验证设计，不作为交付证据）
+本作品集由 **1 个总览与证据主仓 + 10 个独立业务仓库 + 2 个主仓内子项目（化学监督、制水管理）** 组成，重点展示：
 
-## 历史交付状态（2026-10-05 核对，最新见 progress/）
+1. **跨服务最终一致性**：事务性 Outbox + 接收端唯一来源收据 + SHA-256 载荷指纹 + 严格身份回执，经双独立进程丢弃首次 ACK 与重启故障注入验证。
+2. **高并发账实守恒**：`BeforeValidator + Decimal` 拦截非有限数与精度越界；煤场盘点采用 `StocktakeBaseline` 失效哨兵（HTTP 409）与千分吨整数 **最大余额法（Largest Remainder Method）** 零尾差分摊。
+3. **工业数据口径与标煤算账契约**：打通燃料采购订单单价、入厂化验（干基硫折算收到基硫）与煤场单次库存快照，以精确交叉乘积比选 **7000 kcal/kg 标准煤单价（元/tce）**，识别“低原煤吨价、高标煤成本”假象。
+4. **版本冻结与克制的智能辅助**：化学监督按采样 UTC 日期冻结生效标准版本，设备点检冻结规程条款快照；燃煤能效按时间顺序 80/20 留出评估，未达基线自动降级为确定性规则。
 
-设备点检已通过 [PR #14](https://github.com/nizuowanzhenbang/equipment-inspection/pull/14) 集成到 main，固定演示提交为 `76d799c1fc781147ea6bbdeaff0ee57e8bc659db`。该基线包含离线重传、点检/验收与库存并发、运行配置、迁移恢复、可复现部署和前端升级，并新增数量精度、盘点归零、恢复目标隔离、采购收货重放幂等、状态竞争及过时盘点保护。#4–#9 的全部历史提交已纳入该基线，旧草稿已收拢。
+> **工程诚实边界**：本项目为面向电力信息化、数智化、后端架构与数据治理岗位的**个人软件原型**，全部使用虚构规程与模拟数据。未接入现场生产控制网（DCS/SIS），不替代“两票三制”与正式安全规程，亦不将模拟算例宣称为实测节煤收益。
 
-[设备点检发布证据](docs/RELEASE-STOCKTAKE-20261004.md)记录本地后端 492 项（含实际 PostgreSQL 186 项）、前端 16 项、远端 Chromium 11 项及 GitHub 检查。按固定提交的文档准备独立演示环境；合并与绿灯说明代码和指定检查的状态，现场投运仍需单独验收。
+---
 
-该设备版本要求旧 ADJUST 客户端更新并携带库存版本，缺失或过时返回 409；冲突后刷新库存并重新输入盘点数量，无需新数据库迁移。
+## 二、全厂模块协同与跨库契约架构
 
-煤质监督前轮通过 [PR #2](https://github.com/nizuowanzhenbang/coal-quality-monitor/pull/2) 合并，该轮固定 main 为 `f6efd459f596293fe21ddd44104eb48a957684b6`。化验重评保留运输预警及处理记录，合并计算批次风险，供应商重算保留运输扣分。完整后端35项（含新增14项实际数据库/API回归）、构建及 PR/新main Quality 均通过，见[煤质证据](docs/RELEASE-COAL-QUALITY-20261004.md)。
+```mermaid
+flowchart TB
+  subgraph FUEL["燃料供应链与配煤算账闭环"]
+    FP["fuel-procurement<br/>供应商 · 合同 · 采购订单单价"]
+    CT["coal-transport-monitor<br/>运煤重量 / 时长 / 铅封风控"]
+    CQ["coal-quality-monitor<br/>港口vs入厂化验 · 单位与基准强契约"]
+    CY["coal-yard-management<br/>严格FIFO · 并发盘点409 · 7000大卡标煤比价"]
+    CT -->|运输异常证据| CQ
+    FP <-->|订单履约核对 & 入场回执 / 单价核验| CY
+    CQ -->|入厂化验 St,d→St,ar 折算| CY
+  end
 
-安全检查已通过 [plant-safety PR #2](https://github.com/nizuowanzhenbang/plant-safety/pull/2) 合并，固定 main `24e33ec011c0d0cc3dd3d9dcc79dffb1440541df`。提交检查结果拒绝客户端指定隐患编号，正常转换由服务器保存真实关联。完整后端15项（含新增13项）、构建、PR/新main检查通过，见[发布证据](docs/RELEASE-SAFETY-20261004.md)。
+  subgraph OPS["设备点检、安全与化学监督闭环"]
+    AD["askdoc（历史参考）<br/>版本化规程条款快照格式"]
+    EI["equipment-inspection<br/>点检路线 · 条款快照冻结 · 备件采购"]
+    PS["plant-safety<br/>原子联动收据 · 三入口隐患状态机 · 危化品"]
+    CS["chemistry-supervision（主仓子项目）<br/>采样UTC日期规则冻结 · revision乐观锁审计"]
+    WT["water-treatment-management（主仓子项目）<br/>制水拓扑水量平衡 · 同工况膜渗透率与吨水成本"]
+    AD -.->|生成任务时冻结条款引用| EI
+    EI ==>|Transactional Outbox + 严格ACK| PS
+  end
 
-本轮化验创建和修改通过 [煤质 PR #3](https://github.com/nizuowanzhenbang/coal-quality-monitor/pull/3) 集成，固定 main `d58a634e2dee43256ed27d6915903f70353f9219`。8指标拒绝NaN、无穷及指数溢出并返回可序列化422；正常有限值、省略/null和既有预警/评分行为有回归。完整后端110项（含新增75项参数化回归）、构建和PR/新main检查通过，见[本轮证据](docs/RELEASE-COAL-FINITE-20261005.md)。
+  subgraph ENERGY["机组能效、燃机与环保监测"]
+    CE["coal-unit-efficiency<br/>反平衡耗差 · 时区血缘快照 · 80/20留出降级"]
+    EM["emission-monitoring<br/>烟气在线告警 · 脱硫与废水独立化验台账"]
+    GM["gas-fuel-metering<br/>标况温压补偿 · GC在线热值 · 三方日对账"]
+    GT["gas-turbine-performance<br/>ISO工况修正 · 性能基线退化监测 · 燃料缓存"]
+    CQ ==>|导出测量 + 操作者时区声明依据| CE
+    GM -->|热值与气量数据 / 本地缓存回退| GT
+  end
+```
 
-## 推荐先看什么
+---
 
-| 顺序 | 作品 | 能展示的能力 | 代码证据 |
-|---|---|---|---|
-| 1 | 设备点检与缺陷管理 | 弱网重传、缺陷闭环、角色审计、并发库存、迁移恢复与部署验收 | [固定基线 API 演示](https://github.com/nizuowanzhenbang/equipment-inspection/blob/76d799c1fc781147ea6bbdeaff0ee57e8bc659db/docs/DEMO.md)、[集成验证](docs/RELEASE-STOCKTAKE-20261004.md) |
-| 2 | 煤质监督 | 化验与运输预警保留、风险汇总及供应商扣分依据 | [输入校验与面试案例](https://github.com/nizuowanzhenbang/coal-quality-monitor/blob/d58a634e2dee43256ed27d6915903f70353f9219/docs/LAB-FINITE-VALUES.md)、[本轮验证](docs/RELEASE-COAL-FINITE-20261005.md)、[前轮重评保护](docs/RELEASE-COAL-QUALITY-20261004.md) |
-| 3 | 安全检查转隐患 | 业务断点、输入信任边界、权限拒绝和故障回滚 | [案例与面试追问](https://github.com/nizuowanzhenbang/plant-safety/blob/24e33ec011c0d0cc3dd3d9dcc79dffb1440541df/docs/CHECK-HAZARD-OWNERSHIP.md) |
-| 4 | 燃煤机组能效 | 模型留出评估、基线比较与规则降级；说明算法输入和适用边界 | [已合并的模型质量 PR #2](https://github.com/nizuowanzhenbang/coal-unit-efficiency/pull/2) |
+## 三、四大硬核源码案例（可直接点击核验）
 
-先完整讲透一项，再按岗位选择一到两项辅助案例。其余模块是扩展场景，不必在一次面试里逐项展示。
-
-## 模块索引
-
-| 仓库 | 业务范围 | 当前维护重点 |
+| 核心工程问题 | 解决方案与关键技术细节 | 固定源码与自动化验证证据 |
 |---|---|---|
-| [equipment-inspection](https://github.com/nizuowanzhenbang/equipment-inspection) | 设备台账、点检、缺陷、备件、两票原型 | 固定展示基线；收货重放、状态竞争与过时盘点保护已交付；下一项为采购创建及自动补货边界 |
-| [coal-quality-monitor](https://github.com/nizuowanzhenbang/coal-quality-monitor) | 煤质化验、合同指标、供应商评分 | 运输预警重评保护及非有限输入校验已交付；单位/范围等规则继续核查 |
-| [coal-transport-monitor](https://github.com/nizuowanzhenbang/coal-transport-monitor) | 运输重量、时长、铅封异常 | 编译修复、修正测试对象构造 |
-| [fuel-procurement](https://github.com/nizuowanzhenbang/fuel-procurement) | 供应商、合同、采购订单 | 应用与认证冒烟检查 |
-| [coal-yard-management](https://github.com/nizuowanzhenbang/coal-yard-management) | 入出场、库存、盘点、温度 | 温度筛选类型修复、基础检查 |
-| [plant-safety](https://github.com/nizuowanzhenbang/plant-safety) | 隐患排查与整改闭环 | 隐患关联隔离已交付；整改期限上限等边界待修 |
-| [emission-monitoring](https://github.com/nizuowanzhenbang/emission-monitoring) | 排放数据、告警、报表 | 构建修复、基础检查 |
-| [coal-unit-efficiency](https://github.com/nizuowanzhenbang/coal-unit-efficiency) | 燃煤机组能效分析 | 既有算法和接口回归测试 |
-| [gas-fuel-metering](https://github.com/nizuowanzhenbang/gas-fuel-metering) | 燃气计量、热值、对账 | 既有计量和接口回归测试 |
-| [gas-turbine-performance](https://github.com/nizuowanzhenbang/gas-turbine-performance) | 燃机与联合循环性能 | 既有性能和接口回归测试 |
+| **01 弱网丢回执下跨服务如何不漏单、不重单？** | 设备端缺陷与不可变 `SafetyOutbox` 同事务提交；安全端 `IntegrationReceipt` 校验规范化 JSON 的 SHA-256 指纹，配 8 次 `IntegrityError` 回滚重试环与三入口统一日序号表：重传幂等返回，篡改内容报 `409`。 | [Outbox 源码](https://github.com/lanxinova/equipment-inspection/blob/2312540c6d4c85ac0b921100937476067f87a506/backend/app/models/safety_outbox.py) · [原子收据源码](https://github.com/lanxinova/plant-safety/blob/6f12503f00fdd485a55e737f17d08e8ff8b833f0/backend/app/api/integration.py) · [双进程恢复证据](progress/evidence/2026-10-14-procurement-safety.md) |
+| **02 盘点期间并发拉煤出场如何防覆盖与尾差？** | 建盘点单写入 `StocktakeBaseline` 哨兵，任何出入库（含先入后出同总数）立即使旧盘点失效并报 `409`；审批按整数千克（`0.001t`）执行 `divmod` 最大余额法分摊，总和零尾差且不破坏 FIFO。 | [盘点并发源码](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/api/stocktake.py) · [PostgreSQL 并发测试](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/tests/test_yard_quantity.py) · [PR #5 记录](progress/logs/2026-11-29-PP-059-stocktake.md) |
+| **03 配煤算账如何破解“低原煤吨价假象”？** | 单次 SQL 快照读取两方案批次；校验唯一入厂化验折算收到基硫分，核验统一税费/交货口径或采购系统未取消订单单价；以 `Decimal` 交叉乘积比选 `7000 kcal/kg` 标煤单价（元/tce）与 GJ 成本。 | [标煤比价源码](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/services/blend_cost.py) · [配煤接口源码](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/api/blend.py) · [PR #8 记录](progress/logs/2026-12-01-PP-060-cost.md) |
+| **04 规程升版与模型漂移下如何防历史串版与误导？** | 化学监督按采样 UTC 日期锁定当时生效的标准版本，`revision` 乐观锁与审计同事务；点检任务冻结规程条款快照；燃煤能效按时间前 80% / 后 20% 留出对比均值基线，超界或不达标自动降级。 | [化学监督源码](projects/chemistry-supervision/backend/main.py) · [能效评估源码](https://github.com/lanxinova/coal-unit-efficiency/blob/a214bfddd79236f4bd9930899344c7b08e0b0db2/backend/app/algorithms/combustion_optimizer.py) · [条款快照记录](progress/logs/2026-11-30-PP-121-clauses.md) |
 
-历史维护记录中的 GitHub 写入 403 和草稿依赖链是当时的状态。设备点检、煤质监督与安全检查按各自发布快照完成集成；其他模块的历史维护重点保留作索引，本轮实施煤质输入修复，未重新验收全部仓库。`gas-emission-monitoring` 在 2026-09-12 记录中为空仓库，本轮未重新检查，不计入这份作品集的已实现模块。
+---
 
-## 如何评价这套作品
+## 四、12 个业务模块仓库与入口矩阵
 
-- **业务理解**：能描述数据来自哪里、交给谁、如何处理异常。
-- **实现能力**：能沿着前端请求、后端校验、数据库记录讲清一条链路。
-- **质量意识**：有可重跑的测试和构建，知道测试覆盖不到什么。
-- **信息化运维意识**：能说明账户权限、配置、备份恢复和接口故障的处理方案；计划中的能力明确标注。
-- **诚实边界**：规则模型不等于经校准的工业模型，模拟数据不等于现场验证，HMAC 记录不等于第三方法律电子签章服务。
+| 领域 | 模块名称 | 仓库 / 目录入口 | 默认分支 | 核心业务闭环 |
+|---|---|---|---|---|
+| **燃料与煤场** | 燃料采购管理 | [lanxinova/fuel-procurement](https://github.com/lanxinova/fuel-procurement) | `main` | 供应商准入评分、合同分级审批、采购订单履约与煤场入库回执 |
+| | 煤炭运输监控 | [lanxinova/coal-transport-monitor](https://github.com/lanxinova/coal-transport-monitor) | `main` | 运煤车到发重量亏吨（>3‰）、超时与铅封异常筛查告警 |
+| | 煤质化验监督 | [lanxinova/coal-quality-monitor](https://github.com/lanxinova/coal-quality-monitor) | `main` | 港口 vs 入厂六维化验比对、热值单位与分析基准强校验、测量血缘导出 |
+| | 煤场库存与配煤 | [lanxinova/coal-yard-management](https://github.com/lanxinova/coal-yard-management) | `master` | 严格 FIFO 出场、三档温度防自燃、并发盘点保护、同快照配煤与标煤单价试算 |
+| **设备与安全** | 设备点检与备件 | [lanxinova/equipment-inspection](https://github.com/lanxinova/equipment-inspection) | `main` | 路线与化学定期触发、规程条款快照、离线重传幂等、缺陷闭环与安全 Outbox |
+| | 安全与危化品 | [lanxinova/plant-safety](https://github.com/lanxinova/plant-safety) | `main` | 危化品版本冲突保护、安全检查归属隔离、三入口隐患状态机与整改期限 |
+| **化学与环保** | 化学监督工作台 | [projects/chemistry-supervision](projects/chemistry-supervision/README.md) | 主仓 `main` | 水/汽/油版本化规则发布、按采样 UTC 日期冻结判定、仪表比对与异常审批审计 |
+| | 制水管理分析 | [projects/water-treatment-management](projects/water-treatment-management/README.md) | 主仓 `main` | 制水线班次水量平衡、累计体积回收率、吨水直接成本与同工况膜相对渗透率 |
+| | 烟气排放与废水 | [lanxinova/emission-monitoring](https://github.com/lanxinova/emission-monitoring) | `master` | SO₂/NOx/烟尘监测超标闭环、合规月报及脱硫/废水离线化验唯一身份台账 |
+| **能效与燃机** | 燃煤机组能效 | [lanxinova/coal-unit-efficiency](https://github.com/lanxinova/coal-unit-efficiency) | `master` | 反平衡锅炉效率与供电煤耗耗差、煤质时区血缘预览、时间留出评估与降级 |
+| | 燃气燃料计量 | [lanxinova/gas-fuel-metering](https://github.com/lanxinova/gas-fuel-metering) | `main` | 管道气标况温压补偿、GC 在线组分热值、计量质量判定与三方日对账 |
+| | 燃机性能监测 | [lanxinova/gas-turbine-performance](https://github.com/lanxinova/gas-turbine-performance) | `main` | 燃机与联合循环 ISO 工况修正、出厂性能基线偏差识别与上游燃气缓存回退 |
 
-### 燃料培训 · 规程引用与点检
+*(注：本地规程条款提取工具 [lanxinova/askdoc](https://github.com/lanxinova/askdoc) 已暂停功能迭代，固定版本仅作点检条款引用结构参考，详见 [askdoc 说明](docs/ai-handoff/askdoc.md)。)*
 
-[askdoc](https://github.com/lanxinova/askdoc/pull/1) 提供本地条款导出、版本比较与可选混合检索。[设备点检](https://github.com/lanxinova/equipment-inspection/pull/18) 在模板测点绑定引用，并在任务生成时保存检查项与原版本。两版虚构规程的复跑方法见 [PP-121 验收记录](progress/logs/2026-11-30-PP-121-clauses.md)。
+---
 
-### 化学监督与 LIMS 模拟化验
+## 五、求职面试导览与快速核验
 
-[工作台与演示步骤](projects/chemistry-supervision/README.md) · [验收记录](progress/logs/2026-11-30-PP-122-chemistry.md)。支持版本化水汽及油样标准、仪表比对和异常分级审批归档。
+### 1. 面试讲解与现场演示材料
+- **[在线交互式故障演练台（推荐面试共享屏幕使用）](https://lanxinova.github.io/power-plant.html#sandbox)**：零环境依赖，点按演示 Outbox 丢回执重传、盘点并发 409、配煤标煤单价算账与采样日期规则冻结。
+- **[核心源码逐行拆解与高频压力追问通关手册](progress/docs/INTERVIEW-CODE-WALKTHROUGH-20261201.md)**：针对 4 段必考核心事务/算法代码的逐行导读，以及工程边界、协作方式标准应答。
+- **[求职讲解卡与岗位定制话术](progress/docs/INTERVIEW-CARDS-20261014.md)** ｜ **[从零开始的通俗面试问答练习册](progress/docs/INTERVIEW-ANSWER-GUIDE.md)**
+- **[10 分钟本地演示路线](docs/DEMO.md)** ｜ **[前沿智能辅助与国产化备用架构设计](progress/docs/INTERVIEW-TECH-ROADMAP-20261014.md)**（待实施设计稿）
 
-配套业务改动包括[设备定期工作与仪表缺陷](https://github.com/lanxinova/equipment-inspection/pull/19)、[化学作业风险与危化品台账](https://github.com/lanxinova/plant-safety/pull/7)、[脱硫与废水化验记录](https://github.com/lanxinova/emission-monitoring/pull/3)。固定发布版本和跨仓验收结果统一保存在 [progress 工作记录](progress/logs/2026-11-30-PP-122-chemistry.md)。
+### 2. 本仓自检与跨仓证据核验命令
+主仓内置纯 Python 标准库编写的结构与远端发布核验工具 `progress_tools`，对文档本地链接、会话状态及 [RELEASES.json](progress/RELEASES.json) 登记的固定提交和 GitHub Actions 检查结果执行强校验：
 
-[制水管理离线分析与双班样例](projects/water-treatment-management/README.md) · [验收记录](progress/logs/2026-11-30-PP-126-water.md)。
+```bash
+# 运行主仓 25 项进度工具回归测试
+python -m unittest discover -s tests -v
+
+# 运行制水管理子项目离线分析回归与样例复算
+cd projects/water-treatment-management && python -m unittest -v && python analysis.py demo.json && cd ../..
+
+# 核对中央台账结构与本地链接完整性（离线）及 GitHub 真实合并/CI 状态（在线）
+python -m progress_tools check --offline
+python -m progress_tools --repo lanxinova/smart-power-plant check --remote
+```
+
+---
+
+## 六、研发治理、版本化工作记忆与历史档案
+
+为防止多模块长期迭代中的重复建设、口径漂移与证据遗失，本项目在 [progress/](progress/README.md) 维护版本化工程台账：
+
+- **进度与规划**：[全局摘要 SUMMARY.md](progress/SUMMARY.md) · [当前交接 CURRENT.md](progress/CURRENT.md) · [任务队列 TASKS.md](progress/TASKS.md) · [仓库基线 REPOSITORIES.md](progress/REPOSITORIES.md) · [能力演进路线 ROADMAP.md](progress/ROADMAP.md) · [架构决策记录 DECISIONS.md](progress/DECISIONS.md)
+- **源码导入与模块交接**：跨环境检出指南见 [AI-IMPORT.md](AI-IMPORT.md)，12 个模块各自的链路入口与回归命令见 [AI-HANDOFF.md](AI-HANDOFF.md)，协作与回写规范见 [AGENTS.md](AGENTS.md) 及 [progress/AGENTS.md](progress/AGENTS.md)。
+- **早期阶段归档证据**：[煤质非有限数保护](docs/RELEASE-COAL-FINITE-20261005.md) · [安全检查归属隔离](docs/RELEASE-SAFETY-20261004.md) · [煤质重评保护](docs/RELEASE-COAL-QUALITY-20261004.md) · [设备库存与收货基线](docs/RELEASE-STOCKTAKE-20261004.md) · [早期总体方案归档](docs/ARCHITECTURE-HISTORY.md)

@@ -1,5 +1,10 @@
 # 当前摘要
 
+## 2026-12-01 · PP-060 同口径标煤比价与 PP-129 求职旗舰门面升级
+
+- **PP-060 同口径燃料成本比较已合并**：[coal-yard-management PR #8](https://github.com/lanxinova/coal-yard-management/pull/8)（`117f862b68d85ecae97fc2040f93f25d3edc679a`），在单次库存快照下支持统一税费/交货口径声明与燃料采购未取消订单单价核验，以精确 `Decimal` 交叉乘积比选 `7000 kcal/kg` 标准煤单价（元/tce）与 GJ 成本，并提供前端试算页。本地 64 项、前端构建及候选/master 三项 CI（含 PostgreSQL 16）全部通过。[验收记录](logs/2026-12-01-PP-060-cost.md)
+- **PP-129 求职展示与核心源码通关升级**：[个人作品站 PR #5](https://github.com/lanxinova/lanxinova.github.io/pull/5)（`693d188d35ea99da87f97ac27e182c461ab6c474`）上线 12 模块全景与浏览器端“交互式工程故障与口径演练台”；主仓重构旗舰版 [README.md](../README.md) 并新增 [4 段核心源码逐行拆解与高压追问通关手册](docs/INTERVIEW-CODE-WALKTHROUGH-20261201.md)。[记录](logs/2026-12-01-PP-129-portfolio-makeover.md)
+
 制水管理离线分析首版已交付，覆盖虚构拓扑、班次状态、水量平衡、同工况相对渗透率与单位产水直接成本。后续按需评审数据库、权限和网页。[PP-126 验收记录](logs/2026-11-30-PP-126-water.md)
 
 化学专项 PP-122 至 PP-125 已合并。[固定提交、验证与边界](logs/2026-11-30-PP-122-chemistry.md)。制水管理保留在路线图；askdoc 暂停迭代。

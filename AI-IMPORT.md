@@ -25,7 +25,7 @@
 | plant-safety | main | c8dd9699542f86004f6b11e1a29bffbe948f1119 | 化学作业与隐患整改，`backend/app/api/chemical.py`、`safety_checks.py`、`hazards.py` |
 | emission-monitoring | master | 7c4329e908fed274e8911149e0e4176e7a03022f | 排放监测和脱硫废水化验，`backend/app/api/readings.py`、`standards.py`、`lab.py` |
 | coal-quality-monitor | main | e814f6b8e6e4c9bc2a219220281b9d4df2102896 | 煤质化验、批次与校验，`backend/app/api/tests.py`、`batches.py`、`backend/app/services/measurements.py` |
-| coal-yard-management | master | 3f90dd29bc96100db3c0f1acbda8fe71d65d0b64 | 出入库、盘点、配煤与化验来源，`backend/app/api/stocktake.py`、`blend.py`、`backend/app/services/blend_lab.py` |
+| coal-yard-management | master | 117f862b68d85ecae97fc2040f93f25d3edc679a | 出入库、盘点、配煤化验来源与同口径标煤成本，`backend/app/api/stocktake.py`、`blend.py`、`backend/app/services/blend_lab.py`、`blend_cost.py` |
 | coal-transport-monitor | main | 97177a7539af8506de886d9b30e6f33c5b1ffcf9 | 运输与异常，仓内 `README.md`、`backend/`、`frontend/` |
 | fuel-procurement | main | a65210651d546d817cb52570777056a343e034b5 | 供应商、合同与采购订单，仓内 `README.md`、`backend/`、`frontend/` |
 | coal-unit-efficiency | master | d28cfbce56417d83945651e803350b1f6983c608 | 燃煤机组能效和情景试算，仓内 `README.md`、`backend/`、`frontend/` |

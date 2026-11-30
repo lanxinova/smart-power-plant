@@ -1,5 +1,10 @@
 # 当前工作与接续
 
+## 2026-12-01 · PP-060 成本子单元与 PP-129 求职门面升级
+
+- **PP-060 同口径燃料成本比较（已合并）**：[煤场 PR #8](https://github.com/lanxinova/coal-yard-management/pull/8) 已合并至 `master`（`117f862b68d85ecae97fc2040f93f25d3edc679a`），支持统一税费/交货口径单价声明、燃料采购订单单价防伪核验、原煤吨价与 `7000 kcal/kg` 标煤单价精确比选及前端比价页；本地 64 项、前端构建与候选/master 三项 CI（含 PostgreSQL 16）通过。下一单元衔接燃烧与排放多约束比较。[验收记录](logs/2026-12-01-PP-060-cost.md)
+- **PP-129 求职门面、交互演练台与源码拆解（已交付）**：[作品站 PR #5](https://github.com/lanxinova/lanxinova.github.io/pull/5)（`693d188d35ea99da87f97ac27e182c461ab6c474`）上线零后端依赖的交互式故障演练台（Outbox 丢回执、盘点并发 409、标煤比价算账、采样 UTC 规则冻结）；主仓更新旗舰 [README.md](../README.md) 与 [核心源码通关手册](docs/INTERVIEW-CODE-WALKTHROUGH-20261201.md)。[本轮记录](logs/2026-12-01-PP-129-portfolio-makeover.md)
+
 制水管理离线分析首版已交付，覆盖虚构拓扑、班次状态、水量平衡、同工况相对渗透率与单位产水直接成本。后续按需评审数据库、权限和网页。[PP-126 验收记录](logs/2026-11-30-PP-126-water.md)
 
 化学专项 PP-122 至 PP-125 已合并。[固定提交、验证与边界](logs/2026-11-30-PP-122-chemistry.md)。制水管理按照 PP-126 接续；askdoc 暂停迭代。
