@@ -85,3 +85,5 @@
 [工作台与演示步骤](projects/chemistry-supervision/README.md) · [验收记录](progress/logs/2026-11-30-PP-122-chemistry.md)。支持版本化水汽及油样标准、仪表比对和异常分级审批归档。
 
 配套业务改动包括[设备定期工作与仪表缺陷](https://github.com/lanxinova/equipment-inspection/pull/19)、[化学作业风险与危化品台账](https://github.com/lanxinova/plant-safety/pull/7)、[脱硫与废水化验记录](https://github.com/lanxinova/emission-monitoring/pull/3)。固定发布版本和跨仓验收结果统一保存在 [progress 工作记录](progress/logs/2026-11-30-PP-122-chemistry.md)。
+
+[制水管理离线分析与双班样例](projects/water-treatment-management/README.md) · [验收记录](progress/logs/2026-11-30-PP-126-water.md)。

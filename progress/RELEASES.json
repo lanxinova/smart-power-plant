@@ -259,6 +259,15 @@
         "frontend",
         "postgresql"
       ]
+    },
+    {
+      "task_id": "PP-126",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "a98ecfe182edfe59c4afbddd50d0f13926c51c20",
+      "pr": 18,
+      "checks": [
+        "progress"
+      ]
     }
   ]
 }
