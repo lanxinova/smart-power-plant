@@ -4,6 +4,7 @@
 https://github.com/nizuowanzhenbang/smart-power-plant/tree/main/progress （公开，默认分支 main，进度文件位于 progress/）。
 
 ## 开工先读
+跨仓导入与模块源码入口见 [AI-IMPORT.md](AI-IMPORT.md)。
 
 在分析或修改业务代码前，通过可用 GitHub 连接或已认证的 gh/git，读取 smart-power-plant 默认分支最新 `progress/AGENTS.md`、`progress/SUMMARY.md`、`progress/CURRENT.md`、`progress/TASKS.md`。按本轮范围再读 `REPOSITORIES.md`、`DECISIONS.md` 和相关日志/证据。读取路径是 smart-power-plant 的 progress/ 目录，不是当前代码仓库。
 
