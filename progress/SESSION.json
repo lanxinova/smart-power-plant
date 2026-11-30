@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-121",
     "owner": "codex-fuel-slice",
     "code_repository": "lanxinova/equipment-inspection",
@@ -13,23 +14,8 @@
       "pr": 18,
       "note": "设备候选全部检查通过，已合并至main。双版本跨仓和Chromium联测通过",
       "next_action": "核验合并提交并回写项目索引"
-    }
-  },
-  "last": {
-    "task_id": "PP-121",
-    "owner": "codex-fuel-slice",
-    "code_repository": "lanxinova/askdoc",
-    "branch": "fuel-clause-snapshot",
-    "started_at": "2026-11-30T10:06:02.996104+00:00",
-    "updated_at": "2026-11-30T10:12:33.689649+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "9e2da822b95d4d0f04e20621af9253a5a7e0f796",
-      "pr": 1,
-      "note": "知识库PR1已合并，8项通过",
-      "next_action": "设备端联测"
     },
-    "release_reason": "切换至设备端",
-    "released_at": "2026-11-30T10:12:38.192589+00:00"
+    "release_reason": "两仓合并，回写固定发布与证据",
+    "released_at": "2026-11-30T10:23:05.759676+00:00"
   }
 }
