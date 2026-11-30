@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-130",
     "owner": "session-20261201-batch2",
     "code_repository": "lanxinova/equipment-inspection",
@@ -13,23 +14,8 @@
       "pr": 20,
       "note": "设备PR20已合并，后端、前端、安全契约、Compose浏览器与PostgreSQL五项CI全部通过",
       "next_action": "释放PP-130并推进PP-060净烟气SO2排放约束"
-    }
-  },
-  "last": {
-    "task_id": "PP-060",
-    "owner": "session-20261201-portfolio",
-    "code_repository": "lanxinova/coal-yard-management",
-    "branch": "feat/blend-fuel-cost-20261201",
-    "started_at": "2026-11-30T18:22:41.178638+00:00",
-    "updated_at": "2026-11-30T18:35:42.264211+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "117f862b68d85ecae97fc2040f93f25d3edc679a",
-      "pr": 8,
-      "note": "煤场PR8已合并，本地64项、前端构建及候选三项CI含PostgreSQL全部通过",
-      "next_action": "更新作品集展示页、主仓旗舰README与中央台账"
     },
-    "release_reason": "PP-060同口径燃料成本与标煤单价比较子单元已合并验收，转入求职门面与作品集升级",
-    "released_at": "2026-11-30T18:35:50.625839+00:00"
+    "release_reason": "PP-130设备周期维护与检定提醒及并发去重已合并验收",
+    "released_at": "2026-11-30T19:14:35.293956+00:00"
   }
 }
