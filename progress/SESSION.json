@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "chemistry-mvp",
     "started_at": "2026-11-30T12:14:16.638080+00:00",
-    "updated_at": "2026-11-30T12:24:43.083793+00:00",
+    "updated_at": "2026-11-30T12:26:26.669244+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "9922b57133a6886b75f6de0b91ebde3834a0dd49",
+      "phase": "merged",
+      "commit": "bcb758471256669b5d808b11250a06c67ba6c6db",
       "pr": 17,
-      "note": "SQLite 与 PostgreSQL 各21项；前端构建及浏览器四阶段闭环通过",
-      "next_action": "检查化学工作台和其余三个业务仓候选"
+      "note": "主仓PR17已合并；独立Compose启动、鉴权与数据库迁移CI通过。",
+      "next_action": "发布环保、设备、安全三个增量"
     }
   },
   "last": {
