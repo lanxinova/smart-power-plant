@@ -6,6 +6,8 @@
 
 > 请接手 lanxinova 的 Smart Power Plant。我的任务是【填入目标】，涉及【填入模块】。使用这份 AI-IMPORT.md 找到总览仓和目标仓。先读总览仓 AGENTS.md、progress/AGENTS.md、SUMMARY.md、CURRENT.md、TASKS.md，以及目标仓自己的 AGENTS.md（如有）。确认读到的 Git 提交、现有功能和本轮范围后，再沿源码入口核查。修改后按目标仓命令验证。报告变更文件、实际测试结果和仍待验证的部分。沿用虚构数据和离线工作流。
 
+已有明确模块时，直接打开 [每项目 AI 交接清单](AI-HANDOFF.md)。
+
 ## 读取顺序
 
 1. 打开主仓 [AGENTS.md](https://github.com/lanxinova/smart-power-plant/blob/main/AGENTS.md) 和 [progress/AGENTS.md](https://github.com/lanxinova/smart-power-plant/blob/main/progress/AGENTS.md)。它们规定任务认领、检查点和证据记录。
