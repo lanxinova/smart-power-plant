@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/plant-safety",
     "branch": "feat/fuel-risk-measures-20261201",
     "started_at": "2026-12-01T03:38:22.664038+00:00",
-    "updated_at": "2026-12-01T03:48:06.113119+00:00",
+    "updated_at": "2026-12-01T03:49:39.041540+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "dc24df94af0a8ae9744a7c22238cbf2125247bd8",
+      "phase": "merged",
+      "commit": "08a34543f87a86651e898c315749df59c6ee3e8e",
       "pr": 8,
-      "note": "Opened plant-safety PR #8 for fuel risk measure checks and idempotent hazard traceability",
-      "next_action": "Wait for backend, postgresql, and frontend CI checks then merge"
+      "note": "plant-safety PR #8 merged with backend, postgresql, and frontend green",
+      "next_action": "release PP-133 and claim PP-134"
     }
   },
   "last": {
