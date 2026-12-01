@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-070",
     "owner": "session-20261201-batch5",
     "code_repository": "lanxinova/equipment-inspection",
@@ -13,23 +14,8 @@
       "pr": 21,
       "note": "equipment-inspection PR #21 merged with all 5 CI checks green including zero-vuln frontend audit",
       "next_action": "release PP-070 and claim PP-080"
-    }
-  },
-  "last": {
-    "task_id": "PP-137",
-    "owner": "session-20261201-batch4",
-    "code_repository": "lanxinova/smart-power-plant",
-    "branch": "feat/water-treatment-workbench-20261201",
-    "started_at": "2026-12-01T05:03:33.053579+00:00",
-    "updated_at": "2026-12-01T05:14:00.764001+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "f04ddd9870b901f5fc2ccee9dd4be677766774ae",
-      "pr": 24,
-      "note": "smart-power-plant PR #24 merged with water_treatment and progress CI green",
-      "next_action": "release PP-137 and archive Batch 4 in RELEASES.json"
     },
-    "release_reason": "PP-137 merged at f04ddd9870b901f5fc2ccee9dd4be677766774ae",
-    "released_at": "2026-12-01T05:14:08.385859+00:00"
+    "release_reason": "PP-070 merged at 9a1755a85a74b1fb88b6814e18facbb42c97b7fa",
+    "released_at": "2026-12-01T08:23:48.821819+00:00"
   }
 }
