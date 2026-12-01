@@ -27,6 +27,9 @@
 | PP-135 | 能力基础 | 已合并 | 煤场出场账面依据到机组能效试算的可核验消耗血缘 | 能效 [PR #9](https://github.com/lanxinova/coal-unit-efficiency/pull/9)（`3a374646`），三项CI含PG通过；[记录](logs/2026-12-01-PP-135-consumption-lineage.md) |
 | PP-136 | 深化 | 已合并 | 配煤稳燃挥发分下限与机组氧量/NOx 排放耦合校核 | 煤场 [PR #11](https://github.com/lanxinova/coal-yard-management/pull/11)（`343bb669`），三项CI含PG通过；[记录](logs/2026-12-01-PP-136-blend-combustion.md) |
 | PP-137 | 化学专业 | 已合并 | 制水管理持久化台账、角色权限、异常闭环与趋势看板 | 主仓 [PR #24](https://github.com/lanxinova/smart-power-plant/pull/24)（`f04ddd98`），容器化PG验收通过；[记录](logs/2026-12-01-PP-137-water-workbench.md) |
+| PP-138 | 深化 | 待做 | 设备故障预测校准与可靠性曲线前端工作台 | 显式标注未校准风险分，接入回测/Platt 校准、基线对比、可靠性分箱图与退化保护前端测试 |
+| PP-139 | 深化 | 待做 | 经营协同情景比选与燃烧建议效果归因前端工作台 | 补齐电价/负荷/检修/燃料情景比选页与建议执行归因、干扰剔除及失败复盘看板 |
+| PP-140 | 燃气条线 | 待做 | 燃气计量标况热值血缘导出与联合循环性能情景试算跨仓联调 | 对齐燃气两仓契约与双进程联调回归，补齐非现场 DCS 边界与血缘摘要验签 |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |
