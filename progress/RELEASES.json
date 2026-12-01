@@ -421,6 +421,35 @@
         "backend",
         "frontend"
       ]
+    },
+    {
+      "task_id": "PP-142",
+      "repository": "lanxinova/gas-turbine-performance",
+      "commit": "0057494a682a559e015c4601bfd1d9b28eb9e6b9",
+      "pr": 4,
+      "checks": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "task_id": "PP-143",
+      "repository": "lanxinova/gas-fuel-metering",
+      "commit": "75cef1ce8f8127401161e12deba60daa4c1537a8",
+      "pr": 8,
+      "checks": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "task_id": "PP-144",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "1752bda29cb85c64d5c75a9e9834400f716e88f0",
+      "pr": 30,
+      "checks": [
+        "cross_plant_contracts"
+      ]
     }
   ]
 }
