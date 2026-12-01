@@ -31,6 +31,9 @@
 | PP-139 | 深化 | 已合并 | 经营协同情景比选与燃烧建议效果归因前端工作台 | 能效 [PR #12](https://github.com/lanxinova/coal-unit-efficiency/pull/12)（`f6f4e7df`），交付 `/dispatch` 负电价/检修/爬坡协同比选页与 `/optimization` 归因验证及失败复盘看板；三项 CI 含 PG 通过；[记录](logs/2026-12-01-PP-139-dispatch-outcome-ui.md) |
 | PP-140 | 燃气条线 | 已合并 | 燃气计量标况热值血缘导出（`gas-metering-lineage/v1`） | 燃气计量 [PR #7](https://github.com/lanxinova/gas-fuel-metering/pull/7)（`88b12321`），双单位标况热值、时间差/有效性拦截与 SHA-256 摘要导出，112 项与双仓 CI 通过；[记录](logs/2026-12-01-PP-140-141-gas-lineage.md) |
 | PP-141 | 燃气条线 | 已合并 | 燃机性能血缘验签、ISO 2314/联合循环只读情景试算与出力跨仓接口 | 燃机性能 [PR #3](https://github.com/lanxinova/gas-turbine-performance/pull/3)（`6012943a`），验签试算、沃泊偏离/过期检定告警、补齐 `turbine-output`，110 项与真实双应用联调及 CI 通过；[记录](logs/2026-12-01-PP-140-141-gas-lineage.md) |
+| PP-142 | 燃气条线 | 待做 | 燃机性能血缘验签与 ISO 2314/联合循环情景试算前端工作台 | 接入 `POST /api/v1/integration/fuel-lineage/preview`，支持 JSON 粘贴/演练预设、摘要篡改拦截与修正结果展示 |
+| PP-143 | 燃气条线 | 待做 | 燃气计量标况热值血缘导出前端工作台 | 接入 `GET /api/integration/fuel-lineage/export`，支持挑选 VALID 读数、填写时区与时间依据、生成并复制带 SHA-256 摘要血缘载荷 |
+| PP-144 | 平台基础 | 待做 | 燃煤与燃气双条线跨仓契约核验脚手架与自动化 CI | 在主仓落地双条线跨仓契约核验脚本、单元测试与 GitHub Actions 工作流，支持独立向量校验与本地多仓真实联调 |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |
