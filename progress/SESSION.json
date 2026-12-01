@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-090",
     "owner": "session-20261201-batch5",
     "code_repository": "lanxinova/coal-unit-efficiency",
@@ -13,23 +14,8 @@
       "pr": 11,
       "note": "PR #11 merged with backend, frontend and scenario_postgresql CI green",
       "next_action": "Release PP-090 lease and archive Batch 5"
-    }
-  },
-  "last": {
-    "task_id": "PP-080",
-    "owner": "session-20261201-batch5",
-    "code_repository": "lanxinova/coal-unit-efficiency",
-    "branch": "feat/economic-dispatch-scenarios-20261201",
-    "started_at": "2026-12-01T08:23:56.613304+00:00",
-    "updated_at": "2026-12-01T08:29:02.944420+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "532bec1a109e66ae4d677ba5678bbef5b04c64b3",
-      "pr": 10,
-      "note": "coal-unit-efficiency PR #10 merged with backend, frontend, and scenario_postgresql green",
-      "next_action": "release PP-080 and claim PP-090"
     },
-    "release_reason": "PP-080 merged at 532bec1a109e66ae4d677ba5678bbef5b04c64b3",
-    "released_at": "2026-12-01T08:29:12.017408+00:00"
+    "release_reason": "PP-090 merged to lanxinova/coal-unit-efficiency master",
+    "released_at": "2026-12-01T08:39:22.405340+00:00"
   }
 }
