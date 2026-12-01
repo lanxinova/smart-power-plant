@@ -313,6 +313,37 @@
         "frontend",
         "evidence_postgresql"
       ]
+    },
+    {
+      "task_id": "PP-135",
+      "repository": "lanxinova/coal-unit-efficiency",
+      "commit": "3a37464610bb5ada15c6755738edfabea5a3051e",
+      "pr": 9,
+      "checks": [
+        "backend",
+        "frontend",
+        "scenario_postgresql"
+      ]
+    },
+    {
+      "task_id": "PP-136",
+      "repository": "lanxinova/coal-yard-management",
+      "commit": "343bb669739f7a6bf68df89de4102e475e6e6ac2",
+      "pr": 11,
+      "checks": [
+        "backend",
+        "frontend",
+        "evidence_postgresql"
+      ]
+    },
+    {
+      "task_id": "PP-137",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "f04ddd9870b901f5fc2ccee9dd4be677766774ae",
+      "pr": 24,
+      "checks": [
+        "water_treatment"
+      ]
     }
   ]
 }

@@ -25,10 +25,10 @@
 | plant-safety | main | 08a34543f87a86651e898c315749df59c6ee3e8e | 燃料与化学作业核查、未落实措施幂等转隐患及整改追溯，`backend/app/api/fuel_safety.py`、`chemical.py`、`safety_checks.py`、`hazards.py` |
 | emission-monitoring | master | 7c4329e908fed274e8911149e0e4176e7a03022f | 排放监测和脱硫废水化验，`backend/app/api/readings.py`、`standards.py`、`lab.py` |
 | coal-quality-monitor | main | bca3cea5d4a6030b36c6d5b852f36ae7d52e639b | 煤质化验、采制样交接链与检定快照，`backend/app/api/samples.py`、`tests.py`、`batches.py`、`backend/app/services/sample_custody.py` |
-| coal-yard-management | master | 0f1f07cf80fa7a318f7e801327376eb568e4b6e1 | 出入库、盘点、滚动库存预测、防二次扣账作业记录与四维配煤，`backend/app/api/forecast_ops.py`、`stocktake.py`、`blend.py`、`backend/app/services/forecast.py` |
+| coal-yard-management | master | 343bb669739f7a6bf68df89de4102e475e6e6ac2 | 出入库、盘点、滚动库存预测、防二次扣账作业记录与六维配煤（化验/标煤成本/SO2/稳燃Vdaf/氧量NOx），`backend/app/api/forecast_ops.py`、`blend.py`、`backend/app/services/blend_combustion.py` |
 | coal-transport-monitor | main | 97177a7539af8506de886d9b30e6f33c5b1ffcf9 | 运输与异常，仓内 `README.md`、`backend/`、`frontend/` |
 | fuel-procurement | main | a65210651d546d817cb52570777056a343e034b5 | 供应商、合同与采购订单，仓内 `README.md`、`backend/`、`frontend/` |
-| coal-unit-efficiency | master | d28cfbce56417d83945651e803350b1f6983c608 | 燃煤机组能效和情景试算，仓内 `README.md`、`backend/`、`frontend/` |
+| coal-unit-efficiency | master | 3a37464610bb5ada15c6755738edfabea5a3051e | 燃煤机组能效、煤场出场FIFO消耗血缘加权试算与稳燃氧量窗口，`backend/app/routers/integration.py`、`backend/app/services/yard_consumption_lineage.py` |
 | gas-fuel-metering | main | a9ce222ef91a86c2cc34c76e659a08cd7d2b612c | 燃气计量与对账，仓内 `README.md`、`backend/`、`frontend/` |
 | gas-turbine-performance | main | d058cedb7c715769c5e49bfca23eacf4de983f59 | 燃机与联合循环性能，仓内 `README.md`、`backend/`、`frontend/` |
 | askdoc | main | 9e2da822b95d4d0f04e20621af9253a5a7e0f796 | 已暂停迭代。需要查阅既有条款格式时读 `ask_doc.py`、`clause_store.py` |
@@ -36,7 +36,7 @@
 主仓内的两个子项目随主仓一起导入：
 
 - 化学监督的版本化标准、样品、仪表比对和异常闭环见 `projects/chemistry-supervision/`。从项目 README、AGENTS.md、`backend/main.py` 与 `frontend/src/main.tsx` 开始。发布与证据见 [PP-122 至 PP-125](https://github.com/lanxinova/smart-power-plant/blob/main/progress/logs/2026-11-30-PP-122-chemistry.md)。
-- 制水的虚构单线、班次与指标见 `projects/water-treatment-management/`。从项目 README、AGENTS.md、`analysis.py` 和 `demo.json` 开始。发布与证据见 [PP-126](https://github.com/lanxinova/smart-power-plant/blob/main/progress/logs/2026-11-30-PP-126-water.md)。
+- 制水的虚构制水线、双库台账、角色权限、异常闭环与趋势看板见 `projects/water-treatment-management/`。从项目 README、AGENTS.md、`backend/main.py`、`frontend/src/main.tsx` 和 `analysis.py` 开始。发布与证据见 [PP-126](https://github.com/lanxinova/smart-power-plant/blob/main/progress/logs/2026-11-30-PP-126-water.md) 与 [PP-137](https://github.com/lanxinova/smart-power-plant/blob/main/progress/logs/2026-12-01-PP-137-water-workbench.md)。
 
 ## 导入命令
 
@@ -55,5 +55,5 @@ git -C equipment-inspection switch --detach bf3084c75fdf45a6447fdf02ca0eb2dbb87d
 
 - 主仓用 `python -m unittest discover -s tests -q` 和 `python -m progress_tools check --offline`。已发布证据用 `python -m progress_tools --repo lanxinova/smart-power-plant check --remote` 核对。
 - 化学监督在子项目的 `backend/` 按 README 安装依赖后运行 `python -m pytest -q`，前端在 `frontend/` 运行 `npm ci && npm run build`，完整演示用项目的 Compose。
-- 制水在子项目目录直接运行 `python -m unittest -v` 和 `python analysis.py demo.json`。数据库、权限和网页台账仍是后续工作。
+- 制水在子项目目录可运行 `python -m unittest -v` 和 `python analysis.py demo.json`，也可在 `backend/` 运行 `python -m pytest -q`、在 `frontend/` 运行 `npm ci && npm run build` 或通过 `docker compose` 启动完整工作台。
 - 跨仓改动优先读取接口双方各自的 README、固定发布证据和契约测试。离线培训、只读分析和辅助管理使用虚构资料，现场执行依据批准的规程、两票与授权。生产控制网络和实际设备接入在本作品集范围之外。
