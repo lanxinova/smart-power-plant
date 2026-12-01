@@ -21,16 +21,16 @@
 
 | 仓库 | 默认分支 | 固定源码 SHA | 优先查找 |
 |---|---|---|---|
-| equipment-inspection | main | 9a1755a85a74b1fb88b6814e18facbb42c97b7fa | 设备点检、规程引用、检定提醒去重与故障预测时间留出回测/Platt校准，`backend/app/api/tasks.py`、`backend/app/services/calibration.py`、`backend/app/services/risk_calibration.py`、`backend/app/api/predictive.py` |
+| equipment-inspection | main | 847be67104478cf79e58f12a0dfa98071346f9b5 | 设备点检、规程引用、检定提醒去重与故障预测校准前端/后端工作台，`backend/app/services/risk_calibration.py`、`backend/app/api/predictive.py`、`frontend/src/pages/PredictiveMaintenance.tsx`、`frontend/src/utils/predictiveCalibration.ts` |
 | plant-safety | main | 08a34543f87a86651e898c315749df59c6ee3e8e | 燃料与化学作业核查、未落实措施幂等转隐患及整改追溯，`backend/app/api/fuel_safety.py`、`chemical.py`、`safety_checks.py`、`hazards.py` |
 | emission-monitoring | master | 7c4329e908fed274e8911149e0e4176e7a03022f | 排放监测和脱硫废水化验，`backend/app/api/readings.py`、`standards.py`、`lab.py` |
 | coal-quality-monitor | main | bca3cea5d4a6030b36c6d5b852f36ae7d52e639b | 煤质化验、采制样交接链与检定快照，`backend/app/api/samples.py`、`tests.py`、`batches.py`、`backend/app/services/sample_custody.py` |
 | coal-yard-management | master | 343bb669739f7a6bf68df89de4102e475e6e6ac2 | 出入库、盘点、滚动库存预测、防二次扣账作业记录与六维配煤（化验/标煤成本/SO2/稳燃Vdaf/氧量NOx），`backend/app/api/forecast_ops.py`、`blend.py`、`backend/app/services/blend_combustion.py` |
 | coal-transport-monitor | main | 97177a7539af8506de886d9b30e6f33c5b1ffcf9 | 运输与异常，仓内 `README.md`、`backend/`、`frontend/` |
 | fuel-procurement | main | a65210651d546d817cb52570777056a343e034b5 | 供应商、合同与采购订单，仓内 `README.md`、`backend/`、`frontend/` |
-| coal-unit-efficiency | master | e6e4f5fdcbc836a71fd7c44582a4bd06241c4c61 | 燃煤机组能效、煤场出场FIFO消耗血缘、电价负荷检修燃料协同情景比选与建议执行效果归因反馈，`backend/app/services/yard_consumption_lineage.py`、`economic_dispatch.py`、`outcome_feedback.py`、`backend/app/routers/dispatch.py`、`optimization.py` |
-| gas-fuel-metering | main | a9ce222ef91a86c2cc34c76e659a08cd7d2b612c | 燃气计量与对账，仓内 `README.md`、`backend/`、`frontend/` |
-| gas-turbine-performance | main | d058cedb7c715769c5e49bfca23eacf4de983f59 | 燃机与联合循环性能，仓内 `README.md`、`backend/`、`frontend/` |
+| coal-unit-efficiency | master | f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d | 燃煤机组能效、煤场出场FIFO消耗血缘、电价负荷检修燃料协同与归因反馈全栈工作台，`backend/app/services/economic_dispatch.py`、`outcome_feedback.py`、`frontend/src/pages/DispatchCompare.tsx`、`Optimization.tsx` |
+| gas-fuel-metering | main | 88b12321bfaaf82d45d5681c23710991e4a3dcdb | 燃气计量、气相色谱热值与 `gas-metering-lineage/v1` 血缘导出，`backend/services/fuel_lineage_export.py`、`backend/routers/integration.py`、`backend/routers/readings.py` |
+| gas-turbine-performance | main | 6012943a2227c49dbb27d2196b3fb93dae4a0bc0 | 燃机与联合循环性能、`gas-metering-lineage/v1` 验签只读试算与出力跨仓接口，`backend/app/services/gas_lineage_preview.py`、`backend/app/routers/integration.py`、`performance_calc.py` |
 | askdoc | main | 9e2da822b95d4d0f04e20621af9253a5a7e0f796 | 已暂停迭代。需要查阅既有条款格式时读 `ask_doc.py`、`clause_store.py` |
 
 主仓内的两个子项目随主仓一起导入：

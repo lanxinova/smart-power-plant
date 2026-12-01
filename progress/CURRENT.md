@@ -1,5 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第六批：预测校准前端（PP-138）、经营协同与归因前端（PP-139）及燃气条线跨仓血缘联调（PP-140 / PP-141）
+
+- **PP-138（已合并）**：[设备 PR #22](https://github.com/lanxinova/equipment-inspection/pull/22)（`847be67104478cf79e58f12a0dfa98071346f9b5`）将 `PP-070` 预测校准与零泄漏回测接入 `PredictiveMaintenance.tsx`，显式披露未校准启发式排序口径，提供基线对比表、ECharts 分箱可靠性曲线及三类合成演练预设；前端单测 24/24、构建、审计 0 漏洞及五项远端 CI（含真实 Chromium `compose-browser` 端到端验收）全部通过。[验收记录](logs/2026-12-01-PP-138-predictive-ui.md)
+- **PP-139（已合并）**：[能效 PR #12](https://github.com/lanxinova/coal-unit-efficiency/pull/12)（`f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d`）交付 `/dispatch` 经营协同情景比选页（`DispatchCompare.tsx`，支持负电价/检修窗口/爬坡约束编辑与违约拦截展示）及 `/optimization` 执行归因与失败复盘面板（`Optimization.tsx`，严格分列预测与归因实测收益，支持已采纳建议 UUID 幂等验证）；本地构建与三项远端 CI（含 PostgreSQL 16）全部通过。[验收记录](logs/2026-12-01-PP-139-dispatch-outcome-ui.md)
+- **PP-140 / PP-141（已合并）**：[燃气计量 PR #7](https://github.com/lanxinova/gas-fuel-metering/pull/7)（`88b12321bfaaf82d45d5681c23710991e4a3dcdb`）与 [燃机性能 PR #3](https://github.com/lanxinova/gas-turbine-performance/pull/3)（`6012943a2227c49dbb27d2196b3fb93dae4a0bc0`）打通 `gas-metering-lineage/v1` 双单位/标况/时间差/检定快照/`SHA-256` 摘要跨仓契约与零落库 ISO 2314 / 联合循环情景试算，并补齐燃机 `turbine-output` 跨系统接口；两仓 112/110 项测试、真实双应用端到端联调与双方 CI 全部通过。[验收记录](logs/2026-12-01-PP-140-141-gas-lineage.md)
+- **当前状态**：`SESSION.json` 已释放，共 **39 条**发布记录录入 `RELEASES.json`（覆盖燃煤、煤场、煤质、设备、安全、化学与燃气全部核心业务仓），所有交付保持模拟/离线边界，不涉及现场 DCS/SIS/AGC 或贸易结算系统。
+
 ## 2026-12-01 · 第五批：设备故障预测校准（PP-070）、电价负荷检修燃料协同（PP-080）与燃烧建议效果归因反馈（PP-090）
 
 - **PP-070（已合并）**：[设备 PR #21](https://github.com/lanxinova/equipment-inspection/pull/21)（`9a1755a85a74b1fb88b6814e18facbb42c97b7fa`）显式标注既有 90 天风险排序为未校准启发式得分，交付基于数据库历史记录的时间顺序零泄漏回测（`POST /api/predictive/backtest`）、先验/未校准基线对比及 Platt 概率校准（`POST /api/predictive/calibrate`，含 `Brier`/`BSS`/`ECE`/`ROC-AUC`、可靠性分箱与退化保护），同步将 `react-router-dom` 升级至 `7.18.7`；五项 PR CI（含 PostgreSQL 16、安全契约与 Compose 浏览器）与四项 `main` CI 全部通过。[验收记录](logs/2026-12-01-PP-070-risk-calibration.md)
