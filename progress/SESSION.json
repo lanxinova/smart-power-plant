@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-143",
+    "owner": "session-20261201-batch7",
+    "code_repository": "lanxinova/gas-fuel-metering",
+    "branch": "feat/gas-lineage-export-ui-20261201",
+    "started_at": "2026-12-01T13:00:56.233623+00:00",
+    "updated_at": "2026-12-01T13:00:56.233623+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-142",
     "owner": "session-20261201-batch7",
