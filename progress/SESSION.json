@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-unit-efficiency",
     "branch": "feat/optimization-outcome-feedback-20261201",
     "started_at": "2026-12-01T08:29:21.056799+00:00",
-    "updated_at": "2026-12-01T08:32:05.817932+00:00",
+    "updated_at": "2026-12-01T08:39:14.454491+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "7e9210807f9505491a2b35bf92f56c477a552a9a",
+      "phase": "merged",
+      "commit": "e6e4f5fdcbc836a71fd7c44582a4bd06241c4c61",
       "pr": 11,
-      "note": "Opened coal-unit-efficiency PR #11 for optimization outcome verification and policy feedback",
-      "next_action": "Wait for backend, frontend, and scenario_postgresql CI checks then merge"
+      "note": "PR #11 merged with backend, frontend and scenario_postgresql CI green",
+      "next_action": "Release PP-090 lease and archive Batch 5"
     }
   },
   "last": {
