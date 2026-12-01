@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-132",
     "owner": "session-20261201-batch3",
     "code_repository": "lanxinova/coal-quality-monitor",
@@ -13,23 +14,8 @@
       "pr": 9,
       "note": "coal-quality-monitor PR #9 merged with all 3 CI checks green",
       "next_action": "release PP-132 and claim PP-133"
-    }
-  },
-  "last": {
-    "task_id": "PP-131",
-    "owner": "session-20261201-batch2",
-    "code_repository": "lanxinova/lanxinova.github.io",
-    "branch": "feat/real-ui-screenshots-20261201",
-    "started_at": "2026-11-30T19:17:07.353568+00:00",
-    "updated_at": "2026-11-30T19:24:04.339084+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "e409cf188574a92c351ba8b31314ce2859d5bce5",
-      "pr": 6,
-      "note": "作品站PR已合并上线真实系统实拍截图与四维配煤沙盒",
-      "next_action": "更新主仓README实拍图、新版DEMO路线与RELEASES归档"
     },
-    "release_reason": "PP-131作品站真实运行截图已合并上线，收尾归档主仓文档",
-    "released_at": "2026-11-30T19:24:13.972312+00:00"
+    "release_reason": "PP-132 merged at bca3cea5d4a6030b36c6d5b852f36ae7d52e639b",
+    "released_at": "2026-12-01T03:37:31.147296+00:00"
   }
 }
