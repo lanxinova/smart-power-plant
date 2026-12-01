@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/coal-unit-efficiency",
     "branch": "feat/yard-consumption-lineage-20261201",
     "started_at": "2026-12-01T04:42:23.667166+00:00",
-    "updated_at": "2026-12-01T04:42:23.667166+00:00",
+    "updated_at": "2026-12-01T04:49:53.984614+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "b27b7d87b847f1227338717e7a05e19207f3d498",
+      "pr": 9,
+      "note": "Opened coal-unit-efficiency PR #9 for yard stockout consumption lineage and unit combustion window",
+      "next_action": "Wait for backend, frontend, and scenario_postgresql CI checks then merge"
     }
   },
   "last": {
