@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-135",
     "owner": "session-20261201-batch4",
     "code_repository": "lanxinova/coal-unit-efficiency",
@@ -13,23 +14,8 @@
       "pr": 9,
       "note": "coal-unit-efficiency PR #9 merged with backend, frontend, and scenario_postgresql green",
       "next_action": "release PP-135 and claim PP-136"
-    }
-  },
-  "last": {
-    "task_id": "PP-134",
-    "owner": "session-20261201-batch3",
-    "code_repository": "lanxinova/coal-yard-management",
-    "branch": "feat/inventory-forecast-ops-20261201",
-    "started_at": "2026-12-01T03:49:56.546338+00:00",
-    "updated_at": "2026-12-01T04:00:16.737929+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "0f1f07cf80fa7a318f7e801327376eb568e4b6e1",
-      "pr": 10,
-      "note": "coal-yard-management PR #10 merged with backend, frontend, and evidence_postgresql green",
-      "next_action": "release PP-134 and archive Batch 3 in RELEASES.json"
     },
-    "release_reason": "PP-134 merged at 0f1f07cf80fa7a318f7e801327376eb568e4b6e1",
-    "released_at": "2026-12-01T04:01:23.245640+00:00"
+    "release_reason": "PP-135 merged at 3a37464610bb5ada15c6755738edfabea5a3051e",
+    "released_at": "2026-12-01T04:51:55.485961+00:00"
   }
 }
