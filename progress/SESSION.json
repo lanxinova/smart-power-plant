@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-080",
     "owner": "session-20261201-batch5",
     "code_repository": "lanxinova/coal-unit-efficiency",
@@ -13,23 +14,8 @@
       "pr": 10,
       "note": "coal-unit-efficiency PR #10 merged with backend, frontend, and scenario_postgresql green",
       "next_action": "release PP-080 and claim PP-090"
-    }
-  },
-  "last": {
-    "task_id": "PP-070",
-    "owner": "session-20261201-batch5",
-    "code_repository": "lanxinova/equipment-inspection",
-    "branch": "feat/predictive-risk-calibration-20261201",
-    "started_at": "2026-12-01T08:11:31.181995+00:00",
-    "updated_at": "2026-12-01T08:23:41.160078+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "9a1755a85a74b1fb88b6814e18facbb42c97b7fa",
-      "pr": 21,
-      "note": "equipment-inspection PR #21 merged with all 5 CI checks green including zero-vuln frontend audit",
-      "next_action": "release PP-070 and claim PP-080"
     },
-    "release_reason": "PP-070 merged at 9a1755a85a74b1fb88b6814e18facbb42c97b7fa",
-    "released_at": "2026-12-01T08:23:48.821819+00:00"
+    "release_reason": "PP-080 merged at 532bec1a109e66ae4d677ba5678bbef5b04c64b3",
+    "released_at": "2026-12-01T08:29:12.017408+00:00"
   }
 }
