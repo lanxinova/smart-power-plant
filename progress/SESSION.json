@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feat/blend-combustion-nox-20261201",
     "started_at": "2026-12-01T04:52:04.539791+00:00",
-    "updated_at": "2026-12-01T04:52:04.539791+00:00",
+    "updated_at": "2026-12-01T05:01:42.938076+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "c2716e4dffa38139f163e0662f0bd87d2ee7031a",
+      "pr": 11,
+      "note": "Opened coal-yard-management PR #11 for flame stability Vdaf and O2/NOx coupled constraints",
+      "next_action": "Wait for backend, frontend, and evidence_postgresql CI checks then merge"
     }
   },
   "last": {
