@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-080",
+    "owner": "session-20261201-batch5",
+    "code_repository": "lanxinova/coal-unit-efficiency",
+    "branch": "feat/economic-dispatch-scenarios-20261201",
+    "started_at": "2026-12-01T08:23:56.613304+00:00",
+    "updated_at": "2026-12-01T08:23:56.613304+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-070",
     "owner": "session-20261201-batch5",
