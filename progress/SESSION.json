@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-unit-efficiency",
     "branch": "feat/dispatch-outcome-workbench-20261201",
     "started_at": "2026-12-01T10:08:35.906992+00:00",
-    "updated_at": "2026-12-01T10:08:56.504715+00:00",
+    "updated_at": "2026-12-01T10:11:00.635894+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "ad0dbd0214b59afdfaeb218b52a3e6e19fd5aa8b",
+      "phase": "merged",
+      "commit": "f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d",
       "pr": 12,
-      "note": "Opened PR #12 with DispatchCompare and Optimization outcome verification workbenches",
-      "next_action": "Wait for backend, frontend, scenario_postgresql CI and merge"
+      "note": "PR #12 merged with backend, frontend, and scenario_postgresql CI green",
+      "next_action": "Release PP-139 and claim PP-140"
     }
   },
   "last": {
