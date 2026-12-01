@@ -1,0 +1,28 @@
+name: 双条线跨仓契约核验
+on:
+  pull_request:
+    paths:
+      - 'scripts/verify_cross_plant_contracts.py'
+      - 'tests/test_cross_plant_contracts.py'
+      - '.github/workflows/cross_plant_contracts.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify_cross_plant_contracts.py'
+      - 'tests/test_cross_plant_contracts.py'
+      - '.github/workflows/cross_plant_contracts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cross_plant_contracts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run cross-plant contract unit tests
+        run: python -m unittest -v tests/test_cross_plant_contracts.py
+      - name: Run coal and gas contract verifier CLI
+        run: python scripts/verify_cross_plant_contracts.py --json
