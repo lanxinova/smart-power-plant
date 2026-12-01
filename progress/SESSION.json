@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-137",
     "owner": "session-20261201-batch4",
     "code_repository": "lanxinova/smart-power-plant",
@@ -13,23 +14,8 @@
       "pr": 24,
       "note": "smart-power-plant PR #24 merged with water_treatment and progress CI green",
       "next_action": "release PP-137 and archive Batch 4 in RELEASES.json"
-    }
-  },
-  "last": {
-    "task_id": "PP-136",
-    "owner": "session-20261201-batch4",
-    "code_repository": "lanxinova/coal-yard-management",
-    "branch": "feat/blend-combustion-nox-20261201",
-    "started_at": "2026-12-01T04:52:04.539791+00:00",
-    "updated_at": "2026-12-01T05:03:17.546127+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "343bb669739f7a6bf68df89de4102e475e6e6ac2",
-      "pr": 11,
-      "note": "coal-yard-management PR #11 merged with backend, frontend, and evidence_postgresql green",
-      "next_action": "release PP-136 and claim PP-137"
     },
-    "release_reason": "PP-136 merged at 343bb669739f7a6bf68df89de4102e475e6e6ac2",
-    "released_at": "2026-12-01T05:03:24.601198+00:00"
+    "release_reason": "PP-137 merged at f04ddd9870b901f5fc2ccee9dd4be677766774ae",
+    "released_at": "2026-12-01T05:14:08.385859+00:00"
   }
 }
