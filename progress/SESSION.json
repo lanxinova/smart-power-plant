@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/equipment-inspection",
     "branch": "feat/predictive-risk-calibration-20261201",
     "started_at": "2026-12-01T08:11:31.181995+00:00",
-    "updated_at": "2026-12-01T08:11:31.181995+00:00",
+    "updated_at": "2026-12-01T08:15:17.533096+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "fa41b66f98a8b030ce0dc5db31cb5f8f614289bf",
+      "pr": 21,
+      "note": "Opened equipment-inspection PR #21 for predictive failure calibration and chronological backtest",
+      "next_action": "Wait for all 5 CI checks then merge"
     }
   },
   "last": {
