@@ -1,5 +1,11 @@
 # 当前摘要
 
+## 2026-12-01 · 第七批：燃气双仓全栈血缘工作台（PP-142 / PP-143）与双条线跨仓契约 CI（PP-144）
+
+- **PP-142 燃机性能血缘验签与试算前端工作台已合并**：[gas-turbine-performance PR #4](https://github.com/lanxinova/gas-turbine-performance/pull/4)（`0057494a682a559e015c4601bfd1d9b28eb9e6b9`），上线 `/lineage-preview` 验签、篡改拦截演练与 ISO 2314 / 联合循环情景试算页，两项 CI 通过。[验收记录](logs/2026-12-01-PP-142-gas-preview-ui.md)
+- **PP-143 燃气计量血缘导出前端工作台已合并**：[gas-fuel-metering PR #8](https://github.com/lanxinova/gas-fuel-metering/pull/8)（`75cef1ce8f8127401161e12deba60daa4c1537a8`），上线 `/lineage-export` VALID 读数挑选、双单位与检定快照展示及规范 JSON 一键复制页，两项 CI 通过。[验收记录](logs/2026-12-01-PP-143-gas-export-ui.md)
+- **PP-144 燃煤与燃气双条线跨仓契约核验脚手架与 CI 已合并**：[smart-power-plant PR #30](https://github.com/lanxinova/smart-power-plant/pull/30)（`1752bda29cb85c64d5c75a9e9834400f716e88f0`），落地 `verify_cross_plant_contracts.py`、29 项全仓单元测试与 `cross_plant_contracts` 独立 CI 工作流。[验收记录](logs/2026-12-01-PP-144-cross-plant-contracts.md)
+
 ## 2026-12-01 · 第六批：预测校准工作台（PP-138）、经营协同与归因工作台（PP-139）及燃气条线跨仓血缘联调（PP-140 / PP-141）
 
 - **PP-138 设备预测校准前端工作台已合并**：[equipment-inspection PR #22](https://github.com/lanxinova/equipment-inspection/pull/22)（`847be67104478cf79e58f12a0dfa98071346f9b5`），补齐未校准启发式口径声明、数据库零泄漏回测、Platt 校准与基线对比表、可靠性曲线及 Playwright `compose-browser` Chromium 验收。[验收记录](logs/2026-12-01-PP-138-predictive-ui.md)

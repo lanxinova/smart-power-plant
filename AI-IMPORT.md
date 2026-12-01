@@ -29,8 +29,8 @@
 | coal-transport-monitor | main | 97177a7539af8506de886d9b30e6f33c5b1ffcf9 | 运输与异常，仓内 `README.md`、`backend/`、`frontend/` |
 | fuel-procurement | main | a65210651d546d817cb52570777056a343e034b5 | 供应商、合同与采购订单，仓内 `README.md`、`backend/`、`frontend/` |
 | coal-unit-efficiency | master | f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d | 燃煤机组能效、煤场出场FIFO消耗血缘、电价负荷检修燃料协同与归因反馈全栈工作台，`backend/app/services/economic_dispatch.py`、`outcome_feedback.py`、`frontend/src/pages/DispatchCompare.tsx`、`Optimization.tsx` |
-| gas-fuel-metering | main | 88b12321bfaaf82d45d5681c23710991e4a3dcdb | 燃气计量、气相色谱热值与 `gas-metering-lineage/v1` 血缘导出，`backend/services/fuel_lineage_export.py`、`backend/routers/integration.py`、`backend/routers/readings.py` |
-| gas-turbine-performance | main | 6012943a2227c49dbb27d2196b3fb93dae4a0bc0 | 燃机与联合循环性能、`gas-metering-lineage/v1` 验签只读试算与出力跨仓接口，`backend/app/services/gas_lineage_preview.py`、`backend/app/routers/integration.py`、`performance_calc.py` |
+| gas-fuel-metering | main | 75cef1ce8f8127401161e12deba60daa4c1537a8 | 燃气计量、气相色谱热值与 `gas-metering-lineage/v1` 全栈血缘导出，`backend/services/fuel_lineage_export.py`、`backend/routers/integration.py`、`frontend/src/pages/LineageExportPage.tsx` |
+| gas-turbine-performance | main | 0057494a682a559e015c4601bfd1d9b28eb9e6b9 | 燃机与联合循环性能、`gas-metering-lineage/v1` 全栈验签试算与出力跨仓接口，`backend/app/services/gas_lineage_preview.py`、`backend/app/routers/integration.py`、`frontend/src/pages/GasLineagePreview.tsx` |
 | askdoc | main | 9e2da822b95d4d0f04e20621af9253a5a7e0f796 | 已暂停迭代。需要查阅既有条款格式时读 `ask_doc.py`、`clause_store.py` |
 
 主仓内的两个子项目随主仓一起导入：

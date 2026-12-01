@@ -14,8 +14,8 @@
 | 煤炭运输 | [coal-transport-monitor](https://github.com/lanxinova/coal-transport-monitor/blob/edeb51d69003436a19a7f70ed21ec9f73580bfcd/AI-HANDOFF.md) |
 | 燃料采购 | [fuel-procurement](https://github.com/lanxinova/fuel-procurement/blob/ef6ac1e2a19209a28bdf1e757d24ac649b7eb929/AI-HANDOFF.md) |
 | 燃煤机组能效 | [coal-unit-efficiency](https://github.com/lanxinova/coal-unit-efficiency/blob/f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d/AI-HANDOFF.md) |
-| 燃气计量 | [gas-fuel-metering](https://github.com/lanxinova/gas-fuel-metering/blob/88b12321bfaaf82d45d5681c23710991e4a3dcdb/AI-HANDOFF.md) |
-| 燃机性能 | [gas-turbine-performance](https://github.com/lanxinova/gas-turbine-performance/blob/6012943a2227c49dbb27d2196b3fb93dae4a0bc0/AI-HANDOFF.md) |
+| 燃气计量 | [gas-fuel-metering](https://github.com/lanxinova/gas-fuel-metering/blob/75cef1ce8f8127401161e12deba60daa4c1537a8/AI-HANDOFF.md) |
+| 燃机性能 | [gas-turbine-performance](https://github.com/lanxinova/gas-turbine-performance/blob/0057494a682a559e015c4601bfd1d9b28eb9e6b9/AI-HANDOFF.md) |
 | 化学监督 | [chemistry-supervision](projects/chemistry-supervision/AI-HANDOFF.md) |
 | 制水管理 | [water-treatment-management](projects/water-treatment-management/AI-HANDOFF.md) |
 

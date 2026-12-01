@@ -1,5 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第七批：燃气双仓全栈血缘工作台（PP-142 / PP-143）与双条线跨仓契约自动化 CI（PP-144）
+
+- **PP-142（已合并）**：[燃机性能 PR #4](https://github.com/lanxinova/gas-turbine-performance/pull/4)（`0057494a682a559e015c4601bfd1d9b28eb9e6b9`）交付 `/lineage-preview` 前端工作台（`GasLineagePreview.tsx`），支持粘贴上游 `gas-metering-lineage/v1` JSON 或使用合法/篡改预设，直观展示 `SHA-256` 验签、422 拦截、ISO 2314 与联合循环试算及沃泊/检定提醒；两项 CI 通过。[验收记录](logs/2026-12-01-PP-142-gas-preview-ui.md)
+- **PP-143（已合并）**：[燃气计量 PR #8](https://github.com/lanxinova/gas-fuel-metering/pull/8)（`75cef1ce8f8127401161e12deba60daa4c1537a8`）交付 `/lineage-export` 前端工作台（`LineageExportPage.tsx`），支持挑选 `VALID` 计量与色谱读数、配置时区与时间依据、查看双单位/标况/检定快照并一键复制规范 JSON 衔接燃机性能系统；两项 CI 通过。[验收记录](logs/2026-12-01-PP-143-gas-export-ui.md)
+- **PP-144（已合并）**：[主仓 PR #30](https://github.com/lanxinova/smart-power-plant/pull/30)（`1752bda29cb85c64d5c75a9e9834400f716e88f0`）交付 `scripts/verify_cross_plant_contracts.py`、`tests/test_cross_plant_contracts.py` 与 `.github/workflows/cross_plant_contracts.yml`，将燃煤条线与燃气条线的核心摘要、单位折算、热输入守恒及干扰置零契约纳入统一自动化 CI 回归。[验收记录](logs/2026-12-01-PP-144-cross-plant-contracts.md)
+- **当前状态**：`SESSION.json` 已释放，共 **42 条**发布记录录入 `RELEASES.json`，燃煤与燃气双条线均已形成“上游导出 -> 验签试算 -> 前端工作台 -> 自动化契约 CI”完整闭环（仍严格保持离线模拟与非现场 DCS/AGC/结算边界）。
+
 ## 2026-12-01 · 第六批：预测校准前端（PP-138）、经营协同与归因前端（PP-139）及燃气条线跨仓血缘联调（PP-140 / PP-141）
 
 - **PP-138（已合并）**：[设备 PR #22](https://github.com/lanxinova/equipment-inspection/pull/22)（`847be67104478cf79e58f12a0dfa98071346f9b5`）将 `PP-070` 预测校准与零泄漏回测接入 `PredictiveMaintenance.tsx`，显式披露未校准启发式排序口径，提供基线对比表、ECharts 分箱可靠性曲线及三类合成演练预设；前端单测 24/24、构建、审计 0 漏洞及五项远端 CI（含真实 Chromium `compose-browser` 端到端验收）全部通过。[验收记录](logs/2026-12-01-PP-138-predictive-ui.md)
