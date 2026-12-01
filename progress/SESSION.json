@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-142",
     "owner": "session-20261201-batch7",
     "code_repository": "lanxinova/gas-turbine-performance",
@@ -13,23 +14,8 @@
       "pr": 4,
       "note": "PR #4 merged with backend and frontend CI green",
       "next_action": "Release PP-142 and claim PP-143"
-    }
-  },
-  "last": {
-    "task_id": "PP-140",
-    "owner": "session-20261201-batch6",
-    "code_repository": "lanxinova/gas-fuel-metering",
-    "branch": "feat/gas-fuel-lineage-export-20261201",
-    "started_at": "2026-12-01T10:11:19.861496+00:00",
-    "updated_at": "2026-12-01T10:19:01.687794+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "88b12321bfaaf82d45d5681c23710991e4a3dcdb",
-      "pr": 7,
-      "note": "Merged gas-fuel-metering PR #7 (88b12321bfaaf82d45d5681c23710991e4a3dcdb) and gas-turbine-performance PR #3 (6012943a2227c49dbb27d2196b3fb93dae4a0bc0) with all CI checks passing",
-      "next_action": "Release PP-140 and archive Batch 6"
     },
-    "release_reason": "PP-140 merged to both gas-fuel-metering main and gas-turbine-performance main",
-    "released_at": "2026-12-01T10:19:09.676113+00:00"
+    "release_reason": "PP-142 merged to lanxinova/gas-turbine-performance main",
+    "released_at": "2026-12-01T13:00:47.412300+00:00"
   }
 }
