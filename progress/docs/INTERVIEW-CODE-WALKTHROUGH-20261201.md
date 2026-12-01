@@ -58,30 +58,37 @@
 
 ---
 
-### 王牌 3：三仓联动配煤与 7000 大卡标煤单价精确比选（PP-060）
+### 王牌 3：四系统联动配煤、7000 大卡标煤单价与净烟气 SO₂ 校核（PP-060）
 - **固定源码**：
-  - [coal-yard-management · `backend/app/api/blend.py`](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/api/blend.py)
-  - [coal-yard-management · `backend/app/services/blend_lab.py`](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/services/blend_lab.py)
-  - [coal-yard-management · `backend/app/services/blend_cost.py`](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/backend/app/services/blend_cost.py)
-- **你必须讲清的 3 个代码细节**：
+  - [coal-yard-management · `backend/app/api/blend.py`](https://github.com/lanxinova/coal-yard-management/blob/d441abbd3723c329c0d15741f70ccfb00ec7f0d4/backend/app/api/blend.py)
+  - [coal-yard-management · `backend/app/services/blend_lab.py`](https://github.com/lanxinova/coal-yard-management/blob/d441abbd3723c329c0d15741f70ccfb00ec7f0d4/backend/app/services/blend_lab.py)
+  - [coal-yard-management · `backend/app/services/blend_cost.py`](https://github.com/lanxinova/coal-yard-management/blob/d441abbd3723c329c0d15741f70ccfb00ec7f0d4/backend/app/services/blend_cost.py)
+  - [coal-yard-management · `backend/app/services/blend_emission.py`](https://github.com/lanxinova/coal-yard-management/blob/d441abbd3723c329c0d15741f70ccfb00ec7f0d4/backend/app/services/blend_emission.py)
+- **你必须讲清的 4 个代码细节**：
   1. **业务洞察（一开口就让电厂领导点头）**：  
      `4000 kcal/kg` 的煤卖 `520 元/t`，`5500 kcal/kg` 的煤卖 `660 元/t`——只看原煤吨价前者便宜 `140 元/t`，但折算成 `7000 kcal/kg` 标准煤后，前者是 `520 × 7000 / 4000 = 910 元/tce`，后者仅 `840 元/tce`！而且化验室测的硫分常是干基 `St,d`，必须结合同一张化验单的全水分折算收到基 `St,ar = St,d × (100 - Mt,ar) / 100`。
   2. **跨服务防伪核验**：  
      `/api/blends/compare-cost` 先核对煤场批次自身的 `StockIn.order_no == link.order_no`（防张冠李戴拿低价合同套高价煤堆），再按订单号去重请求燃料采购服务，拦截 `CANCELLED` 订单；同时要求调用人显式声明统一税费（含税/不含税）与交货口径（到厂/发运港）。
-  3. **零除法误差比较**：  
-     判断方案 A 与方案 B 谁的标煤单价更低时，不先除后比，而是用 `Decimal` 直接比较交叉乘积 `cost_a * heat_b` 与 `cost_b * heat_a`；标煤单价上限约束用 `cost * 7000 > max_std * heat` 判定，彻底避免循环小数截断误差。
+  3. **6% 基准氧净烟气 SO₂ 超低排放边界**：  
+     煤场粗放硫上限（如 `1.2%`）合格，不等于脱硫出口能守住 `35 mg/Nm³` 超低排放红线。`blend_emission.py` 按 `6.0%` 基准氧干烟气量、硫转化率与 FGD 脱硫效率精确衡算入口与出口 `SO₂` 浓度；关联环保监测服务现行标准时，若误配燃机 `15%` 基准氧标准立即返回 `409` 拦截。
+  4. **零除法误差比较**：  
+     判断方案 A 与方案 B 谁的标煤单价更低时，不先除后比，而是用 `Decimal` 直接比较交叉乘积 `cost_a * heat_b` 与 `cost_b * heat_a`；标煤单价与 `SO₂` 上限均用乘法不等式判定，彻底避免循环小数截断误差。
 
 ---
 
-### 王牌 4：化学监督按采样 UTC 日期冻结规则版本与同事务审计
-- **固定源码**：[chemistry-supervision · `backend/main.py`](https://github.com/lanxinova/smart-power-plant/blob/bcb758471256669b5d808b11250a06c67ba6c6db/projects/chemistry-supervision/backend/main.py)
-- **你必须讲清的 3 个代码细节**：
+### 王牌 4：化学监督采样日期规则冻结 + 设备检定提醒行锁去重
+- **固定源码**：
+  - [chemistry-supervision · `backend/main.py`](https://github.com/lanxinova/smart-power-plant/blob/bcb758471256669b5d808b11250a06c67ba6c6db/projects/chemistry-supervision/backend/main.py)
+  - [equipment-inspection · `backend/app/services/calibration.py`](https://github.com/lanxinova/equipment-inspection/blob/cacc7515e00bf64b2572bee44aa2ce7fb5421866/backend/app/services/calibration.py)
+- **你必须讲清的 4 个代码细节**：
   1. **六维精确匹配与界限单调性校验**：  
      按 `(medium, point, indicator, unit, condition, basis)` 组合键定位规则，`Rule.bands` 在入库前强制校验 `standard_limit < warning_limit < abnormal_limit`（`lt/le` 反向、`outside` 校验双侧上下限对称顺序），从源头杜绝配反阈值。
   2. **按采样 UTC 日期选版并永久冻结**：  
      样品登记时按 `sampled_at` 对应的 UTC 日期查找 `effective_from <= sample_date` 的最高版本规则并把规则版本冻结进样品记录——后续主管发布新规，绝不会回溯篡改历史合格台账。
   3. **乐观锁与审计同事务**：  
      正式异常流转（立案→上报→复核→批准→归档）同时校验操作角色与 `revision` 版本号，状态更新与审计流水在同一事务内原子写入。
+  4. **设备周期检定提醒行锁阶段去重（`PP-130`）**：  
+     计量仪表或关键辅机扫描提醒时先对 `Equipment` 行执行写锁更新（`UPDATE equipments SET updated_at=updated_at`），在同一检定周期 `cycle` 内按 `OK → DUE_SOON（临期）→ OVERDUE（超期）` 单调升级推进 `notified_stage`：定时任务重复扫描或双工作进程并发扫描同一阶段均不会重发扰民，复检续期推进 `cycle + 1` 后自动重置下一周期窗口。
 
 ---
 

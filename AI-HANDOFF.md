@@ -6,11 +6,11 @@
 
 | 项目 | 给 AI 的 Markdown |
 |---|---|
-| 设备点检与缺陷 | [equipment-inspection](https://github.com/lanxinova/equipment-inspection/blob/903f75ffd3ee535a8b350457ff10b819cca6510e/AI-HANDOFF.md) |
+| 设备点检与缺陷 | [equipment-inspection](https://github.com/lanxinova/equipment-inspection/blob/cacc7515e00bf64b2572bee44aa2ce7fb5421866/AI-HANDOFF.md) |
 | 作业安全与危化品 | [plant-safety](https://github.com/lanxinova/plant-safety/blob/18e5892a8a70a119281bf4d0ff0f74bfdaaeb909/AI-HANDOFF.md) |
 | 排放与化验 | [emission-monitoring](https://github.com/lanxinova/emission-monitoring/blob/dc267f1c1e555883979d70b3f5fe545634c4b5d4/AI-HANDOFF.md) |
 | 煤质化验 | [coal-quality-monitor](https://github.com/lanxinova/coal-quality-monitor/blob/8284ef3bef6a9bd313dddff657172a3bea567fdf/AI-HANDOFF.md) |
-| 煤场管理 | [coal-yard-management](https://github.com/lanxinova/coal-yard-management/blob/117f862b68d85ecae97fc2040f93f25d3edc679a/AI-HANDOFF.md) |
+| 煤场管理 | [coal-yard-management](https://github.com/lanxinova/coal-yard-management/blob/d441abbd3723c329c0d15741f70ccfb00ec7f0d4/AI-HANDOFF.md) |
 | 煤炭运输 | [coal-transport-monitor](https://github.com/lanxinova/coal-transport-monitor/blob/edeb51d69003436a19a7f70ed21ec9f73580bfcd/AI-HANDOFF.md) |
 | 燃料采购 | [fuel-procurement](https://github.com/lanxinova/fuel-procurement/blob/ef6ac1e2a19209a28bdf1e757d24ac649b7eb929/AI-HANDOFF.md) |
 | 燃煤机组能效 | [coal-unit-efficiency](https://github.com/lanxinova/coal-unit-efficiency/blob/fd868bed634bbfa026acd07614e9f3847532c7ce/AI-HANDOFF.md) |

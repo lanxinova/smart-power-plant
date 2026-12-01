@@ -1,5 +1,11 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第二批：PP-130 检定提醒去重、PP-060 净烟气 SO₂ 校核与 PP-131 真实截图演示
+
+- **PP-130（已合并）**：[设备 PR #20](https://github.com/lanxinova/equipment-inspection/pull/20)（`cacc7515e00bf64b2572bee44aa2ce7fb5421866`）交付 `0007_calibration_reminders` 迁移、行锁阶段去重提醒与续期闭环，已录入 `RELEASES.json`。[验收记录](logs/2026-12-01-PP-130-calibration.md)
+- **PP-060 排放子单元（已合并）**：[煤场 PR #9](https://github.com/lanxinova/coal-yard-management/pull/9)（`d441abbd3723c329c0d15741f70ccfb00ec7f0d4`）完成 `6%` 基准氧净烟气 `SO₂` 折算排放校核与环保标准核验，形成“库存 + 热值 + 7000 大卡标煤单价 + 净烟气 SO₂”四维配煤比选。[验收记录](logs/2026-12-01-PP-060-emission.md)
+- **PP-131（已合并）**：采集真实前后端高清运行截图并上线 [作品站 PR #6](https://github.com/lanxinova/lanxinova.github.io/pull/6)（`e409cf188574a92c351ba8b31314ce2859d5bce5`），更新主仓实拍图与新版 `docs/DEMO.md`。当前 `SESSION.json` 已释放；后续可继续燃料采制样交接链（`PP-120` 第 3 项）、制水持久化台账（`PP-126` 后续）或锅炉稳燃/NOx 寻优。[记录](logs/2026-12-01-PP-131-screenshots-demo.md)
+
 ## 2026-12-01 · PP-060 成本子单元与 PP-129 求职门面升级
 
 - **PP-060 同口径燃料成本比较（已合并）**：[煤场 PR #8](https://github.com/lanxinova/coal-yard-management/pull/8) 已合并至 `master`（`117f862b68d85ecae97fc2040f93f25d3edc679a`），支持统一税费/交货口径单价声明、燃料采购订单单价防伪核验、原煤吨价与 `7000 kcal/kg` 标煤单价精确比选及前端比价页；本地 64 项、前端构建与候选/master 三项 CI（含 PostgreSQL 16）通过。下一单元衔接燃烧与排放多约束比较。[验收记录](logs/2026-12-01-PP-060-cost.md)
