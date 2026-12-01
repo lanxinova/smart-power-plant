@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/gas-turbine-performance",
     "branch": "feat/gas-lineage-preview-ui-20261201",
     "started_at": "2026-12-01T12:56:15.484375+00:00",
-    "updated_at": "2026-12-01T12:56:30.030533+00:00",
+    "updated_at": "2026-12-01T13:00:38.757624+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "e621ff57a9abda17d6cd4f925df53d16b5f51752",
+      "phase": "merged",
+      "commit": "0057494a682a559e015c4601bfd1d9b28eb9e6b9",
       "pr": 4,
-      "note": "Opened gas-turbine-performance PR #4 with GasLineagePreview workbench",
-      "next_action": "Wait for backend and frontend CI and merge"
+      "note": "PR #4 merged with backend and frontend CI green",
+      "next_action": "Release PP-142 and claim PP-143"
     }
   },
   "last": {
