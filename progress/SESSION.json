@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-132",
+    "owner": "session-20261201-batch3",
+    "code_repository": "lanxinova/coal-quality-monitor",
+    "branch": "feat/sample-custody-chain-20261201",
+    "started_at": "2026-12-01T03:28:33.472926+00:00",
+    "updated_at": "2026-12-01T03:28:33.472926+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-131",
     "owner": "session-20261201-batch2",
