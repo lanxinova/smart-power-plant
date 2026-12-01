@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-133",
     "owner": "session-20261201-batch3",
     "code_repository": "lanxinova/plant-safety",
@@ -13,23 +14,8 @@
       "pr": 8,
       "note": "plant-safety PR #8 merged with backend, postgresql, and frontend green",
       "next_action": "release PP-133 and claim PP-134"
-    }
-  },
-  "last": {
-    "task_id": "PP-132",
-    "owner": "session-20261201-batch3",
-    "code_repository": "lanxinova/coal-quality-monitor",
-    "branch": "feat/sample-custody-chain-20261201",
-    "started_at": "2026-12-01T03:28:33.472926+00:00",
-    "updated_at": "2026-12-01T03:37:23.633324+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "bca3cea5d4a6030b36c6d5b852f36ae7d52e639b",
-      "pr": 9,
-      "note": "coal-quality-monitor PR #9 merged with all 3 CI checks green",
-      "next_action": "release PP-132 and claim PP-133"
     },
-    "release_reason": "PP-132 merged at bca3cea5d4a6030b36c6d5b852f36ae7d52e639b",
-    "released_at": "2026-12-01T03:37:31.147296+00:00"
+    "release_reason": "PP-133 merged at 08a34543f87a86651e898c315749df59c6ee3e8e",
+    "released_at": "2026-12-01T03:49:47.365371+00:00"
   }
 }
