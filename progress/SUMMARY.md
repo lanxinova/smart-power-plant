@@ -1,5 +1,11 @@
 # 当前摘要
 
+## 2026-12-01 · 第六批：预测校准工作台（PP-138）、经营协同与归因工作台（PP-139）及燃气条线跨仓血缘联调（PP-140 / PP-141）
+
+- **PP-138 设备预测校准前端工作台已合并**：[equipment-inspection PR #22](https://github.com/lanxinova/equipment-inspection/pull/22)（`847be67104478cf79e58f12a0dfa98071346f9b5`），补齐未校准启发式口径声明、数据库零泄漏回测、Platt 校准与基线对比表、可靠性曲线及 Playwright `compose-browser` Chromium 验收。[验收记录](logs/2026-12-01-PP-138-predictive-ui.md)
+- **PP-139 经营协同与建议归因前端工作台已合并**：[coal-unit-efficiency PR #12](https://github.com/lanxinova/coal-unit-efficiency/pull/12)（`f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d`），交付 `/dispatch` 分时负电价/检修/爬坡双方案比选页与 `/optimization` 建议归因验证、干扰剔除及失败复盘看板，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-139-dispatch-outcome-ui.md)
+- **PP-140 / PP-141 燃气条线跨仓热值血缘与燃机情景试算已合并**：[gas-fuel-metering PR #7](https://github.com/lanxinova/gas-fuel-metering/pull/7)（`88b12321bfaaf82d45d5681c23710991e4a3dcdb`）与 [gas-turbine-performance PR #3](https://github.com/lanxinova/gas-turbine-performance/pull/3)（`6012943a2227c49dbb27d2196b3fb93dae4a0bc0`），交付 `gas-metering-lineage/v1` `SHA-256` 摘要契约、标况与双单位核验、零落库 ISO 2314/联合循环试算及 `turbine-output` 接口，真实双应用联调与双仓 CI 全部通过。[验收记录](logs/2026-12-01-PP-140-141-gas-lineage.md)
+
 ## 2026-12-01 · 第五批：设备故障预测校准（PP-070）、电价负荷检修燃料协同（PP-080）与燃烧建议效果归因反馈（PP-090）
 
 - **PP-070 设备故障预测口径与概率校准已合并**：[equipment-inspection PR #21](https://github.com/lanxinova/equipment-inspection/pull/21)（`9a1755a85a74b1fb88b6814e18facbb42c97b7fa`），显式区分未校准启发式风险评分与经 Platt 校准的概率评估，新增时间顺序零泄漏数据库回测、先验/启发式基线对比、Brier/BSS/ECE/ROC-AUC 指标与小样本/无增益退化保护，五项 PR CI 与四项 `main` CI 全部通过。[验收记录](logs/2026-12-01-PP-070-risk-calibration.md)

@@ -378,6 +378,49 @@
         "frontend",
         "scenario_postgresql"
       ]
+    },
+    {
+      "task_id": "PP-138",
+      "repository": "lanxinova/equipment-inspection",
+      "commit": "847be67104478cf79e58f12a0dfa98071346f9b5",
+      "pr": 22,
+      "checks": [
+        "backend",
+        "frontend",
+        "postgresql",
+        "safety_contract"
+      ]
+    },
+    {
+      "task_id": "PP-139",
+      "repository": "lanxinova/coal-unit-efficiency",
+      "commit": "f6f4e7dfe65a8cf235cb0cdc9a75157d8854c87d",
+      "pr": 12,
+      "checks": [
+        "backend",
+        "frontend",
+        "scenario_postgresql"
+      ]
+    },
+    {
+      "task_id": "PP-140",
+      "repository": "lanxinova/gas-fuel-metering",
+      "commit": "88b12321bfaaf82d45d5681c23710991e4a3dcdb",
+      "pr": 7,
+      "checks": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "task_id": "PP-141",
+      "repository": "lanxinova/gas-turbine-performance",
+      "commit": "6012943a2227c49dbb27d2196b3fb93dae4a0bc0",
+      "pr": 3,
+      "checks": [
+        "backend",
+        "frontend"
+      ]
     }
   ]
 }
