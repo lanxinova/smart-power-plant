@@ -6,12 +6,13 @@
     "code_repository": "lanxinova/gas-fuel-metering",
     "branch": "feat/gas-fuel-lineage-export-20261201",
     "started_at": "2026-12-01T10:11:19.861496+00:00",
-    "updated_at": "2026-12-01T10:11:19.861496+00:00",
+    "updated_at": "2026-12-01T10:15:32.359113+00:00",
     "checkpoint": {
-      "phase": "claimed",
-      "commit": null,
-      "note": "已认领；尚未完成实现",
-      "next_action": "读取实际代码与计划"
+      "phase": "pr_open",
+      "commit": "393add52801238af15708153c81528f79671a974",
+      "pr": 7,
+      "note": "Opened gas-fuel-metering PR #7 and gas-turbine-performance PR #3 (425a6cab9f5cc2cedbaff8ff7cd3aedb997cc736); dual-app wire check passed",
+      "next_action": "Wait for CI on both gas repos and merge"
     }
   },
   "last": {
