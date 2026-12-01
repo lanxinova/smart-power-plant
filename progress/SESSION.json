@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-139",
     "owner": "session-20261201-batch6",
     "code_repository": "lanxinova/coal-unit-efficiency",
@@ -13,23 +14,8 @@
       "pr": 12,
       "note": "PR #12 merged with backend, frontend, and scenario_postgresql CI green",
       "next_action": "Release PP-139 and claim PP-140"
-    }
-  },
-  "last": {
-    "task_id": "PP-138",
-    "owner": "session-20261201-batch6",
-    "code_repository": "lanxinova/equipment-inspection",
-    "branch": "feat/predictive-calibration-workbench-20261201",
-    "started_at": "2026-12-01T10:02:30.688183+00:00",
-    "updated_at": "2026-12-01T10:08:19.182115+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "847be67104478cf79e58f12a0dfa98071346f9b5",
-      "pr": 22,
-      "note": "PR #22 merged with all 5 CI jobs including compose-browser Chromium E2E passing",
-      "next_action": "Release PP-138 and claim PP-139"
     },
-    "release_reason": "PP-138 merged to lanxinova/equipment-inspection main",
-    "released_at": "2026-12-01T10:08:28.032703+00:00"
+    "release_reason": "PP-139 merged to lanxinova/coal-unit-efficiency master",
+    "released_at": "2026-12-01T10:11:10.451085+00:00"
   }
 }
