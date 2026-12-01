@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "feat/water-treatment-workbench-20261201",
     "started_at": "2026-12-01T05:03:33.053579+00:00",
-    "updated_at": "2026-12-01T05:12:21.529441+00:00",
+    "updated_at": "2026-12-01T05:14:00.764001+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "9d838b1eafbaaf14744328f6f94a781c4be4ccb6",
+      "phase": "merged",
+      "commit": "f04ddd9870b901f5fc2ccee9dd4be677766774ae",
       "pr": 24,
-      "note": "Opened smart-power-plant PR #24 for water treatment persistent workbench and PostgreSQL Compose CI",
-      "next_action": "Wait for water_treatment and progress CI checks then merge"
+      "note": "smart-power-plant PR #24 merged with water_treatment and progress CI green",
+      "next_action": "release PP-137 and archive Batch 4 in RELEASES.json"
     }
   },
   "last": {
