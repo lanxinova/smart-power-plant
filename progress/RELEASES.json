@@ -280,6 +280,39 @@
         "postgresql",
         "safety_contract"
       ]
+    },
+    {
+      "task_id": "PP-132",
+      "repository": "lanxinova/coal-quality-monitor",
+      "commit": "bca3cea5d4a6030b36c6d5b852f36ae7d52e639b",
+      "pr": 9,
+      "checks": [
+        "backend",
+        "frontend",
+        "coal_energy_contract"
+      ]
+    },
+    {
+      "task_id": "PP-133",
+      "repository": "lanxinova/plant-safety",
+      "commit": "08a34543f87a86651e898c315749df59c6ee3e8e",
+      "pr": 8,
+      "checks": [
+        "backend",
+        "postgresql",
+        "frontend"
+      ]
+    },
+    {
+      "task_id": "PP-134",
+      "repository": "lanxinova/coal-yard-management",
+      "commit": "0f1f07cf80fa7a318f7e801327376eb568e4b6e1",
+      "pr": 10,
+      "checks": [
+        "backend",
+        "frontend",
+        "evidence_postgresql"
+      ]
     }
   ]
 }

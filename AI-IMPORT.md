@@ -22,10 +22,10 @@
 | 仓库 | 默认分支 | 固定源码 SHA | 优先查找 |
 |---|---|---|---|
 | equipment-inspection | main | cacc7515e00bf64b2572bee44aa2ce7fb5421866 | 设备点检、规程引用、检定提醒去重和仪表缺陷，`backend/app/api/tasks.py`、`backend/app/services/calibration.py`、`backend/app/scheduler.py` |
-| plant-safety | main | c8dd9699542f86004f6b11e1a29bffbe948f1119 | 化学作业与隐患整改，`backend/app/api/chemical.py`、`safety_checks.py`、`hazards.py` |
+| plant-safety | main | 08a34543f87a86651e898c315749df59c6ee3e8e | 燃料与化学作业核查、未落实措施幂等转隐患及整改追溯，`backend/app/api/fuel_safety.py`、`chemical.py`、`safety_checks.py`、`hazards.py` |
 | emission-monitoring | master | 7c4329e908fed274e8911149e0e4176e7a03022f | 排放监测和脱硫废水化验，`backend/app/api/readings.py`、`standards.py`、`lab.py` |
-| coal-quality-monitor | main | e814f6b8e6e4c9bc2a219220281b9d4df2102896 | 煤质化验、批次与校验，`backend/app/api/tests.py`、`batches.py`、`backend/app/services/measurements.py` |
-| coal-yard-management | master | d441abbd3723c329c0d15741f70ccfb00ec7f0d4 | 出入库、盘点、四维配煤（化验/标煤成本/净烟气SO2），`backend/app/api/stocktake.py`、`blend.py`、`backend/app/services/blend_cost.py`、`blend_emission.py` |
+| coal-quality-monitor | main | bca3cea5d4a6030b36c6d5b852f36ae7d52e639b | 煤质化验、采制样交接链与检定快照，`backend/app/api/samples.py`、`tests.py`、`batches.py`、`backend/app/services/sample_custody.py` |
+| coal-yard-management | master | 0f1f07cf80fa7a318f7e801327376eb568e4b6e1 | 出入库、盘点、滚动库存预测、防二次扣账作业记录与四维配煤，`backend/app/api/forecast_ops.py`、`stocktake.py`、`blend.py`、`backend/app/services/forecast.py` |
 | coal-transport-monitor | main | 97177a7539af8506de886d9b30e6f33c5b1ffcf9 | 运输与异常，仓内 `README.md`、`backend/`、`frontend/` |
 | fuel-procurement | main | a65210651d546d817cb52570777056a343e034b5 | 供应商、合同与采购订单，仓内 `README.md`、`backend/`、`frontend/` |
 | coal-unit-efficiency | master | d28cfbce56417d83945651e803350b1f6983c608 | 燃煤机组能效和情景试算，仓内 `README.md`、`backend/`、`frontend/` |

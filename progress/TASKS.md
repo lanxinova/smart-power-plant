@@ -21,9 +21,9 @@
 | PP-129 | 求职展示 | 已合并 | 求职旗舰门面、交互演练台与核心源码拆解 | 作品站 PR5/693d188 与主仓门面/[源码拆解手册](docs/INTERVIEW-CODE-WALKTHROUGH-20261201.md)；[记录](logs/2026-12-01-PP-129-portfolio-makeover.md) |
 | PP-130 | 燃料与设备 | 已合并 | 设备周期维护与检定临期/到期提醒及去重 | 设备 [PR #20](https://github.com/lanxinova/equipment-inspection/pull/20)（`cacc7515`），五项CI含PG通过；[记录](logs/2026-12-01-PP-130-calibration.md) |
 | PP-131 | 求职展示 | 已合并 | 真实前端运行截图、新版 10 分钟演示路线与子仓门面统一 | 作品站 [PR #6](https://github.com/lanxinova/lanxinova.github.io/pull/6)（`e409cf18`）与主仓实拍/新版演示路线；[记录](logs/2026-12-01-PP-131-screenshots-demo.md) |
-| PP-132 | 燃料专业 | 进行中 | 煤质采制样交接链与检定状态快照 | 接续 PP-120 第 3 项；采样、制样、交接事件与化验样品关联，保存当时检定状态及离线未知边界 |
-| PP-133 | 燃料专业 | 待做 | 燃料作业风险措施核查与未落实项幂等转隐患 | 接续 PP-120 第 4 项；记录适用性与核查证据，重复提交只建一项隐患并支持双向追溯 |
-| PP-134 | 燃料专业 | 待做 | 煤场滚动库存预测、断档预警与防二次扣账作业记录 | 接续 PP-120 第 5 项；按期初库存、模拟到货与消耗预测，作业记录只读引用既有出入库单 |
+| PP-132 | 燃料专业 | 已合并 | 煤质采制样交接链与检定状态快照 | 煤质 [PR #9](https://github.com/lanxinova/coal-quality-monitor/pull/9)（`bca3cea5`），三项CI通过；[记录](logs/2026-12-01-PP-132-samples.md) |
+| PP-133 | 燃料专业 | 已合并 | 燃料作业风险措施核查与未落实项幂等转隐患 | 安全 [PR #8](https://github.com/lanxinova/plant-safety/pull/8)（`08a34543`），三项CI含PG通过；[记录](logs/2026-12-01-PP-133-fuel-safety.md) |
+| PP-134 | 燃料专业 | 已合并 | 煤场滚动库存预测、断档预警与防二次扣账作业记录 | 煤场 [PR #10](https://github.com/lanxinova/coal-yard-management/pull/10)（`0f1f07cf`），三项CI含PG通过；[记录](logs/2026-12-01-PP-134-yard-forecast.md) |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |

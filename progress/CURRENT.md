@@ -1,5 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第三批：燃料专业三项能力收官（PP-132 采制样交接链、PP-133 燃料风险幂等转隐患、PP-134 煤场滚动预测与防二次扣账）
+
+- **PP-132（已合并）**：[煤质 PR #9](https://github.com/lanxinova/coal-quality-monitor/pull/9)（`bca3cea5d4a6030b36c6d5b852f36ae7d52e639b`）交付采样→制样→交接单调流转链、化验样品关联及设备检定状态快照冻结（离线保持 `UNKNOWN`），三项 CI 通过。[验收记录](logs/2026-12-01-PP-132-samples.md)
+- **PP-133（已合并）**：[安全 PR #8](https://github.com/lanxinova/plant-safety/pull/8)（`08a34543f87a86651e898c315749df59c6ee3e8e`）交付燃料作业风险与措施适用性/证据核查、未落实措施并发与重复提交幂等转隐患（仅生成一项）及复核销号后从措施反查整改记录，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-133-fuel-safety.md)
+- **PP-134（已合并）**：[煤场 PR #10](https://github.com/lanxinova/coal-yard-management/pull/10)（`0f1f07cf80fa7a318f7e801327376eb568e4b6e1`）交付按期初多批次库存与模拟到货/日耗的滚动库存预测（标注假设与缺数、支持零消耗与断档预警）及只读引用既有出入库单的防二次扣账作业记录，保留 `PP-060` 四维配煤能力，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-134-yard-forecast.md)
+- **当前状态**：`SESSION.json` 已释放；`PP-120` 规划的五个既有仓库升级项已全部合并且录入 `RELEASES.json`。后续可推进 `PP-126` 制水持久化台账、`PP-060` 稳燃与 NOx 耦合寻优或 `PP-050` 实际批次消耗核查。
+
 ## 2026-12-01 · 第二批：PP-130 检定提醒去重、PP-060 净烟气 SO₂ 校核与 PP-131 真实截图演示
 
 - **PP-130（已合并）**：[设备 PR #20](https://github.com/lanxinova/equipment-inspection/pull/20)（`cacc7515e00bf64b2572bee44aa2ce7fb5421866`）交付 `0007_calibration_reminders` 迁移、行锁阶段去重提醒与续期闭环，已录入 `RELEASES.json`。[验收记录](logs/2026-12-01-PP-130-calibration.md)
@@ -118,4 +125,4 @@ PP058煤场PR2/ccc6f7e已合并，候选三项CI通过，master运行中。现�
 
 执行者codex-portfolio-links-20261103，2026-11-03 UTC；网站分支fix/portfolio-github-links-20261103。用户反馈找不到对应GitHub链接；网站PR4/19c8ece已合并并上线；每个案例有醒目的仓库和固定版本源码按钮，10仓库及8源码链接核验。PP059保持待续。
 
-燃料专业五仓核查、三仓规划及阶段验收场景见 [PP-120 设计评审稿](plans/PP-120-fuel.md)。需求盘点已完成，新增业务能力待实施。
+燃料专业五仓既有升级（`PP-121`、`PP-130`、`PP-132`、`PP-133`、`PP-134`）已全部合并且通过默认分支 CI；三个拟建仓库规划保留在 [PP-120 设计评审稿](plans/PP-120-fuel.md)。
