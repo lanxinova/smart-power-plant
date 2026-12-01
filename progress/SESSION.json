@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-quality-monitor",
     "branch": "feat/sample-custody-chain-20261201",
     "started_at": "2026-12-01T03:28:33.472926+00:00",
-    "updated_at": "2026-12-01T03:34:08.950434+00:00",
+    "updated_at": "2026-12-01T03:37:23.633324+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "4d42dc249136a9dbdda3dd5c42a88bdd990f0576",
+      "phase": "merged",
+      "commit": "bca3cea5d4a6030b36c6d5b852f36ae7d52e639b",
       "pr": 9,
-      "note": "本地215项回归通过，候选PR已提交等待双应用能效契约等三项CI",
-      "next_action": "等待候选CI通过后合并并转入PP-133"
+      "note": "coal-quality-monitor PR #9 merged with all 3 CI checks green",
+      "next_action": "release PP-132 and claim PP-133"
     }
   },
   "last": {
