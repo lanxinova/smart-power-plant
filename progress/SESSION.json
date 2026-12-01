@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/gas-fuel-metering",
     "branch": "feat/gas-fuel-lineage-export-20261201",
     "started_at": "2026-12-01T10:11:19.861496+00:00",
-    "updated_at": "2026-12-01T10:15:32.359113+00:00",
+    "updated_at": "2026-12-01T10:19:01.687794+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "393add52801238af15708153c81528f79671a974",
+      "phase": "merged",
+      "commit": "88b12321bfaaf82d45d5681c23710991e4a3dcdb",
       "pr": 7,
-      "note": "Opened gas-fuel-metering PR #7 and gas-turbine-performance PR #3 (425a6cab9f5cc2cedbaff8ff7cd3aedb997cc736); dual-app wire check passed",
-      "next_action": "Wait for CI on both gas repos and merge"
+      "note": "Merged gas-fuel-metering PR #7 (88b12321bfaaf82d45d5681c23710991e4a3dcdb) and gas-turbine-performance PR #3 (6012943a2227c49dbb27d2196b3fb93dae4a0bc0) with all CI checks passing",
+      "next_action": "Release PP-140 and archive Batch 6"
     }
   },
   "last": {
