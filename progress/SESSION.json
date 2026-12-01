@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-unit-efficiency",
     "branch": "feat/economic-dispatch-scenarios-20261201",
     "started_at": "2026-12-01T08:23:56.613304+00:00",
-    "updated_at": "2026-12-01T08:26:54.156952+00:00",
+    "updated_at": "2026-12-01T08:29:02.944420+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "4fb6af9eb5519021dc84aa2e6a6bb91e02eae459",
+      "phase": "merged",
+      "commit": "532bec1a109e66ae4d677ba5678bbef5b04c64b3",
       "pr": 10,
-      "note": "Opened coal-unit-efficiency PR #10 for economic dispatch scenario comparison",
-      "next_action": "Wait for backend, frontend, and scenario_postgresql CI checks then merge"
+      "note": "coal-unit-efficiency PR #10 merged with backend, frontend, and scenario_postgresql green",
+      "next_action": "release PP-080 and claim PP-090"
     }
   },
   "last": {
