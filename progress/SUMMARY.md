@@ -1,5 +1,11 @@
 # 当前摘要
 
+## 2026-12-01 · 第二批：检定提醒去重（PP-130）、四维配煤净烟气 SO₂ 校核（PP-060）与真实运行实拍（PP-131）
+
+- **PP-130 设备周期维护与检定提醒去重已合并**：[equipment-inspection PR #20](https://github.com/lanxinova/equipment-inspection/pull/20)（`cacc7515e00bf64b2572bee44aa2ce7fb5421866`），新增 `0007_calibration_reminders` 双库迁移与行锁单调阶段去重扫描及续期闭环，候选五项 CI（含 PostgreSQL 16、安全契约与 Compose 浏览器）全部通过。[验收记录](logs/2026-12-01-PP-130-calibration.md)
+- **PP-060 四维配煤净烟气 SO₂ 校核已合并**：[coal-yard-management PR #9](https://github.com/lanxinova/coal-yard-management/pull/9)（`d441abbd3723c329c0d15741f70ccfb00ec7f0d4`），按 `6%` 基准氧物料衡算校核 FGD 出口 `SO₂` 浓度并对接环保标准契约，三项 CI（含 PostgreSQL 16）与真实浏览器实测通过。[验收记录](logs/2026-12-01-PP-060-emission.md)
+- **PP-131 真实运行实拍与新版演示路线已上线**：[作品站 PR #6](https://github.com/lanxinova/lanxinova.github.io/pull/6)（`e409cf188574a92c351ba8b31314ce2859d5bce5`）及主仓嵌入真实前后端运行截图并升级双模式演示脚本。[记录](logs/2026-12-01-PP-131-screenshots-demo.md)
+
 ## 2026-12-01 · PP-060 同口径标煤比价与 PP-129 求职旗舰门面升级
 
 - **PP-060 同口径燃料成本比较已合并**：[coal-yard-management PR #8](https://github.com/lanxinova/coal-yard-management/pull/8)（`117f862b68d85ecae97fc2040f93f25d3edc679a`），在单次库存快照下支持统一税费/交货口径声明与燃料采购未取消订单单价核验，以精确 `Decimal` 交叉乘积比选 `7000 kcal/kg` 标准煤单价（元/tce）与 GJ 成本，并提供前端试算页。本地 64 项、前端构建及候选/master 三项 CI（含 PostgreSQL 16）全部通过。[验收记录](logs/2026-12-01-PP-060-cost.md)
