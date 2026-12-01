@@ -1,5 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第五批：设备故障预测校准（PP-070）、电价负荷检修燃料协同（PP-080）与燃烧建议效果归因反馈（PP-090）
+
+- **PP-070（已合并）**：[设备 PR #21](https://github.com/lanxinova/equipment-inspection/pull/21)（`9a1755a85a74b1fb88b6814e18facbb42c97b7fa`）显式标注既有 90 天风险排序为未校准启发式得分，交付基于数据库历史记录的时间顺序零泄漏回测（`POST /api/predictive/backtest`）、先验/未校准基线对比及 Platt 概率校准（`POST /api/predictive/calibrate`，含 `Brier`/`BSS`/`ECE`/`ROC-AUC`、可靠性分箱与退化保护），同步将 `react-router-dom` 升级至 `7.18.7`；五项 PR CI（含 PostgreSQL 16、安全契约与 Compose 浏览器）与四项 `main` CI 全部通过。[验收记录](logs/2026-12-01-PP-070-risk-calibration.md)
+- **PP-080（已合并）**：[能效 PR #10](https://github.com/lanxinova/coal-unit-efficiency/pull/10)（`532bec1a109e66ae4d677ba5678bbef5b04c64b3`）交付 `POST /api/dispatch/scenarios/compare` 可解释离线协同决策接口，在同一分时电价（支持峰谷/负电价）、出力上下限、滑坡速率、检修停机窗口、启停成本与部分负荷热耗率惩罚约束下对比多个调度/燃料情景，自动拦截违约方案并标注非 AGC 边界；三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-080-economic-dispatch.md)
+- **PP-090（已合并）**：[能效 PR #11](https://github.com/lanxinova/coal-unit-efficiency/pull/11)（`e6e4f5fdcbc836a71fd7c44582a4bd06241c4c61`）交付 `OptimizationOutcome` 持久台账与 `POST /api/optimization/{sugg_id}/verify-outcome`、`GET /api/optimization/feedback-summary` 闭环接口，实现负荷/煤质漂移干扰控制（超限归因收益置零）、预测与实测收益严格分列、负收益劣化入复盘与灵敏度重校准提示；本地 191 项及三项远端 CI（含 PostgreSQL 16）全部通过。[验收记录](logs/2026-12-01-PP-090-outcome-feedback.md)
+- **当前状态**：`SESSION.json` 已释放，共 **35 条**发布记录录入 `RELEASES.json`，路线图阶段 3/4/5 核心离线原型能力（`PP-070`/`PP-080`/`PP-090`）已全部交付并入账。全项目仍保持合成/模拟数据与离线辅助决策边界，未接入现场 DCS/SIS、AGC 或真实现货结算系统。
+
 ## 2026-12-01 · 第四批：跨仓批次消耗血缘（PP-135）、稳燃与氧量/NOx 六维配煤（PP-136）及制水管理工作台（PP-137）
 
 - **PP-135（已合并）**：[能效 PR #9](https://github.com/lanxinova/coal-unit-efficiency/pull/9)（`3a37464610bb5ada15c6755738edfabea5a3051e`）交付 `yard-accounting/v1` 出场单 FIFO `SHA-256` 验签、多批次吨数加权热值自动折算试算（保留非炉前直测边界）及机组负荷分区建议氧量/稳燃 `Vdaf` 窗口，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-135-consumption-lineage.md)

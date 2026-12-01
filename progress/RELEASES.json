@@ -344,6 +344,40 @@
       "checks": [
         "water_treatment"
       ]
+    },
+    {
+      "task_id": "PP-070",
+      "repository": "lanxinova/equipment-inspection",
+      "commit": "9a1755a85a74b1fb88b6814e18facbb42c97b7fa",
+      "pr": 21,
+      "checks": [
+        "backend",
+        "frontend",
+        "postgresql",
+        "safety_contract"
+      ]
+    },
+    {
+      "task_id": "PP-080",
+      "repository": "lanxinova/coal-unit-efficiency",
+      "commit": "532bec1a109e66ae4d677ba5678bbef5b04c64b3",
+      "pr": 10,
+      "checks": [
+        "backend",
+        "frontend",
+        "scenario_postgresql"
+      ]
+    },
+    {
+      "task_id": "PP-090",
+      "repository": "lanxinova/coal-unit-efficiency",
+      "commit": "e6e4f5fdcbc836a71fd7c44582a4bd06241c4c61",
+      "pr": 11,
+      "checks": [
+        "backend",
+        "frontend",
+        "scenario_postgresql"
+      ]
     }
   ]
 }
