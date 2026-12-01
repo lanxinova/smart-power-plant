@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-144",
     "owner": "session-20261201-batch7",
     "code_repository": "lanxinova/smart-power-plant",
@@ -13,23 +14,8 @@
       "pr": 30,
       "note": "PR #30 merged with cross_plant_contracts and progress CI green",
       "next_action": "Release PP-144 and archive Batch 7"
-    }
-  },
-  "last": {
-    "task_id": "PP-143",
-    "owner": "session-20261201-batch7",
-    "code_repository": "lanxinova/gas-fuel-metering",
-    "branch": "feat/gas-lineage-export-ui-20261201",
-    "started_at": "2026-12-01T13:00:56.233623+00:00",
-    "updated_at": "2026-12-01T13:03:03.527421+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "75cef1ce8f8127401161e12deba60daa4c1537a8",
-      "pr": 8,
-      "note": "PR #8 merged with backend and frontend CI green",
-      "next_action": "Release PP-143 and claim PP-144"
     },
-    "release_reason": "PP-143 merged to lanxinova/gas-fuel-metering main",
-    "released_at": "2026-12-01T13:03:15.795339+00:00"
+    "release_reason": "PP-144 merged to lanxinova/smart-power-plant main",
+    "released_at": "2026-12-01T13:08:26.630203+00:00"
   }
 }
