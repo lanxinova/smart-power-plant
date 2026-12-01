@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-134",
     "owner": "session-20261201-batch3",
     "code_repository": "lanxinova/coal-yard-management",
@@ -13,23 +14,8 @@
       "pr": 10,
       "note": "coal-yard-management PR #10 merged with backend, frontend, and evidence_postgresql green",
       "next_action": "release PP-134 and archive Batch 3 in RELEASES.json"
-    }
-  },
-  "last": {
-    "task_id": "PP-133",
-    "owner": "session-20261201-batch3",
-    "code_repository": "lanxinova/plant-safety",
-    "branch": "feat/fuel-risk-measures-20261201",
-    "started_at": "2026-12-01T03:38:22.664038+00:00",
-    "updated_at": "2026-12-01T03:49:39.041540+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "08a34543f87a86651e898c315749df59c6ee3e8e",
-      "pr": 8,
-      "note": "plant-safety PR #8 merged with backend, postgresql, and frontend green",
-      "next_action": "release PP-133 and claim PP-134"
     },
-    "release_reason": "PP-133 merged at 08a34543f87a86651e898c315749df59c6ee3e8e",
-    "released_at": "2026-12-01T03:49:47.365371+00:00"
+    "release_reason": "PP-134 merged at 0f1f07cf80fa7a318f7e801327376eb568e4b6e1",
+    "released_at": "2026-12-01T04:01:23.245640+00:00"
   }
 }
