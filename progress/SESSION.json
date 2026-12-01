@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/coal-yard-management",
     "branch": "feat/inventory-forecast-ops-20261201",
     "started_at": "2026-12-01T03:49:56.546338+00:00",
-    "updated_at": "2026-12-01T03:58:39.704987+00:00",
+    "updated_at": "2026-12-01T04:00:16.737929+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "710c03dcdcc8d3b2cc73d05f0d2347cf62775ec4",
+      "phase": "merged",
+      "commit": "0f1f07cf80fa7a318f7e801327376eb568e4b6e1",
       "pr": 10,
-      "note": "Opened coal-yard-management PR #10 for rolling inventory forecast and non-deducting operation logs",
-      "next_action": "Wait for backend, frontend, and evidence_postgresql CI checks then merge"
+      "note": "coal-yard-management PR #10 merged with backend, frontend, and evidence_postgresql green",
+      "next_action": "release PP-134 and archive Batch 3 in RELEASES.json"
     }
   },
   "last": {
