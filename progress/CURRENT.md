@@ -1,5 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-01 · 第四批：跨仓批次消耗血缘（PP-135）、稳燃与氧量/NOx 六维配煤（PP-136）及制水管理工作台（PP-137）
+
+- **PP-135（已合并）**：[能效 PR #9](https://github.com/lanxinova/coal-unit-efficiency/pull/9)（`3a37464610bb5ada15c6755738edfabea5a3051e`）交付 `yard-accounting/v1` 出场单 FIFO `SHA-256` 验签、多批次吨数加权热值自动折算试算（保留非炉前直测边界）及机组负荷分区建议氧量/稳燃 `Vdaf` 窗口，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-135-consumption-lineage.md)
+- **PP-136（已合并）**：[煤场 PR #11](https://github.com/lanxinova/coal-yard-management/pull/11)（`343bb669739f7a6bf68df89de4102e475e6e6ac2`）打通干燥无灰基挥发分（`Vdaf`）稳燃下限、燃煤能效负荷氧量窗口与环保 `6%` 基准氧 `NOx` 排放限值的六维配煤联合决策，前端同步升级，三项 CI（含 PostgreSQL 16）通过。[验收记录](logs/2026-12-01-PP-136-blend-combustion.md)
+- **PP-137（已合并）**：[主仓 PR #24](https://github.com/lanxinova/smart-power-plant/pull/24)（`f04ddd9870b901f5fc2ccee9dd4be677766774ae`）将制水管理升级为带 SQLite/PostgreSQL 双库迁移、四角色权限、膜相对渗透率与回收率异常复核闭环、前端趋势看板及容器化 PostgreSQL 端到端验收的完整子服务，同时保持离线 `analysis.py` 兼容。[验收记录](logs/2026-12-01-PP-137-water-workbench.md)
+- **当前状态**：`SESSION.json` 已释放，共 **32 条**发布记录录入 `RELEASES.json`。后续可探索 `PP-070` 设备故障预测校准、`PP-080` 电价—负荷—检修—燃料经营协同或 `PP-090` 建议执行效果归因反馈。
+
 ## 2026-12-01 · 第三批：燃料专业三项能力收官（PP-132 采制样交接链、PP-133 燃料风险幂等转隐患、PP-134 煤场滚动预测与防二次扣账）
 
 - **PP-132（已合并）**：[煤质 PR #9](https://github.com/lanxinova/coal-quality-monitor/pull/9)（`bca3cea5d4a6030b36c6d5b852f36ae7d52e639b`）交付采样→制样→交接单调流转链、化验样品关联及设备检定状态快照冻结（离线保持 `UNKNOWN`），三项 CI 通过。[验收记录](logs/2026-12-01-PP-132-samples.md)

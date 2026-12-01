@@ -10,10 +10,10 @@
 | 作业安全与危化品 | [plant-safety](https://github.com/lanxinova/plant-safety/blob/08a34543f87a86651e898c315749df59c6ee3e8e/AI-HANDOFF.md) |
 | 排放与化验 | [emission-monitoring](https://github.com/lanxinova/emission-monitoring/blob/dc267f1c1e555883979d70b3f5fe545634c4b5d4/AI-HANDOFF.md) |
 | 煤质化验 | [coal-quality-monitor](https://github.com/lanxinova/coal-quality-monitor/blob/bca3cea5d4a6030b36c6d5b852f36ae7d52e639b/AI-HANDOFF.md) |
-| 煤场管理 | [coal-yard-management](https://github.com/lanxinova/coal-yard-management/blob/0f1f07cf80fa7a318f7e801327376eb568e4b6e1/AI-HANDOFF.md) |
+| 煤场管理 | [coal-yard-management](https://github.com/lanxinova/coal-yard-management/blob/343bb669739f7a6bf68df89de4102e475e6e6ac2/AI-HANDOFF.md) |
 | 煤炭运输 | [coal-transport-monitor](https://github.com/lanxinova/coal-transport-monitor/blob/edeb51d69003436a19a7f70ed21ec9f73580bfcd/AI-HANDOFF.md) |
 | 燃料采购 | [fuel-procurement](https://github.com/lanxinova/fuel-procurement/blob/ef6ac1e2a19209a28bdf1e757d24ac649b7eb929/AI-HANDOFF.md) |
-| 燃煤机组能效 | [coal-unit-efficiency](https://github.com/lanxinova/coal-unit-efficiency/blob/fd868bed634bbfa026acd07614e9f3847532c7ce/AI-HANDOFF.md) |
+| 燃煤机组能效 | [coal-unit-efficiency](https://github.com/lanxinova/coal-unit-efficiency/blob/3a37464610bb5ada15c6755738edfabea5a3051e/AI-HANDOFF.md) |
 | 燃气计量 | [gas-fuel-metering](https://github.com/lanxinova/gas-fuel-metering/blob/dad024aacb38cb68aee8570a112dd8e6226229e5/AI-HANDOFF.md) |
 | 燃机性能 | [gas-turbine-performance](https://github.com/lanxinova/gas-turbine-performance/blob/ebd90b2858fd33ab3801fdddd0a29f5c6c3dfc42/AI-HANDOFF.md) |
 | 化学监督 | [chemistry-supervision](projects/chemistry-supervision/AI-HANDOFF.md) |
