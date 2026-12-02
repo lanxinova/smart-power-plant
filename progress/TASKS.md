@@ -34,6 +34,7 @@
 | PP-142 | 燃气条线 | 已合并 | 燃机性能血缘验签与 ISO 2314/联合循环情景试算前端工作台 | 燃机性能 [PR #4](https://github.com/lanxinova/gas-turbine-performance/pull/4)（`0057494a`），交付 `/lineage-preview` 验签、篡改拦截演练与 ISO/联循试算页，两项 CI 通过；[记录](logs/2026-12-01-PP-142-gas-preview-ui.md) |
 | PP-143 | 燃气条线 | 已合并 | 燃气计量标况热值血缘导出前端工作台 | 燃气计量 [PR #8](https://github.com/lanxinova/gas-fuel-metering/pull/8)（`75cef1ce`），交付 `/lineage-export` VALID 读数挑选、摘要展示与一键复制页，两项 CI 通过；[记录](logs/2026-12-01-PP-143-gas-export-ui.md) |
 | PP-144 | 平台基础 | 已合并 | 燃煤与燃气双条线跨仓契约核验脚手架与自动化 CI | 主仓 [PR #30](https://github.com/lanxinova/smart-power-plant/pull/30)（`1752bda2`），交付双条线契约核验脚本、29 项单测与 `cross_plant_contracts` CI；[记录](logs/2026-12-01-PP-144-cross-plant-contracts.md) |
+| PP-145 | 集成 | 已合并 | 燃煤与燃气跨仓联调及燃机出力回读修正 | [联调验收](logs/2026-12-02-PP-145-cross-repo.md) |
 | PP-105 | 完成 | 已合并 | 技术作品页 GitHub 链接可见性 | 网站PR4/19c8ece，案例仓库/源码按钮、10仓库及8源码链接核验、Pages成功；[日志](logs/2026-11-03-PP-105-portfolio-github-links.md) |
 | PP-104 | 完成 | 已合并 | 求职用电厂项目技术作品页 | 网站PR3/10587a2，四项技术案例和10仓库入口；浏览器与Pages部署通过；[日志](logs/2026-11-03-PP-104-technical-portfolio.md) |
 | PP-103 | 完成 | 已合并 | 电厂展示入口可见性修复 | 网站PR2/15d1903；桌面手机首屏检查、Pages部署及线上内容验证成功；[日志](logs/2026-11-03-PP-103-home-visibility.md) |
