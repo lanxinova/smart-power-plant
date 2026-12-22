@@ -1,5 +1,7 @@
 # 当前摘要
 
+[PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) 已合并。统一登录和十二专业只读汇总。[验收范围](logs/2026-12-22-PP-147-portal.md)。
+
 ## 2026-12-01 · 第七批：燃气双仓全栈血缘工作台（PP-142 / PP-143）与双条线跨仓契约 CI（PP-144）
 
 - **PP-142 燃机性能血缘验签与试算前端工作台已合并**：[gas-turbine-performance PR #4](https://github.com/lanxinova/gas-turbine-performance/pull/4)（`0057494a682a559e015c4601bfd1d9b28eb9e6b9`），上线 `/lineage-preview` 验签、篡改拦截演练与 ISO 2314 / 联合循环情景试算页，两项 CI 通过。[验收记录](logs/2026-12-01-PP-142-gas-preview-ui.md)

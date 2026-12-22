@@ -1,5 +1,9 @@
 # 当前工作与接续
 
+## 2026-12-22 · PP-147 已合并
+
+[PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) · `feat/pp147-portal` · `7f4688dc9e13a1059c11a58ee6ae6475f87a0500` · [验收记录](logs/2026-12-22-PP-147-portal.md)。统一登录和十二专业只读汇总。门户限制专业范围，独立系统的编辑审批仍需原账号。 接续驾驶舱与连续仿真。
+
 ## 2026-12-22 · 全厂集成批次
 
 按用户要求从 PP-147 起顺序推进，认领以 SESSION.json 为准。codex-20261222-01a29d84 于 11:34 UTC 在 lanxinova/smart-power-plant 的 feat/pp147-portal 开始核查门户与认证。基线 0c2e510，PP-146 涉及的五个业务 PR 及主仓 #33 已核实合并。
