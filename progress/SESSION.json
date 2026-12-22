@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-153",
     "owner": "codex-20261222-01a29d84",
     "code_repository": "lanxinova/smart-power-plant",
@@ -13,23 +14,8 @@
       "pr": 38,
       "note": "PP-153 至 PP-156 已通过 22 项测试、本机及 GitHub 十三容器 Chrome 验收。",
       "next_action": "进度回写及 PP-156"
-    }
-  },
-  "last": {
-    "task_id": "PP-151",
-    "owner": "codex-20261222-01a29d84",
-    "code_repository": "lanxinova/smart-power-plant",
-    "branch": "feat/pp151-152-integration",
-    "started_at": "2026-12-22T11:50:24.266727+00:00",
-    "updated_at": "2026-12-22T11:55:09.939282+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "361fcf37543e378e5a731271be0c425e525af5b7",
-      "pr": 37,
-      "note": "PP-151/152 已验证 13 项单测、Chrome 双线流转及十二服务就绪与故障隔离。",
-      "next_action": "进度回写及 PP-153"
     },
-    "release_reason": "PR #37 已合并，PP-151/152 已验证 13 项单测、Chrome 双线流转及十二服务就绪与故障隔离。",
-    "released_at": "2026-12-22T11:55:21.271866+00:00"
+    "release_reason": "PR #38 已合并，PP-153 至 PP-156 已通过 22 项测试、本机及 GitHub 十三容器 Chrome 验收。",
+    "released_at": "2026-12-22T12:04:44.081055+00:00"
   }
 }
