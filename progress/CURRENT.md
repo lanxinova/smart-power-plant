@@ -1,5 +1,9 @@
 # 当前工作与接续
 
+## 2026-12-22 · 全厂集成批次
+
+按用户要求从 PP-147 起顺序推进，认领以 SESSION.json 为准。codex-20261222-01a29d84 于 11:34 UTC 在 lanxinova/smart-power-plant 的 feat/pp147-portal 开始核查门户与认证。基线 0c2e510，PP-146 涉及的五个业务 PR 及主仓 #33 已核实合并。
+
 ## 2026-12-01 · 第七批：燃气双仓全栈血缘工作台（PP-142 / PP-143）与双条线跨仓契约自动化 CI（PP-144）
 
 - **PP-142（已合并）**：[燃机性能 PR #4](https://github.com/lanxinova/gas-turbine-performance/pull/4)（`0057494a682a559e015c4601bfd1d9b28eb9e6b9`）交付 `/lineage-preview` 前端工作台（`GasLineagePreview.tsx`），支持粘贴上游 `gas-metering-lineage/v1` JSON 或使用合法/篡改预设，直观展示 `SHA-256` 验签、422 拦截、ISO 2314 与联合循环试算及沃泊/检定提醒；两项 CI 通过。[验收记录](logs/2026-12-01-PP-142-gas-preview-ui.md)
