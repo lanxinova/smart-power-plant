@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "feat/pp148-150-telemetry",
     "started_at": "2026-12-22T11:44:49.167239+00:00",
-    "updated_at": "2026-12-22T11:47:32.180319+00:00",
+    "updated_at": "2026-12-22T11:48:42.168060+00:00",
     "checkpoint": {
       "phase": "pr_open",
-      "commit": "e9e9a7827084032288067bc97a7e004b3db13f51",
+      "commit": "bc974d4977e9a98e26aa58a4b67571ece063140e",
       "pr": 36,
-      "note": "11 项门户测试及 Chrome 实测通过，验证了 13 个测点、五秒刷新、燃机失联缺口、循环水异常及回放。数据只来自模拟器，附 PP-147 验收记录。",
-      "next_action": "核对候选 CI 后合并"
+      "note": "修复独立进度副本中外部相对链接，重跑主仓单测",
+      "next_action": "核对远端回归"
     }
   },
   "last": {
