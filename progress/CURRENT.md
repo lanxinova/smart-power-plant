@@ -1,8 +1,12 @@
 # 当前工作与接续
 
+## 2026-12-22 · PP-153 至 PP-156 已合并
+
+[PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · `feat/pp153-156-operations` · `e43181966ca6e2443f6f3ee06a7ca3b4f840f10e` · [验收记录](logs/2026-12-22-PP-153-portal.md)。报警事件与确认、中文指标检索、一小时成本比选和联合验收。只使用模拟数据和本地测点检索，未调用外部大模型；报警关联不作根因结论，成本差额不是现场实绩。 下一步可在仿真环境测试多批次映射与不同机组，不要以固定演练替代现场验证。
+
 ## 2026-12-22 · PP-151 至 PP-152 已合并
 
-[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · `feat/pp151-152-integration` · `361fcf37543e378e5a731271be0c425e525af5b7` · [验收记录](logs/2026-12-22-PP-151-portal.md)。煤气双线自动试算和一键部署。固定演练样例，包含 12 个 API 和一个门户，未启动原独立前端，未接现场。 接续 PP-153 至 PP-156 运行分析和验收。
+[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · `feat/pp151-152-integration` · `361fcf37543e378e5a731271be0c425e525af5b7` · [验收记录](logs/2026-12-22-PP-151-portal.md)。燃煤与燃气自动试算和一键部署。固定演练样例，包含 12 个 API 和一个门户，未启动原独立前端，未接现场。 接续 PP-153 至 PP-156 运行分析和验收。
 
 ## 2026-12-22 · PP-148 至 PP-150 已合并
 
@@ -12,7 +16,7 @@
 
 [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) · `feat/pp147-portal` · `7f4688dc9e13a1059c11a58ee6ae6475f87a0500` · [验收记录](logs/2026-12-22-PP-147-portal.md)。统一登录和十二专业只读汇总。门户限制专业范围，独立系统的编辑审批仍需原账号。 接续驾驶舱与连续仿真。
 
-## 2026-12-22 · 全厂集成批次
+## 2026-12-22 · 全厂集成批次（初始范围，已完成）
 
 按用户要求从 PP-147 起顺序推进，认领以 SESSION.json 为准。codex-20261222-01a29d84 于 11:34 UTC 在 lanxinova/smart-power-plant 的 feat/pp147-portal 开始核查门户与认证。基线 0c2e510，PP-146 涉及的五个业务 PR 及主仓 #33 已核实合并。
 

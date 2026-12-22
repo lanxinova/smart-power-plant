@@ -1,6 +1,10 @@
 # 当前摘要
 
-[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) 已合并。煤气双线自动试算和一键部署。[验收范围](logs/2026-12-22-PP-151-portal.md)。
+本轮 PP-147 至 PP-156 已合并。主仓根目录运行 `python -m portal.deploy.stack`，按提示设置 operator 本机密码并访问 http://127.0.0.1:18860 。入口覆盖十二个专业汇总和五个运行分析页面，数据均为演示样本或模拟器生成值。
+
+[PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) 已合并。报警事件与确认、中文指标检索、一小时成本比选和联合验收。[验收范围](logs/2026-12-22-PP-153-portal.md)。
+
+[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) 已合并。燃煤与燃气自动试算和一键部署。[验收范围](logs/2026-12-22-PP-151-portal.md)。
 
 [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) 已合并。驾驶舱、测点字典、连续仿真和按时刻回放。[验收范围](logs/2026-12-22-PP-148-portal.md)。
 

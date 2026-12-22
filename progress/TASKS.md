@@ -1,6 +1,6 @@
 # 任务台账
 
-更新：2026-10-29 UTC。稳定编号不复用；本轮用户任务优先于默认队列。
+更新：2026-12-22 UTC。稳定编号不复用；本轮用户任务优先于默认队列。
 
 状态：待核查 / 待做 / 进行中 / 已验证候选 / 已合并 / 阻塞 / 已有覆盖 / 取消。
 
@@ -14,10 +14,10 @@
 | PP-150 | P0 | 已合并 | DCS 与 SIS 数据模拟 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
 | PP-151 | P0 | 已合并 | 煤气双线自动流转 | [PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · [验收](logs/2026-12-22-PP-151-portal.md) |
 | PP-152 | P0 | 已合并 | 十二模块 Compose 部署 | [PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · [验收](logs/2026-12-22-PP-151-portal.md) |
-| PP-153 | P1 | 待做 | 报警关联与追溯 | 验证事件生命周期和关联依据 |
-| PP-154 | P1 | 待做 | 运行助手与自然语言查询 | 验证指标引用与拒答 |
-| PP-155 | P1 | 待做 | 经济性与成本优化 | 验证成本分解、约束与比选 |
-| PP-156 | P1 | 待做 | 全平台验收与压力测试 | 记录复现步骤、性能和边界 |
+| PP-153 | P1 | 已合并 | 报警关联与追溯 | [PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · [验收](logs/2026-12-22-PP-153-portal.md) |
+| PP-154 | P1 | 已合并 | 运行助手与自然语言查询 | [PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · [验收](logs/2026-12-22-PP-153-portal.md) |
+| PP-155 | P1 | 已合并 | 经济性与成本优化 | [PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · [验收](logs/2026-12-22-PP-153-portal.md) |
+| PP-156 | P1 | 已合并 | 全平台验收与压力测试 | [PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · [验收](logs/2026-12-22-PP-153-portal.md) |
 | PP-106 | 完成 | 已合并 | 统一电厂项目数智化协作文案 | 11 个仓库的 PR 已合并，候选检查通过；技术名称和历史标识按需保留；[记录](logs/2026-11-06-PP-106-wording.md) |
 | PP-120 | 燃料专业 | 已合并 | 五仓能力核查及三仓规划 | [需求核查记录](logs/2026-11-30-PP-120-fuel.md)，仅文档阶段 |
 | PP-121 | 燃料专业 | 已合并 | 条款引用与点检任务快照 | 两仓 main 已交付；[固定版本与跨仓验收](logs/2026-11-30-PP-121-clauses.md) |
