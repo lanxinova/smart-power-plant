@@ -9,9 +9,9 @@
 | 编号 | 优先级 | 状态 | 任务 | 验收与第一项动作 |
 |---|---|---|---|---|
 | PP-147 | P0 | 已合并 | 统一门户与身份认证 | [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) · [验收](logs/2026-12-22-PP-147-portal.md) |
-| PP-148 | P0 | 待做 | 运行驾驶舱 | 验证趋势、失联和数据来源 |
-| PP-149 | P0 | 待做 | 设备测点与生产数据标准 | 验证编码、单位和时序 |
-| PP-150 | P0 | 待做 | DCS 与 SIS 数据模拟 | 验证连续仿真、回放和异常工况 |
+| PP-148 | P0 | 已合并 | 运行驾驶舱 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
+| PP-149 | P0 | 已合并 | 设备测点与生产数据标准 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
+| PP-150 | P0 | 已合并 | DCS 与 SIS 数据模拟 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
 | PP-151 | P0 | 待做 | 煤气双线自动流转 | 验证真实接口传递及异常拦截 |
 | PP-152 | P0 | 待做 | 十二模块 Compose 部署 | 验证一键启动与就绪状态 |
 | PP-153 | P1 | 待做 | 报警关联与追溯 | 验证事件生命周期和关联依据 |

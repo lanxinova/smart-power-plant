@@ -36,6 +36,14 @@ def check(page, password):
     page.get_by_text("返回实时", exact=True).click()
     expect(page.locator(".stamp")).to_contain_text("连续仿真")
     page.locator('a[href="#modules"]').click()
+    page.locator('a[href="#flows"]').click()
+    for idx, expected in enumerate(("19259.28", "281.809")):
+        form = page.locator("main form").nth(idx)
+        form.locator("button").click()
+        expect(form.locator(".metric strong").first).to_have_text(expected, timeout=30000)
+        form.locator("summary").click()
+        assert len(form.locator("code").inner_text()) == 64
+    page.locator('a[href="#modules"]').click()
     page.reload()
     expect(page.locator(".tile")).to_have_count(12)
     page.set_viewport_size({"width": 390, "height": 844})

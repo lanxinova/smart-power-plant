@@ -1,5 +1,9 @@
 # 当前工作与接续
 
+## 2026-12-22 · PP-148 至 PP-150 已合并
+
+[PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · `feat/pp148-150-telemetry` · `c42b74a87e91198ed025d83486a746c597913d49` · [验收记录](logs/2026-12-22-PP-148-portal.md)。驾驶舱、测点字典、连续仿真和按时刻回放。仿真按 UTC 时间重算，只读场景不改变业务数据库。 接续 PP-151 双线流转和 PP-152 部署。
+
 ## 2026-12-22 · PP-147 已合并
 
 [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) · `feat/pp147-portal` · `7f4688dc9e13a1059c11a58ee6ae6475f87a0500` · [验收记录](logs/2026-12-22-PP-147-portal.md)。统一登录和十二专业只读汇总。门户限制专业范围，独立系统的编辑审批仍需原账号。 接续驾驶舱与连续仿真。
