@@ -1,6 +1,19 @@
 {
   "schema_version": 1,
-  "active": null,
+  "active": {
+    "task_id": "PP-151",
+    "owner": "codex-20261222-01a29d84",
+    "code_repository": "lanxinova/smart-power-plant",
+    "branch": "feat/pp151-152-integration",
+    "started_at": "2026-12-22T11:50:24.266727+00:00",
+    "updated_at": "2026-12-22T11:50:24.266727+00:00",
+    "checkpoint": {
+      "phase": "claimed",
+      "commit": null,
+      "note": "已认领；尚未完成实现",
+      "next_action": "读取实际代码与计划"
+    }
+  },
   "last": {
     "task_id": "PP-148",
     "owner": "codex-20261222-01a29d84",
