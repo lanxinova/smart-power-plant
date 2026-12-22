@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数智化电厂 · 运行中心</title>
+<link rel="stylesheet" href="/static/style.css"><script type="module" src="/static/app.js"></script>
+</head><body>
+<section id="login" hidden>
+  <div class="cover"><span class="eyebrow">PLANT / 01　 ·　 SIMULATION</span>
+    <h1>数智化电厂</h1><p>从燃料入厂到机组出力，查看各专业运行情况。</p>
+    <svg viewBox="0 0 550 185" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M0 168H550M30 168V96L99 67V96L158 67V168M48 168V121H135V168M196 168Q231 86 214 33H287Q270 86 305 168M326 168Q348 110 338 69H393Q383 110 405 168M444 168L450 25H470L476 168M488 168L492 66H508L512 168M184 168V146H417V168"/>
+      <path d="M235 24Q216 3 200 9T157 7M260 23Q243 4 230 5M450 48H470M450 56H470M493 88H507M493 96H507M0 176H550M214 38H287M338 74H393"/>
+      <path stroke-dasharray="3 5" d="M15 110H535M15 55H535M250 5V168M365 5V168"/>
+    </svg>
+  </div>
+  <form id="signin"><span class="eyebrow">统一身份认证</span><h2>登录运行中心</h2>
+    <label>账号<input name="username" autocomplete="username" required maxlength="48"></label>
+    <label>密码<input name="password" type="password" autocomplete="current-password" required maxlength="128"></label>
+    <button>登录</button><p role="alert" id="error"></p><small>仅供仿真演练 · 未接入现场控制网</small>
+  </form>
+</section>
+<div id="shell" hidden>
+  <header><b>◈　数智化电厂</b><span class="tag">模拟环境</span><span id="identity"></span><button id="logout" class="plain">退出</button></header>
+  <nav id="nav" aria-label="运行中心"><a href="#modules">专业工作台</a></nav>
+  <main id="page" tabindex="-1"></main>
+  <footer>数据来自隔离演示环境　/　不用于生产控制和结算</footer>
+</div></body></html>
