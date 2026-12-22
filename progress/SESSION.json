@@ -1,6 +1,7 @@
 {
   "schema_version": 1,
-  "active": {
+  "active": null,
+  "last": {
     "task_id": "PP-148",
     "owner": "codex-20261222-01a29d84",
     "code_repository": "lanxinova/smart-power-plant",
@@ -13,23 +14,8 @@
       "pr": 36,
       "note": "PP-148/149/150 共用驾驶舱与测点实现。11 项单测和 Chrome 连续刷新、断点及回放通过。",
       "next_action": "进度回写及 PP-151"
-    }
-  },
-  "last": {
-    "task_id": "PP-147",
-    "owner": "codex-20261222-01a29d84",
-    "code_repository": "lanxinova/smart-power-plant",
-    "branch": "feat/pp147-portal",
-    "started_at": "2026-12-22T11:36:41.244723+00:00",
-    "updated_at": "2026-12-22T11:44:33.304301+00:00",
-    "checkpoint": {
-      "phase": "merged",
-      "commit": "7f4688dc9e13a1059c11a58ee6ae6475f87a0500",
-      "pr": 35,
-      "note": "8 项单测、十二个真实业务服务与 Chrome 全部专业页、退出及窄屏检查通过。仅限仿真汇总。",
-      "next_action": "进度回写及 PP-148"
     },
-    "release_reason": "PR #35 已合并，8 项单测、十二个真实业务服务与 Chrome 全部专业页、退出及窄屏检查通过。仅限仿真汇总。",
-    "released_at": "2026-12-22T11:44:41.945288+00:00"
+    "release_reason": "PR #36 已合并，PP-148/149/150 共用驾驶舱与测点实现。11 项单测和 Chrome 连续刷新、断点及回放通过。",
+    "released_at": "2026-12-22T11:50:14.774248+00:00"
   }
 }
