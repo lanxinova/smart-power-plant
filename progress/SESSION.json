@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "feat/pp151-152-integration",
     "started_at": "2026-12-22T11:50:24.266727+00:00",
-    "updated_at": "2026-12-22T11:53:27.426534+00:00",
+    "updated_at": "2026-12-22T11:55:09.939282+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "26701902804167ebb5ffce61c643b2f6651e50ec",
+      "phase": "merged",
+      "commit": "361fcf37543e378e5a731271be0c425e525af5b7",
       "pr": 37,
-      "note": "13 项单测、十三容器启动、十二专业读取、Chrome 双线试算、同源重复提交和煤质服务停机隔离实测。仿真套件只绑定本机，按固定样例生成凭证。",
-      "next_action": "核对候选 CI 后合并"
+      "note": "PP-151/152 已验证 13 项单测、Chrome 双线流转及十二服务就绪与故障隔离。",
+      "next_action": "进度回写及 PP-153"
     }
   },
   "last": {
