@@ -58,3 +58,8 @@ td,th{padding:10px 6px;border-bottom:1px solid var(--line);text-align:right}
 td:first-child,th:first-child{text-align:left}th{background:#edf4f3}td:last-child{font-weight:600;color:var(--green)}
 section+details{margin-top:20px}
 @media(max-width:560px){td,th{font-size:13px;padding:9px 3px}.ask input{width:100%;flex-basis:100%}}
+
+@media(max-width:680px){
+  nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 8px;text-align:center}
+  nav a{font-size:14px;padding:9px 0 6px}
+}

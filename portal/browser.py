@@ -64,6 +64,7 @@ def check(page, password):
     expect(page.locator("main section h2")).to_have_text("0 元")
     page.set_viewport_size({"width": 390, "height": 844})
     assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    assert page.locator("nav").evaluate("nav => nav.scrollWidth <= nav.clientWidth")
     page.locator('a[href="#modules"]').click()
     page.reload()
     expect(page.locator(".tile")).to_have_count(12)

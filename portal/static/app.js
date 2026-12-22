@@ -22,9 +22,13 @@ export function button(label, action, cls) {
   const btn = el('button', label, cls); btn.onclick = action; return btn;
 }
 export async function api(path, data) {
-  const res = await fetch('/api/' + path, data === undefined ? {} : {
+  const options = data === undefined ? {} : {
     method: 'POST', headers: {'X-Plant':'1','Content-Type':'application/json'}, body: JSON.stringify(data)
-  });
+  };
+  options.signal = AbortSignal.timeout(path.startsWith('flows/') ? 35000 : 13000);
+  let res;
+  try { res = await fetch('/api/' + path, options); }
+  catch { throw Error('连接中断或超时，请检查门户服务'); }
   if (res.status === 401 && path !== 'login') signedOut();
   const result = await res.json();
   if (!res.ok) throw Error(typeof result.detail === 'string' ? result.detail : '请求失败，请检查输入');
