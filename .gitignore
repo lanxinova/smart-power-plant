@@ -5,3 +5,4 @@ __pycache__/
 portal.local.json
 .plant/
 .env
+plant-alarms.sqlite3

@@ -1,3 +1,4 @@
+import {alarms,assistant,economics} from './operations.js';
 import {flows} from './flows.js';
 import {dashboard} from './telemetry.js';
 export const $ = selector => document.querySelector(selector);
@@ -94,4 +95,7 @@ window.addEventListener('hashchange',route);
 window.addEventListener('pageshow',e => { if (e.persisted) location.reload(); });
 register('dashboard','运行驾驶舱',dashboard);
 register('flows','跨系统试算',flows);
+register('alarms','报警追溯',alarms);
+register('assistant','运行助手',assistant);
+register('cost','成本比选',economics);
 api('me').then(signedIn).catch(signedOut);

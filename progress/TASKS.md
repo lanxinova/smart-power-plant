@@ -12,8 +12,8 @@
 | PP-148 | P0 | 已合并 | 运行驾驶舱 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
 | PP-149 | P0 | 已合并 | 设备测点与生产数据标准 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
 | PP-150 | P0 | 已合并 | DCS 与 SIS 数据模拟 | [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · [验收](logs/2026-12-22-PP-148-portal.md) |
-| PP-151 | P0 | 待做 | 煤气双线自动流转 | 验证真实接口传递及异常拦截 |
-| PP-152 | P0 | 待做 | 十二模块 Compose 部署 | 验证一键启动与就绪状态 |
+| PP-151 | P0 | 已合并 | 煤气双线自动流转 | [PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · [验收](logs/2026-12-22-PP-151-portal.md) |
+| PP-152 | P0 | 已合并 | 十二模块 Compose 部署 | [PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · [验收](logs/2026-12-22-PP-151-portal.md) |
 | PP-153 | P1 | 待做 | 报警关联与追溯 | 验证事件生命周期和关联依据 |
 | PP-154 | P1 | 待做 | 运行助手与自然语言查询 | 验证指标引用与拒答 |
 | PP-155 | P1 | 待做 | 经济性与成本优化 | 验证成本分解、约束与比选 |

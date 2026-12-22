@@ -90,6 +90,7 @@ def generate(password):
             "healthcheck": {"test": ["CMD", "python", "-c",
                                       "import socket; socket.create_connection(('127.0.0.1',8000),2).close()"],
                             "interval": "15s", "timeout": "4s", "retries": 5, "start_period": "45s"}}
+    stack["volumes"]["portal_state"] = {}
     stack["services"]["portal"] = {
         "image": "pp-demo:lean", "ports": ["127.0.0.1:18860:8000"],
         "networks": ["default", "modules"],
@@ -97,7 +98,7 @@ def generate(password):
                                   "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/',timeout=2)"],
                         "interval": "10s", "timeout": "4s", "retries": 6},
         "environment": {"PYTHONPATH": "/suite", "PLANT_CONFIG": "/config.json"},
-        "volumes": ["../portal:/suite/portal:ro", "./portal.json:/config.json:ro"],
+        "volumes": ["portal_state:/state", "../portal:/suite/portal:ro", "./portal.json:/config.json:ro"],
         "command": ["uvicorn", "portal.app:load", "--factory", "--host", "0.0.0.0", "--port", "8000"]}
     for path, obj in [(settings, data), (OUT / "compose.json", stack)]:
         path.write_text(json.dumps(obj, indent=2), encoding="utf8")

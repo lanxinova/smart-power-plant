@@ -1,5 +1,9 @@
 # 当前工作与接续
 
+## 2026-12-22 · PP-151 至 PP-152 已合并
+
+[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · `feat/pp151-152-integration` · `361fcf37543e378e5a731271be0c425e525af5b7` · [验收记录](logs/2026-12-22-PP-151-portal.md)。煤气双线自动试算和一键部署。固定演练样例，包含 12 个 API 和一个门户，未启动原独立前端，未接现场。 接续 PP-153 至 PP-156 运行分析和验收。
+
 ## 2026-12-22 · PP-148 至 PP-150 已合并
 
 [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · `feat/pp148-150-telemetry` · `c42b74a87e91198ed025d83486a746c597913d49` · [验收记录](logs/2026-12-22-PP-148-portal.md)。驾驶舱、测点字典、连续仿真和按时刻回放。仿真按 UTC 时间重算，只读场景不改变业务数据库。 接续 PP-151 双线流转和 PP-152 部署。

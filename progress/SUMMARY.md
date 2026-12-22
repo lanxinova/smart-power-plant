@@ -1,5 +1,7 @@
 # 当前摘要
 
+[PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) 已合并。煤气双线自动试算和一键部署。[验收范围](logs/2026-12-22-PP-151-portal.md)。
+
 [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) 已合并。驾驶舱、测点字典、连续仿真和按时刻回放。[验收范围](logs/2026-12-22-PP-148-portal.md)。
 
 [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) 已合并。统一登录和十二专业只读汇总。[验收范围](logs/2026-12-22-PP-147-portal.md)。

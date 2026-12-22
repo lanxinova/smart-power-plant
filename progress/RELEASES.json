@@ -486,6 +486,24 @@
       "checks": [
         "portal"
       ]
+    },
+    {
+      "task_id": "PP-151",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "361fcf37543e378e5a731271be0c425e525af5b7",
+      "pr": 37,
+      "checks": [
+        "portal"
+      ]
+    },
+    {
+      "task_id": "PP-152",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "361fcf37543e378e5a731271be0c425e525af5b7",
+      "pr": 37,
+      "checks": [
+        "portal"
+      ]
     }
   ]
 }
