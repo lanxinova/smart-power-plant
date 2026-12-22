@@ -6,13 +6,13 @@
     "code_repository": "lanxinova/smart-power-plant",
     "branch": "feat/pp148-150-telemetry",
     "started_at": "2026-12-22T11:44:49.167239+00:00",
-    "updated_at": "2026-12-22T11:48:42.168060+00:00",
+    "updated_at": "2026-12-22T11:50:06.637560+00:00",
     "checkpoint": {
-      "phase": "pr_open",
-      "commit": "bc974d4977e9a98e26aa58a4b67571ece063140e",
+      "phase": "merged",
+      "commit": "c42b74a87e91198ed025d83486a746c597913d49",
       "pr": 36,
-      "note": "修复独立进度副本中外部相对链接，重跑主仓单测",
-      "next_action": "核对远端回归"
+      "note": "PP-148/149/150 共用驾驶舱与测点实现。11 项单测和 Chrome 连续刷新、断点及回放通过。",
+      "next_action": "进度回写及 PP-151"
     }
   },
   "last": {
