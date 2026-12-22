@@ -1,3 +1,4 @@
+import {alarms,assistant,economics} from './operations.js';
 import {flows} from './flows.js';
 import {dashboard} from './telemetry.js';
 export const $ = selector => document.querySelector(selector);
@@ -21,9 +22,13 @@ export function button(label, action, cls) {
   const btn = el('button', label, cls); btn.onclick = action; return btn;
 }
 export async function api(path, data) {
-  const res = await fetch('/api/' + path, data === undefined ? {} : {
+  const options = data === undefined ? {} : {
     method: 'POST', headers: {'X-Plant':'1','Content-Type':'application/json'}, body: JSON.stringify(data)
-  });
+  };
+  options.signal = AbortSignal.timeout(path.startsWith('flows/') ? 35000 : 13000);
+  let res;
+  try { res = await fetch('/api/' + path, options); }
+  catch { throw Error('连接中断或超时，请检查门户服务'); }
   if (res.status === 401 && path !== 'login') signedOut();
   const result = await res.json();
   if (!res.ok) throw Error(typeof result.detail === 'string' ? result.detail : '请求失败，请检查输入');
@@ -94,4 +99,7 @@ window.addEventListener('hashchange',route);
 window.addEventListener('pageshow',e => { if (e.persisted) location.reload(); });
 register('dashboard','运行驾驶舱',dashboard);
 register('flows','跨系统试算',flows);
+register('alarms','报警追溯',alarms);
+register('assistant','运行助手',assistant);
+register('cost','成本比选',economics);
 api('me').then(signedIn).catch(signedOut);
