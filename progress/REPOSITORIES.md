@@ -1,5 +1,7 @@
 # 仓库与代码基线
 
+主仓集成层 [PP-153 至 PP-156 · #38](https://github.com/lanxinova/smart-power-plant/pull/38) · `e43181966ca6e2443f6f3ee06a7ca3b4f840f10e` · [证据](logs/2026-12-22-PP-153-portal.md)。
+
 主仓集成层 [PP-151 至 PP-152 · #37](https://github.com/lanxinova/smart-power-plant/pull/37) · `361fcf37543e378e5a731271be0c425e525af5b7` · [证据](logs/2026-12-22-PP-151-portal.md)。
 
 主仓集成层 [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · `c42b74a87e91198ed025d83486a746c597913d49` · [证据](logs/2026-12-22-PP-148-portal.md)。

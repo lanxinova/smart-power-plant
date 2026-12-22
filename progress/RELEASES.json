@@ -504,6 +504,46 @@
       "checks": [
         "portal"
       ]
+    },
+    {
+      "task_id": "PP-153",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "e43181966ca6e2443f6f3ee06a7ca3b4f840f10e",
+      "pr": 38,
+      "checks": [
+        "portal",
+        "integration"
+      ]
+    },
+    {
+      "task_id": "PP-154",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "e43181966ca6e2443f6f3ee06a7ca3b4f840f10e",
+      "pr": 38,
+      "checks": [
+        "portal",
+        "integration"
+      ]
+    },
+    {
+      "task_id": "PP-155",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "e43181966ca6e2443f6f3ee06a7ca3b4f840f10e",
+      "pr": 38,
+      "checks": [
+        "portal",
+        "integration"
+      ]
+    },
+    {
+      "task_id": "PP-156",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "e43181966ca6e2443f6f3ee06a7ca3b4f840f10e",
+      "pr": 38,
+      "checks": [
+        "portal",
+        "integration"
+      ]
     }
   ]
 }
