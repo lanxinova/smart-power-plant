@@ -450,6 +450,15 @@
       "checks": [
         "cross_plant_contracts"
       ]
+    },
+    {
+      "task_id": "PP-147",
+      "repository": "lanxinova/smart-power-plant",
+      "commit": "7f4688dc9e13a1059c11a58ee6ae6475f87a0500",
+      "pr": 35,
+      "checks": [
+        "portal"
+      ]
     }
   ]
 }

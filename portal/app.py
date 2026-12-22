@@ -19,6 +19,7 @@ from pydantic import BaseModel, Field
 from starlette.concurrency import run_in_threadpool
 
 from .accounts import verify
+from . import telemetry
 from .catalog import MODULES, snapshot
 
 STATIC = Path(__file__).parent / "static"
@@ -143,4 +144,5 @@ def create(config, transport=None, clock=time.monotonic):
         return {"metrics": metrics, "source": MODULES[key].path,
                 "received": datetime.now(timezone.utc).isoformat()}
 
+    telemetry.attach(app, users, current)
     return app

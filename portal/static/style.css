@@ -30,3 +30,16 @@ h1{font-size:30px;margin:6px 0}h3{font-size:16px;margin:24px 0 10px}
 .panel p{margin:12px 0}
 @media(max-width:880px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}#login{grid-template-columns:1fr;align-content:start}.cover{padding:8%}.cover svg{display:none}.cover h1{margin:6px 0}.cover p{font-size:13px}}
 @media(max-width:560px){header{gap:10px}header b{font-size:15px}.tag{display:none}#identity{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:32%}main{margin:20px auto}.panel,.metric,.tile{padding:14px}.grid{gap:10px}.metric strong{font-size:21px}h1{font-size:25px}}
+.controls{display:flex;gap:8px;flex-wrap:wrap}
+.controls>*{padding:8px 12px}.outline{background:white;color:var(--green);border:1px solid var(--line)}
+.stamp{color:var(--muted);font-size:14px}.powers{margin:18px 0}
+.powers .metric{color:#173b45;text-align:left}.powers .selected{background:#103946;color:white;border-color:#103946}
+.selected small{color:#a1dad6}.selected .warn{color:#ffc493}
+.columns{display:grid;grid-template-columns:minmax(0,2fr) minmax(320px,1fr);gap:16px;margin:16px 0}
+.trend .row{margin-top:0}.trend svg{display:block;width:100%;font-size:13px;fill:#526877}
+.pointlist{max-height:380px;overflow:auto}
+.pointlist button{display:flex;width:100%;justify-content:space-between;gap:8px;background:white;color:inherit;font-weight:400;font-size:14px;padding:10px 6px;border-bottom:1px solid var(--line);border-radius:0}
+.pointlist button:hover,.pointlist button.chosen{background:#e2f4ef;color:#006d62}
+summary{cursor:pointer;font-weight:600}.dictionary{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
+@media(max-width:880px){.columns{grid-template-columns:1fr}.dictionary{grid-template-columns:1fr 1fr}.trend svg{font-size:17px}}
+@media(max-width:560px){.controls>*{font-size:13px;padding:6px 8px}.stamp{font-size:12px}.trend svg{font-size:20px}.pointlist button{font-size:13px}}

@@ -1,3 +1,4 @@
+import {dashboard} from './telemetry.js';
 export const $ = selector => document.querySelector(selector);
 export const page = $('#page');
 let user, revision = 0;
@@ -90,4 +91,5 @@ function route() {
 }
 window.addEventListener('hashchange',route);
 window.addEventListener('pageshow',e => { if (e.persisted) location.reload(); });
+register('dashboard','运行驾驶舱',dashboard);
 api('me').then(signedIn).catch(signedOut);
