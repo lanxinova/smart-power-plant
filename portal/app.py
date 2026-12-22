@@ -19,7 +19,7 @@ from pydantic import BaseModel, Field
 from starlette.concurrency import run_in_threadpool
 
 from .accounts import verify
-from . import telemetry
+from . import telemetry, flows
 from .catalog import MODULES, snapshot
 
 STATIC = Path(__file__).parent / "static"
@@ -84,7 +84,10 @@ def create(config, transport=None, clock=time.monotonic):
 
     def profile(name):
         user = users[name]
-        return {"name": name, "role": user["role"], "modules": [
+        available = [kind for kind, scope in flows.SCOPE.items()
+                     if config.get("demo_flows") and user["role"] == "operator"
+                     and set(scope) <= set(user["modules"])]
+        return {"name": name, "role": user["role"], "flows": available, "modules": [
             {"id": key, "title": mod.title, "group": mod.group, "configured": key in services}
             for key, mod in MODULES.items() if key in user["modules"]]}
 
@@ -145,4 +148,5 @@ def create(config, transport=None, clock=time.monotonic):
                 "received": datetime.now(timezone.utc).isoformat()}
 
     telemetry.attach(app, users, current)
+    flows.attach(app, config, current, transport)
     return app

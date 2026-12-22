@@ -1,7 +1,6 @@
 """Fixed endpoints. A browser cannot select a host, an upstream route or credentials."""
 from dataclasses import dataclass
 import math
-import httpx
 
 
 @dataclass(frozen=True)
@@ -57,6 +56,7 @@ def payload(response):
 
 
 async def login(client, module, service):
+    import httpx
     creds = {"username": service["username"], "password": service["password"]}
     if module.auth == "basic":
         return httpx.BasicAuth(creds["username"], creds["password"])
@@ -86,6 +86,7 @@ def project(module, body):
 
 
 async def snapshot(key, service, transport=None):
+    import httpx
     module = MODULES[key]
     async with httpx.AsyncClient(base_url=service["url"], transport=transport,
                                  trust_env=False, timeout=5, follow_redirects=False) as client:

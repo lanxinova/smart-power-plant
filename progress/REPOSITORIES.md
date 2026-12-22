@@ -1,5 +1,7 @@
 # 仓库与代码基线
 
+主仓集成层 [PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) · `c42b74a87e91198ed025d83486a746c597913d49` · [证据](logs/2026-12-22-PP-148-portal.md)。
+
 主仓集成层 [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) · `7f4688dc9e13a1059c11a58ee6ae6475f87a0500` · [证据](logs/2026-12-22-PP-147-portal.md)。
 
 各项目的 AI 交接入口见 [逐项目清单](../AI-HANDOFF.md)。

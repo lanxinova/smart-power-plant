@@ -1,5 +1,7 @@
 # 当前摘要
 
+[PP-148 至 PP-150 · #36](https://github.com/lanxinova/smart-power-plant/pull/36) 已合并。驾驶舱、测点字典、连续仿真和按时刻回放。[验收范围](logs/2026-12-22-PP-148-portal.md)。
+
 [PP-147 · #35](https://github.com/lanxinova/smart-power-plant/pull/35) 已合并。统一登录和十二专业只读汇总。[验收范围](logs/2026-12-22-PP-147-portal.md)。
 
 ## 2026-12-01 · 第七批：燃气双仓全栈血缘工作台（PP-142 / PP-143）与双条线跨仓契约 CI（PP-144）

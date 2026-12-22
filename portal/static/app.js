@@ -1,3 +1,4 @@
+import {flows} from './flows.js';
 import {dashboard} from './telemetry.js';
 export const $ = selector => document.querySelector(selector);
 export const page = $('#page');
@@ -92,4 +93,5 @@ function route() {
 window.addEventListener('hashchange',route);
 window.addEventListener('pageshow',e => { if (e.persisted) location.reload(); });
 register('dashboard','运行驾驶舱',dashboard);
+register('flows','跨系统试算',flows);
 api('me').then(signedIn).catch(signedOut);

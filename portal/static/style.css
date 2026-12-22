@@ -43,3 +43,9 @@ h1{font-size:30px;margin:6px 0}h3{font-size:16px;margin:24px 0 10px}
 summary{cursor:pointer;font-weight:600}.dictionary{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line)}
 @media(max-width:880px){.columns{grid-template-columns:1fr}.dictionary{grid-template-columns:1fr 1fr}.trend svg{font-size:17px}}
 @media(max-width:560px){.controls>*{font-size:13px;padding:6px 8px}.stamp{font-size:12px}.trend svg{font-size:20px}.pointlist button{font-size:13px}}
+form.panel{margin:20px 0}
+form.panel h2{font-size:20px;margin:0 0 12px}
+.controls input{display:block;margin-top:6px;width:180px}
+.controls label{padding-left:0}
+form.panel .grid{margin:18px 0;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+form.panel summary{font-size:14px;color:var(--green)}
