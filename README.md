@@ -1,5 +1,7 @@
 # 数智化电厂 · 12 模块工业软件工程作品集（Smart Power Plant）
 
+[运行中心 · 统一登录与十二专业工作台](portal/README.md) · 本机部署、权限和验收说明
+
 > **将电厂一线运行痛点转化为可验证的后端一致性、数据血缘与辅助决策软件工程实践。**  
 > 在线交互作品集（含浏览器端故障演练台）：**[https://lanxinova.github.io/power-plant.html](https://lanxinova.github.io/power-plant.html)** ｜ 国内镜像总览：**[Gitee 仓库](https://gitee.com/lanxinova/smart-power-plant)**
 
